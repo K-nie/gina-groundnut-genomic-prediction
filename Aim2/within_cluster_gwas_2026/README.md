@@ -147,7 +147,3 @@ R 4.4.2 with `data.table`, `rrBLUP`, `ggplot2`, `patchwork`, `ggrepel`.
    mixed-model association methods. *Nat Genet* 46:100-106.
 5. Power C, Visscher PM. 2010. Population structure and quantitative-trait
    GWAS. *Nat Rev Genet* 11:459-463.
-
-## within_cluster_gwas_all.tsv is not in this repository
-
-The full per-marker result table (24 MB) is in the Zenodo archive for this study. It is written by the numbered script in this folder and read only by the Manhattan and QQ script beside it, so running this folder in order regenerates it.

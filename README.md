@@ -64,11 +64,11 @@ not redistributed here.
 
 ## This repository and the Zenodo archive
 
-The work is deposited in two places. This repository holds the scripts, the provenance
-READMEs, the configuration and the derived tables. The Zenodo archive holds the same
-content plus the four full per-marker GWAS result tables and the supplementary workbook.
+Each release of this repository is archived on Zenodo under a persistent identifier, so
+the repository and the archive hold the same content and one DOI covers the whole
+deposit. Cite the concept DOI, which always resolves to the latest version.
 
-Four result tables are in the archive only, at 24 MB each:
+That includes the four full per-marker GWAS result tables, at 24 MB each:
 
 ```
 Aim2/gwas_2026/gwas_expanded_all.tsv
@@ -77,11 +77,10 @@ Aim2/within_cluster_gwas_2026/within_cluster_gwas_all.tsv
 Aim2/within_cluster_gwas_2026_fixed_20261126/within_cluster_gwas_all.tsv
 ```
 
-Each is written by the numbered script in its folder and read only by the Manhattan and
-QQ script beside it, so running that folder's scripts in order regenerates it. Each
-folder's README repeats this where the file is missing. Everything a reader needs to
-check a number reported in the paper is in this repository; the archived tables are the
-unfiltered per-marker output behind those summaries.
+Each is written by the numbered script in its folder and read by the Manhattan and QQ
+script beside it. They are the unfiltered per-marker output behind the summaries the
+paper reports, kept here so a reader can check any reported number against the full
+scan rather than regenerating it.
 
 ## What is deliberately not included
 

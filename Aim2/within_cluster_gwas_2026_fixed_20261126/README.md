@@ -31,7 +31,3 @@ R 4.4.2, data.table 1.18.2.1, rrBLUP 4.6.3 (BGLR 1.1.4 for the Bayesian folder; 
 
 ## Re-run on cleaned field data (26 Nov 2026)
 All outputs in this folder were regenerated after the cleaning in `Aim2/phenotype_met_2026/01b_clean_long.R` (log `run_rerun_*.log`; pre-cleaning outputs in `Aim2/_preclean_archive_20261126/`). Hit counts quoted above this section are pre-cleaning. Current marker-wise Bonferroni hits (−log10 p > 5.23), as in Supplementary Table S3 and Supplementary Note 2: all traits × cycle — SC single-plant seed weight 5.97, LC plant height 5.87, SC single-plant pod weight 5.44; disease × cycle — none; within subspecies — *fastigiata* SC days to 50% flowering 5.95 and single-plant seed weight 5.54.
-
-## within_cluster_gwas_all.tsv is not in this repository
-
-The full per-marker result table (24 MB) is in the Zenodo archive for this study. It is written by the numbered script in this folder and read only by the Manhattan and QQ script beside it, so running this folder in order regenerates it.

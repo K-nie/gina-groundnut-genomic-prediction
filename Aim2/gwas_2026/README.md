@@ -268,7 +268,3 @@ runs in about 4 minutes; figures in under 30 seconds.
 11. Pandey MK *et al.* 2017. Development and evaluation of a high
     density genotyping "Axiom_Arachis" array with 58K SNPs.
     *Sci Reports* 7:40577.
-
-## gwas_expanded_all.tsv is not in this repository
-
-The full per-marker result table (24 MB) is in the Zenodo archive for this study. It is written by the numbered script in this folder and read only by the Manhattan and QQ script beside it, so running this folder in order regenerates it.
