@@ -5,7 +5,7 @@
   "access_right": "open",
   "creators": [
     {
-      "name": "Danso, Benjamin Aboagye",
+      "name": "Danso Aboagye, Benjamin",
       "affiliation": "Department of Crop and Soil Sciences Education, University of Skills Training and Entrepreneurial Development, Kumasi, Ghana",
       "orcid": "0000-0002-0171-4676"
     },
@@ -15,8 +15,25 @@
       "orcid": "0000-0002-6422-2521"
     },
     {
-      "name": "Fonceka, Daniel",
-      "affiliation": "CERAAS, ISRA, Thies, Senegal; UMR AGAP, CIRAD, Montpellier, France"
+      "name": "Abu, Pearl",
+      "affiliation": "West Africa Centre for Crop Improvement, University of Ghana, Legon, Accra, Ghana"
+    },
+    {
+      "name": "Osei-Wusu, Mavis",
+      "affiliation": "West Africa Centre for Crop Improvement, University of Ghana, Legon, Accra, Ghana"
+    },
+    {
+      "name": "Ankamah-Yeboah, Theresa",
+      "affiliation": "West Africa Centre for Crop Improvement, University of Ghana, Legon, Accra, Ghana"
+    },
+    {
+      "name": "Kyere, Wilson",
+      "affiliation": "CSIR-Crops Research Institute, Kumasi, Ghana"
+    },
+    {
+      "name": "Oteng-Frimpong, Richard",
+      "affiliation": "CSIR-Savanna Agricultural Research Institute, Nyankpala, Ghana",
+      "orcid": "0000-0001-6083-1461"
     }
   ],
   "description": "<p>Analysis code and derived tables for a study of genomic prediction across the two <em>Arachis hypogaea</em> subspecies in the Groundnut Improvement Network for Africa (GINA) collection of 1,049 accessions.</p><p>The archive holds every script that produced a figure, table or statistic in the paper, the derived tables those scripts read and write, the filtered marker matrix analysed in the paper, and a provenance README for each analysis giving its inputs, commands, parameters, thresholds and software versions. Each script resolves the project root from the <code>GINA_ROOT</code> environment variable and runs from the repository root.</p><p>Genotypes for the GINA accessions are distributed through the Gigwa system on PeanutBase under the African_Lines_1049 project and are not redistributed here. The manuscript and its figures are not included.</p><p>The code is released under the MIT Licence. The derived tables are released under CC BY 4.0.</p>",

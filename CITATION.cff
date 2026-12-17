@@ -5,8 +5,8 @@ title: >-
 message: If you use this software or the derived tables, please cite the archive.
 type: software
 authors:
-  - family-names: Danso
-    given-names: Benjamin Aboagye
+  - family-names: Danso Aboagye
+    given-names: Benjamin
     affiliation: >-
       Department of Crop and Soil Sciences Education, University of Skills
       Training and Entrepreneurial Development, Kumasi, Ghana
@@ -17,10 +17,27 @@ authors:
       Laboratory of Genetics, Wisconsin Energy Institute, J.F. Crow Institute for
       the Study of Evolution, University of Wisconsin-Madison, Madison, WI 53726, USA
     orcid: https://orcid.org/0000-0002-6422-2521
-  - family-names: Fonceka
-    given-names: Daniel
+  - family-names: Abu
+    given-names: Pearl
     affiliation: >-
-      CERAAS, ISRA, Thies, Senegal; UMR AGAP, CIRAD, Montpellier, France
+      West Africa Centre for Crop Improvement, University of Ghana, Legon, Accra, Ghana
+  - family-names: Osei-Wusu
+    given-names: Mavis
+    affiliation: >-
+      West Africa Centre for Crop Improvement, University of Ghana, Legon, Accra, Ghana
+  - family-names: Ankamah-Yeboah
+    given-names: Theresa
+    affiliation: >-
+      West Africa Centre for Crop Improvement, University of Ghana, Legon, Accra, Ghana
+  - family-names: Kyere
+    given-names: Wilson
+    affiliation: >-
+      CSIR-Crops Research Institute, Kumasi, Ghana
+  - family-names: Oteng-Frimpong
+    given-names: Richard
+    affiliation: >-
+      CSIR-Savanna Agricultural Research Institute, Nyankpala, Ghana
+    orcid: https://orcid.org/0000-0001-6083-1461
 abstract: >-
   Analysis code and derived tables for a study of genomic prediction across the
   two Arachis hypogaea subspecies in the Groundnut Improvement Network for
