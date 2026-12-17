@@ -1,0 +1,47 @@
+{
+  "title": "Analysis code and derived tables for: Subspecies structure guides genomic prediction and cross choice in an African groundnut breeding collection",
+  "upload_type": "software",
+  "license": "mit",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Danso, Benjamin Aboagye",
+      "affiliation": "Department of Crop and Soil Sciences Education, University of Skills Training and Entrepreneurial Development, Kumasi, Ghana",
+      "orcid": "0000-0002-0171-4676"
+    },
+    {
+      "name": "Narh-Madey, Benjamin",
+      "affiliation": "Laboratory of Genetics, University of Wisconsin-Madison, Madison, WI, USA"
+    },
+    {
+      "name": "Fonceka, Daniel",
+      "affiliation": "CERAAS, ISRA, Thies, Senegal; UMR AGAP, CIRAD, Montpellier, France"
+    }
+  ],
+  "description": "<p>Analysis code and derived tables for a study of genomic prediction across the two <em>Arachis hypogaea</em> subspecies in the Groundnut Improvement Network for Africa (GINA) collection of 1,049 accessions.</p><p>The archive holds every script that produced a figure, table or statistic in the paper, the derived tables those scripts read and write, the filtered marker matrix analysed in the paper, and a provenance README for each analysis giving its inputs, commands, parameters, thresholds and software versions. Each script resolves the project root from the <code>GINA_ROOT</code> environment variable and runs from the repository root.</p><p>Genotypes for the GINA accessions are distributed through the Gigwa system on PeanutBase under the African_Lines_1049 project and are not redistributed here. The manuscript and its figures are not included.</p><p>The code is released under the MIT Licence. The derived tables are released under CC BY 4.0.</p>",
+  "keywords": [
+    "Arachis hypogaea",
+    "groundnut",
+    "peanut",
+    "genomic prediction",
+    "genomic selection",
+    "population structure",
+    "plant breeding",
+    "genome-wide association study",
+    "progeny variance",
+    "GINA"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/K-nie/gina-groundnut-genomic-prediction",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.peanutbase.org/gigwa/",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

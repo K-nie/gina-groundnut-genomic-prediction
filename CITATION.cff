@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: >-
+  Analysis code and derived tables for: Subspecies structure guides genomic
+  prediction and cross choice in an African groundnut breeding collection
+message: If you use this software or the derived tables, please cite the archive.
+type: software
+authors:
+  - family-names: Danso
+    given-names: Benjamin Aboagye
+    affiliation: >-
+      Department of Crop and Soil Sciences Education, University of Skills
+      Training and Entrepreneurial Development, Kumasi, Ghana
+    orcid: https://orcid.org/0000-0002-0171-4676
+  - family-names: Narh-Madey
+    given-names: Benjamin
+    affiliation: >-
+      Laboratory of Genetics, University of Wisconsin-Madison, Madison, WI, USA
+  - family-names: Fonceka
+    given-names: Daniel
+    affiliation: >-
+      CERAAS, ISRA, Thies, Senegal; UMR AGAP, CIRAD, Montpellier, France
+abstract: >-
+  Analysis code and derived tables for a study of genomic prediction across the
+  two Arachis hypogaea subspecies in the Groundnut Improvement Network for
+  Africa (GINA) collection of 1,049 accessions. Holds every script behind a
+  figure, table or statistic in the paper, the derived tables, the filtered
+  marker matrix, and a provenance README for each analysis.
+keywords:
+  - Arachis hypogaea
+  - groundnut
+  - genomic prediction
+  - genomic selection
+  - population structure
+  - plant breeding
+license: MIT
+repository-code: https://github.com/K-nie/gina-groundnut-genomic-prediction
