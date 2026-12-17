@@ -213,3 +213,7 @@ Pending verification with Dr. Danso:
   description paper should exist via the Peanut Innovation Lab and/or
   CIRAD–ICRISAT collaboration, and Dr. Danso will know the exact
   reference.
+
+## genotfinal.rds
+
+The filtered marker matrix analysed in the paper, as an R serialised object: 1,049 accessions by the marker set recorded in `genotfinal_dims.tsv`. Read it with `readRDS("Aim1/reproducibility_2026/genotfinal.rds")`. It is regenerated from the PeanutBase genotypes by `02_regenerate_genotfinal.R`, so the deposited copy is a convenience rather than a separate source.
