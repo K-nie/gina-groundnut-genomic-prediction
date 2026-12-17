@@ -11,7 +11,7 @@
 # Diseases scored:
 #   ELS = Early Leaf Spot, LLS = Late Leaf Spot, RS = Rust
 # Metrics:
-#   _SV  = severity score (1-5 ordinal)
+#   _SV  = severity score (1-9 ordinal groundnut foliar-disease scale)
 #   _INC = incidence (% leaflets affected)
 # Timepoints:
 #   F = first flowering, S = mid, E = end (harvest)
