@@ -1,0 +1,11 @@
+Model	Source of variation	Variance component	% of total	p (999 permutations)	Accessions
+All 1,049: cluster / programme	Among clusters	1193.2	55.7	< 0.001	1049
+All 1,049: cluster / programme	Among programmes within clusters	116.9	5.5	< 0.001	1049
+All 1,049: cluster / programme	Within programmes	831.4	38.8		1049
+C1 + C2 only: cluster / programme	Among clusters	1374.6	57.6	< 0.001	938
+C1 + C2 only: cluster / programme	Among programmes within clusters	115.4	4.8	< 0.001	938
+C1 + C2 only: cluster / programme	Within programmes	897.4	37.6		938
+All 1,049: cluster only	Among clusters	1228.1	57.1	< 0.001	1049
+All 1,049: cluster only	Within clusters	921.7	42.9		1049
+C1 + C2 only: cluster only	Among clusters	1392.1	58.3	< 0.001	938
+C1 + C2 only: cluster only	Within clusters	997.1	41.7		938

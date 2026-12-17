@@ -1,0 +1,4 @@
+K_min_mean_ce	10
+K_elbow	3
+K_primary	3
+rule	primary = elbow (largest CE drop, here K=2->K=3); reported alongside min mean CE

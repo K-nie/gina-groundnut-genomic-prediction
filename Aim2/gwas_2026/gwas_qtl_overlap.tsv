@@ -1,0 +1,3 @@
+cycle	trait	marker	chr	pos	neglog10p	qtl_id	qtl_start	qtl_end	lit_source
+SC	Hundred_SeedWgt_g	AX-147217820	Aradu.A03	123007478	4.28943465450214	qHSW_A03_distal	1.1e+08	1.35e+08	HSW (Pandey 2020)
+SC	Hundred_SeedWgt_g	AX-176808758	Aradu.A03	123608573	3.16814517182742	qHSW_A03_distal	1.1e+08	1.35e+08	HSW (Pandey 2020)

@@ -1,0 +1,4 @@
+contrast	mean_absDelta_drought	mean_absDelta_genomewide	drought_percentile_vs_GW
+Senegal_full_vs_Rest	0.2	0.206	44.4
+Senegal_noC3_vs_Rest	0.254	0.167	74.5
+C3_vs_C12	0.304	0.342	44

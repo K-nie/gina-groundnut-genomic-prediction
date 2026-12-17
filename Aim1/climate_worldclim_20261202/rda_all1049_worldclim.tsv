@@ -1,0 +1,3 @@
+climate	n_accessions	n_countries	pct_constrained	F	p_accession_perm	p_country_perm	n_perm
+WorldClim v2.1, rain-fed zone (>= 400 mm)	1049	9	1.38651167577343	9.34653905595856	0.001	0.536	999
+WorldClim v2.1, whole country	1049	9	1.55993073387274	10.5510768560614	0.001	0.296	999

@@ -1,0 +1,17 @@
+cycle	trait	n_shared	r_g	spearman	mean_S1	mean_S2	season_shift	gxe_flag
+LC	DFF	101	0.279	0.193	32.002	28.17	-3.831	substantial GxE
+LC	DM	101	0.434	0.436	102.4	97.651	-4.749	substantial GxE
+LC	PHM_cm	101	0.007	-0.001	23.696	36.937	13.241	substantial GxE
+LC	PL_mm	101	0.141	0.362	27.172	28.195	1.024	substantial GxE
+LC	PW_mm	101	0.16	0.418	11.895	13.518	1.623	substantial GxE
+LC	SHpct	101	0.049	0.041	46.516	51.614	5.098	substantial GxE
+LC	SL_mm	101	0.114	0.342	12.815	14.673	1.857	substantial GxE
+LC	SW_mm	101	0.103	0.259	7.389	9.067	1.678	substantial GxE
+SC	DFF	186	0.514	0.454	24.24	25.213	0.973	moderate GxE
+SC	DM	186	0.357	0.315	88.799	79.049	-9.749	substantial GxE
+SC	PHM_cm	186	0.037	0.077	28.544	45.825	17.281	substantial GxE
+SC	PL_mm	186	0.438	0.582	25.534	26.187	0.653	substantial GxE
+SC	PW_mm	186	0.176	0.513	10.932	12.597	1.665	substantial GxE
+SC	SHpct	186	0.135	0.177	49.445	61.428	11.982	substantial GxE
+SC	SL_mm	186	0.303	0.514	11.673	12.45	0.777	substantial GxE
+SC	SW_mm	186	0.26	0.367	7.197	8.388	1.191	substantial GxE

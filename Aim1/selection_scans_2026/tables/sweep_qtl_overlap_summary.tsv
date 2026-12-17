@@ -1,0 +1,4 @@
+comparison	n_total	n_qtl_overlap	pct_qtl_overlap
+C1_vs_C2	85	9	10.6
+C1_vs_C3	86	0	0
+C2_vs_C3	87	12	13.8

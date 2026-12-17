@@ -1,0 +1,11 @@
+model	source	sigma2	pct	p	n
+All 1,049: cluster / programme	Among clusters	1193.20639649352	55.7188456916514	0	1049
+All 1,049: cluster / programme	Among programmes within clusters	116.877806763042	5.45781224350316	0	1049
+All 1,049: cluster / programme	Within programmes	831.393032464965	38.8233420648454	NA	1049
+C1 + C2 only: cluster / programme	Among clusters	1374.60440916827	57.5760169980261	0	938
+C1 + C2 only: cluster / programme	Among programmes within clusters	115.406470482299	4.83385973582866	0	938
+C1 + C2 only: cluster / programme	Within programmes	897.44917896272	37.5901232661452	NA	938
+All 1,049: cluster only	Among clusters	1228.08221596619	57.1261498395627	0	1049
+All 1,049: cluster only	Within clusters	921.690207722834	42.8738501604373	NA	1049
+C1 + C2 only: cluster only	Among clusters	1392.06856240377	58.2661114673399	0	938
+C1 + C2 only: cluster only	Within clusters	997.087891230639	41.7338885326601	NA	938

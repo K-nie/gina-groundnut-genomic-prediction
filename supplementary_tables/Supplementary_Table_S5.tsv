@@ -1,0 +1,43 @@
+Trait	Target	Model	n_train	Within	Cross	Within - cross	95% interval low	95% interval high	Within - cross, GBLUP paired
+Early leaf spot severity	C1 hypogaea	GBLUP_nonadmixed	58	0.336	0.146	0.19	0.082	0.345	0.071
+Early leaf spot severity	C1 hypogaea	RKHS	72	0.322	0.175	0.147	-0.008	0.333	0.071
+Early leaf spot severity	C1 hypogaea	BayesB	72	0.213	0.153	0.06	-0.114	0.223	0.071
+Early leaf spot severity	C2 fastigiata	GBLUP_nonadmixed	73	0.339	0.253	0.086	0.003	0.138	0.043
+Early leaf spot severity	C2 fastigiata	RKHS	91	0.33	0.223	0.107	0.047	0.162	0.043
+Early leaf spot severity	C2 fastigiata	BayesB	91	0.327	0.263	0.064	0.014	0.121	0.043
+Hundred-pod weight	C1 hypogaea	GBLUP_nonadmixed	58	0.179	0.092	0.087	-0.063	0.285	0.19
+Hundred-pod weight	C1 hypogaea	RKHS	72	0.354	0.031	0.323	0.25	0.413	0.19
+Hundred-pod weight	C1 hypogaea	BayesB	72	0.351	0.065	0.286	0.217	0.362	0.19
+Hundred-pod weight	C2 fastigiata	GBLUP_nonadmixed	73	0.484	0.058	0.426	0.376	0.486	0.255
+Hundred-pod weight	C2 fastigiata	RKHS	91	0.455	0.117	0.338	0.257	0.398	0.255
+Hundred-pod weight	C2 fastigiata	BayesB	91	0.46	0.152	0.308	0.245	0.345	0.255
+Hundred-seed weight	C1 hypogaea	GBLUP_nonadmixed	58	0.263	0.246	0.016	-0.093	0.174	0.067
+Hundred-seed weight	C1 hypogaea	RKHS	72	0.363	-0.049	0.412	0.282	0.526	0.067
+Hundred-seed weight	C1 hypogaea	BayesB	72	0.385	0.186	0.199	0.105	0.303	0.067
+Hundred-seed weight	C2 fastigiata	GBLUP_nonadmixed	73	0.386	0.131	0.255	0.173	0.325	0.14
+Hundred-seed weight	C2 fastigiata	RKHS	91	0.297	0.116	0.181	0.152	0.196	0.14
+Hundred-seed weight	C2 fastigiata	BayesB	91	0.295	0.165	0.13	0.071	0.175	0.14
+Plant height	C1 hypogaea	GBLUP_nonadmixed	62	0.096	0.037	0.059	-0.128	0.269	0.013
+Plant height	C1 hypogaea	RKHS	77	0.109	0.194	-0.085	-0.173	0.019	0.013
+Plant height	C1 hypogaea	BayesB	77	0.102	0.148	-0.046	-0.081	-0.005	0.013
+Plant height	C2 fastigiata	GBLUP_nonadmixed	78	0.377	0.065	0.313	0.237	0.354	0.234
+Plant height	C2 fastigiata	RKHS	97	0.399	0.21	0.189	0.164	0.213	0.234
+Plant height	C2 fastigiata	BayesB	97	0.397	0.248	0.149	0.073	0.187	0.234
+Rust severity	C1 hypogaea	GBLUP_nonadmixed	58	0.262	0.16	0.103	-0.002	0.244	0.217
+Rust severity	C1 hypogaea	RKHS	72	0.438	0.205	0.232	0.03	0.386	0.217
+Rust severity	C1 hypogaea	BayesB	72	0.363	0.239	0.124	-0.029	0.389	0.217
+Rust severity	C2 fastigiata	GBLUP_nonadmixed	73	0.383	0.15	0.233	0.164	0.283	0.14
+Rust severity	C2 fastigiata	RKHS	91	0.372	0.273	0.099	0.075	0.12	0.14
+Rust severity	C2 fastigiata	BayesB	91	0.365	0.205	0.16	0.089	0.216	0.14
+Shelling percentage	C1 hypogaea	GBLUP_nonadmixed	60	0.001	-0.113	0.114	-0.027	0.267	-0.029
+Shelling percentage	C1 hypogaea	RKHS	76	-0.047	-0.068	0.022	-0.124	0.219	-0.029
+Shelling percentage	C1 hypogaea	BayesB	76	-0.036	-0.063	0.027	-0.08	0.089	-0.029
+Shelling percentage	C2 fastigiata	GBLUP_nonadmixed	76	0.228	-0.147	0.374	0.294	0.451	0.346
+Shelling percentage	C2 fastigiata	RKHS	95	0.237	-0.052	0.289	0.215	0.35	0.346
+Shelling percentage	C2 fastigiata	BayesB	95	0.212	-0.101	0.313	0.281	0.357	0.346
+Seed width	C1 hypogaea	GBLUP_nonadmixed	60	0.349	0	0.349	-0.004	0.608	0.361
+Seed width	C1 hypogaea	RKHS	76	0.32	-0.023	0.343	0.202	0.608	0.361
+Seed width	C1 hypogaea	BayesB	76	0.377	-0.037	0.414	0.294	0.566	0.361
+Seed width	C2 fastigiata	GBLUP_nonadmixed	76	0.213	0.038	0.175	0.021	0.302	0.267
+Seed width	C2 fastigiata	RKHS	95	0.246	-0.074	0.319	0.191	0.425	0.267
+Seed width	C2 fastigiata	BayesB	95	0.188	-0.045	0.234	0.115	0.317	0.267

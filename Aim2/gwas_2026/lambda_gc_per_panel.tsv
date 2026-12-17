@@ -1,0 +1,5 @@
+cycle	trait	trait_nice	lambda_GC	max_nlogp	n_markers
+SC	Hundred_PodWgt_g	100-pod weight	0.926667257442955	3.92300465859753	7696
+SC	Hundred_SeedWgt_g	100-seed weight	0.810019210935688	4.28943465450214	7696
+LC	Hundred_PodWgt_g	100-pod weight	0.582809121918927	4.88000589297577	7696
+LC	Hundred_SeedWgt_g	100-seed weight	0.603847110580304	3.19734065336803	7696

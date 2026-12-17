@@ -1,0 +1,14 @@
+locus_id	chr	start	end	trait_class	citation
+Pa_SS_A05	Aradu.A05	92000000	112000000	HSW/HPW	Chu 2020; Kayam 2017
+Pa_SS_A06	Aradu.A06	5000000	15000000	HSW/HPW	Chu 2020; Wang 2019
+qHSW_A03_distal	Aradu.A03	110000000	135000000	HSW	Pandey 2020 (review)
+Pa_SS_B05	Araip.B05	115000000	140000000	HSW	Hake 2017
+Pa_SS_B06	Araip.B06	5000000	15000000	HPW	Hake 2017
+AhFAD2A	Araip.B09	1100000	1400000	Oleic acid	Chu 2009 (mapped on a-genome but tetraploid copies)
+AhFAD2B	Araip.B09	132000000	135000000	Oleic acid	Chu 2009; Pandey 2014
+qLLS_A05_mid	Aradu.A05	40000000	55000000	Late leaf spot resistance	Han 2018; Khera 2016
+qELS_B03_mid	Araip.B03	60000000	80000000	Early leaf spot resistance	Khera 2016
+Pa_BR_B05_distal	Araip.B05	130000000	145000000	Branching habit	Kayam 2017
+Pa_DTF_A04	Aradu.A04	40000000	60000000	Days-to-flower	Pandey 2017
+Pa_OilC_A07	Aradu.A07	60000000	75000000	Oil content	Wang 2018
+Pa_RUST_A03_proximal	Aradu.A03	5000000	20000000	Rust resistance	Shirasawa 2018

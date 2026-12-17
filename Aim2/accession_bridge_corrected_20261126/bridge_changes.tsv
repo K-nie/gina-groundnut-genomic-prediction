@@ -1,0 +1,32 @@
+cycle	T_code	accession_canonical	geno_name_old	geno_name_corrected	correction
+LC	T30	69-101	Mz-101_MZG-NPP 13006	""	fuzzy match wrong; unprefixed 69-101, programme unknown (SEN-69-101 is a separate entry, T22): unmatched
+SC	T8	SEN-55-33	Ng-90_Nig-55-33	Sn-15_Sen-55-33	re-pointed to same-programme version
+SC	T128	MAL-55-437	Ng-91_Nig-55-437	Ml-93_ Mal-55-437	re-pointed to same-programme version
+SC	T79	SEN-55-437	Ng-91_Nig-55-437	Sn-1_Sen-55-437	re-pointed to same-programme version
+SC	T142	SEN-73-30	Ng-95_Nig-73-30	Sn-6_Sen-73-30	re-pointed to same-programme version
+LC	T29	GHALL-ADEPA	Gh1-10_Gha-ADEPA	Gh2-44_GhaII-ADEPA	re-pointed to same-programme version
+SC	T144	MAL-FLEUR 11	Sn-2_Sen-Fleur 11	Ml-92_ Mal-FLEUR11	re-pointed to same-programme version
+SC	T126	MWI-ICG 5195	Ml-80_ Mal-ICG 5195	Mlw-37_Mwi-ICG 5195	re-pointed to same-programme version
+SC	T123	MWI-ICG 6888	Ml-83_ Mal-ICG 6888	Mlw-39_Mwi-ICG 6888	re-pointed to same-programme version
+LC	T28	GHA-ICGV 15008	Ug-213_Oug-ICGV 15008	Gh1-70_Gha-ICGV 15008	re-pointed to same-programme version
+SC	T164	GHA-ICGV  15017	Ug-212_Oug-ICGV 15017	Gh1-65_Gha-ICGV 15017	re-pointed to same-programme version
+LC	T74	GHA-ICGV 15033	Ug-206_Oug-ICGV 15033	Gh1-64_Gha-ICGV 15033	re-pointed to same-programme version
+SC	T109	Nig-ICGV 15046	Ug-204_Oug-ICGV 15046	""	no same-programme version genotyped: unmatched
+SC	T159	GHA-ICGV 15046	Ug-204_Oug-ICGV 15046	Gh1-75_Gha-ICGV 15046	re-pointed to same-programme version
+SC	T25	MAL-ICGV 99240	Gh1-30_Gha-ICGV 99240	Ml-69_ Mal-ICGV 99240	re-pointed to same-programme version
+SC	T30	MWI-ICGV SM 07532	Ug-155_Oug-ICGV SM 07532	Mlw-55_Mwi-ICGV SM 07532	re-pointed to same-programme version
+SC	T118	MWI-ICGV SM 07544	Ug-151_Oug-ICGV SM 07544	Mlw-59_Mwi-ICGV SM 07544	re-pointed to same-programme version
+SC	T94	MWI-ICGV SM 08528	Ug-145_Oug-ICGV SM 08528	Mlw-62_Mwi-ICGV SM 08528	re-pointed to same-programme version
+SC	T77	MWI-ICGV SM 08533	Ug-144_Oug-ICGV SM 08533	Mlw-63_Mwi-ICGV SM 08533	re-pointed to same-programme version
+LC	T82	Sen-ICGV SM 10034	Ug-129_Oug-ICGV SM 10034	""	no same-programme version genotyped: unmatched
+SC	T9	MAL-ICGV-86015	Gh2-75_GhaII-ICGV-86015	Ml-76_ Mal-ICGV 86015	re-pointed to same-programme version
+SC	T36	MAL-ICGVIS 13827	Gh1-35_Gha-ICGV-IS 13827	""	no same-programme version genotyped: unmatched
+LC	T19	MZG-ICGV-SM 01711	Mlw-21_Mwi-ICGV-SM 01711	Mz-47_MZG-ICGV-SM 01711	re-pointed to same-programme version
+SC	T40	MZG-ICGV-SM 03520	Mlw-27_Mwi-ICGV-SM 03520	Mz-58_MZG-ICGV-SM 03520	re-pointed to same-programme version
+SC	T120	MZG-ICGV-SM 03530	Mlw-26_Mwi-ICGV-SM 03530	Mz-60_MZG-ICGV-SM 03530	re-pointed to same-programme version
+SC	T136	MZG-JL-24	Ng-86_Nig-JL-24	Mz-52_MZG-JL-24	re-pointed to same-programme version
+SC	T10	GHA-L27	Sn-76_Sen-PrecoL27	""	fuzzy match wrong (GHA-L27 is not PrecoL27); no Ghanaian L27 genotyped: unmatched
+SC	T73	MAL-MWENJE	Mlw-17_Mwi-Mwenje	Ml-99_ Mal-MWENJE	re-pointed to same-programme version
+LC	T2	GHALL-OBOSHIE	Gh1-44_Gha-OBOSHIE	Gh2-43_GhaII-OBOSHIE	re-pointed to same-programme version
+SC	T186	GHALL-YENYAWOSO	Gh1-50_Gha-YENYAWOSO	Gh2-38_GhaII-YENYAWOSO	re-pointed to same-programme version
+LC	T12	OUG-ICGV SM 10034		Ug-129_Oug-ICGV SM 10034	season-1 label typo (0UG for OUG); matched to the Ugandan ICGV SM 10034

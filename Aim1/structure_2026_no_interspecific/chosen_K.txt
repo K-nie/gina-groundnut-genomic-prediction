@@ -1,0 +1,4 @@
+K_min_mean_ce	10
+K_elbow	3
+seed	20260604
+note	after removing the 111 interspecific Senegalese (C3) lines

@@ -1,0 +1,27 @@
+Trait	Target	Within	Cross	Cross / within
+Days to first flower	C1 hypogaea	0.164	0.059	0.361
+Days to first flower	C2 fastigiata	0.209	0.045	0.217
+Days to maturity	C1 hypogaea	0.098	0.014	0.143
+Days to maturity	C2 fastigiata	0.206	-0.017	-0.084
+Early leaf spot severity	C1 hypogaea	0.273	0.202	0.74
+Early leaf spot severity	C2 fastigiata	0.31	0.268	0.863
+Hundred-pod weight	C1 hypogaea	0.338	0.148	0.437
+Hundred-pod weight	C2 fastigiata	0.447	0.192	0.429
+Hundred-seed weight	C1 hypogaea	0.386	0.319	0.827
+Hundred-seed weight	C2 fastigiata	0.322	0.182	0.565
+Late leaf spot severity	C1 hypogaea	0.312	0.245	0.785
+Late leaf spot severity	C2 fastigiata	0.303	0.24	0.792
+Plant height	C1 hypogaea	0.083	0.07	0.84
+Plant height	C2 fastigiata	0.396	0.162	0.41
+Pod length	C1 hypogaea	0.435	0.089	0.204
+Pod length	C2 fastigiata	0.488	0.071	0.145
+Pod width	C1 hypogaea	0.12	0.09	0.754
+Pod width	C2 fastigiata	0.359	0.166	0.463
+Rust severity	C1 hypogaea	0.432	0.214	0.496
+Rust severity	C2 fastigiata	0.369	0.229	0.621
+Seed length	C1 hypogaea	0.379	0.246	0.649
+Seed length	C2 fastigiata	0.169	0.146	0.862
+Seed width	C1 hypogaea	0.339	-0.021	-0.062
+Seed width	C2 fastigiata	0.196	-0.071	-0.363
+Shelling percentage	C1 hypogaea	-0.117	-0.088	0.749
+Shelling percentage	C2 fastigiata	0.218	-0.129	-0.592

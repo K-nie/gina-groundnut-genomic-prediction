@@ -1,0 +1,1434 @@
+season	cycle	env	treatment	accession	rep	block	plot	trait	value	drop_reason
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	1	1	1009	PL_mm		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	1	1	1009	PW_mm		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	1	1	1009	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	1	1	1009	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	1	1	1009	SHpct		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	1	1	1009	SL_mm		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	1	1	1009	SW_mm		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	1	2	1014	DFF		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	1	2	1014	DFPF		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	1	2	1014	DM		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	1	2	1014	PHM_cm		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	1	2	1014	PL_mm		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	1	2	1014	PW_mm		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	1	2	1014	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	1	2	1014	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	1	2	1014	SHpct		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	1	2	1014	SL_mm		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	1	2	1014	SW_mm		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	1	4	1038	PL_mm		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	1	4	1038	PW_mm		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	1	4	1038	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	1	4	1038	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	1	4	1038	SHpct		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	1	4	1038	SL_mm		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	1	4	1038	SW_mm		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	1	6	1069	PL_mm		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	1	6	1069	PW_mm		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	1	6	1069	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	1	6	1069	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	1	6	1069	SHpct		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	1	6	1069	SL_mm		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	1	6	1069	SW_mm		;missing_value
+S1	SC	S1_SC	T147	NIG-ICGVIS 07957	1	9	1100	SHpct		;missing_value
+S1	SC	S1_SC	T116	NIG-T4-83	1	11	1121	PL_mm		;missing_value
+S1	SC	S1_SC	T116	NIG-T4-83	1	11	1121	PW_mm		;missing_value
+S1	SC	S1_SC	T116	NIG-T4-83	1	11	1121	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T116	NIG-T4-83	1	11	1121	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T116	NIG-T4-83	1	11	1121	SHpct		;missing_value
+S1	SC	S1_SC	T116	NIG-T4-83	1	11	1121	SL_mm		;missing_value
+S1	SC	S1_SC	T116	NIG-T4-83	1	11	1121	SW_mm		;missing_value
+S1	SC	S1_SC	T107	OUG-ICGV SM 00537	1	12	1139	PL_mm		;missing_value
+S1	SC	S1_SC	T107	OUG-ICGV SM 00537	1	12	1139	PW_mm		;missing_value
+S1	SC	S1_SC	T107	OUG-ICGV SM 00537	1	12	1139	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T107	OUG-ICGV SM 00537	1	12	1139	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T107	OUG-ICGV SM 00537	1	12	1139	SHpct		;missing_value
+S1	SC	S1_SC	T107	OUG-ICGV SM 00537	1	12	1139	SL_mm		;missing_value
+S1	SC	S1_SC	T107	OUG-ICGV SM 00537	1	12	1139	SW_mm		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	1	14	1162	PL_mm		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	1	14	1162	PW_mm		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	1	14	1162	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	1	14	1162	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	1	14	1162	SHpct		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	1	14	1162	SL_mm		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	1	14	1162	SW_mm		;missing_value
+S1	SC	S1_SC	T21	SEN-LONGHU 1	1	15	1169	PL_mm		;missing_value
+S1	SC	S1_SC	T21	SEN-LONGHU 1	1	15	1169	PW_mm		;missing_value
+S1	SC	S1_SC	T21	SEN-LONGHU 1	1	15	1169	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T21	SEN-LONGHU 1	1	15	1169	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T21	SEN-LONGHU 1	1	15	1169	SHpct		;missing_value
+S1	SC	S1_SC	T21	SEN-LONGHU 1	1	15	1169	SL_mm		;missing_value
+S1	SC	S1_SC	T21	SEN-LONGHU 1	1	15	1169	SW_mm		;missing_value
+S1	SC	S1_SC	T41	SEN-PUNGSAN	1	15	1170	PL_mm		;missing_value
+S1	SC	S1_SC	T41	SEN-PUNGSAN	1	15	1170	PW_mm		;missing_value
+S1	SC	S1_SC	T41	SEN-PUNGSAN	1	15	1170	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T41	SEN-PUNGSAN	1	15	1170	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T41	SEN-PUNGSAN	1	15	1170	SHpct		;missing_value
+S1	SC	S1_SC	T41	SEN-PUNGSAN	1	15	1170	SL_mm		;missing_value
+S1	SC	S1_SC	T41	SEN-PUNGSAN	1	15	1170	SW_mm		;missing_value
+S1	SC	S1_SC	T52	TOG-HG92	1	16	1183	PL_mm		;missing_value
+S1	SC	S1_SC	T52	TOG-HG92	1	16	1183	PW_mm		;missing_value
+S1	SC	S1_SC	T52	TOG-HG92	1	16	1183	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T52	TOG-HG92	1	16	1183	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T52	TOG-HG92	1	16	1183	SHpct		;missing_value
+S1	SC	S1_SC	T52	TOG-HG92	1	16	1183	SL_mm		;missing_value
+S1	SC	S1_SC	T52	TOG-HG92	1	16	1183	SW_mm		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	1	16	1186	PL_mm		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	1	16	1186	PW_mm		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	1	16	1186	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	1	16	1186	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	1	16	1186	SHpct		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	1	16	1186	SL_mm		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	1	16	1186	SW_mm		;missing_value
+S1	SC	S1_SC	T21	SEN-LONGHU 1	2	1	2011	PL_mm		;missing_value
+S1	SC	S1_SC	T21	SEN-LONGHU 1	2	1	2011	PW_mm		;missing_value
+S1	SC	S1_SC	T21	SEN-LONGHU 1	2	1	2011	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T21	SEN-LONGHU 1	2	1	2011	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T21	SEN-LONGHU 1	2	1	2011	SHpct		;missing_value
+S1	SC	S1_SC	T21	SEN-LONGHU 1	2	1	2011	SL_mm		;missing_value
+S1	SC	S1_SC	T21	SEN-LONGHU 1	2	1	2011	SW_mm		;missing_value
+S1	SC	S1_SC	T41	SEN-PUNGSAN	2	2	2016	PL_mm		;missing_value
+S1	SC	S1_SC	T41	SEN-PUNGSAN	2	2	2016	PW_mm		;missing_value
+S1	SC	S1_SC	T41	SEN-PUNGSAN	2	2	2016	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T41	SEN-PUNGSAN	2	2	2016	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T41	SEN-PUNGSAN	2	2	2016	SHpct		;missing_value
+S1	SC	S1_SC	T41	SEN-PUNGSAN	2	2	2016	SL_mm		;missing_value
+S1	SC	S1_SC	T41	SEN-PUNGSAN	2	2	2016	SW_mm		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	2	3	2032	PL_mm		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	2	3	2032	PW_mm		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	2	3	2032	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	2	3	2032	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	2	3	2032	SHpct		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	2	3	2032	SL_mm		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	2	3	2032	SW_mm		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	2	9	2105	PL_mm		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	2	9	2105	PW_mm		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	2	9	2105	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	2	9	2105	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	2	9	2105	SHpct		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	2	9	2105	SL_mm		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	2	9	2105	SW_mm		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	2	10	2113	PL_mm		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	2	10	2113	PW_mm		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	2	10	2113	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	2	10	2113	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	2	10	2113	SHpct		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	2	10	2113	SL_mm		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	2	10	2113	SW_mm		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	2	10	2114	PL_mm		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	2	10	2114	PW_mm		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	2	10	2114	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	2	10	2114	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	2	10	2114	SHpct		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	2	10	2114	SL_mm		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	2	10	2114	SW_mm		;missing_value
+S1	SC	S1_SC	T52	TOG-HG92	2	12	2136	PL_mm		;missing_value
+S1	SC	S1_SC	T52	TOG-HG92	2	12	2136	PW_mm		;missing_value
+S1	SC	S1_SC	T52	TOG-HG92	2	12	2136	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T52	TOG-HG92	2	12	2136	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T52	TOG-HG92	2	12	2136	SHpct		;missing_value
+S1	SC	S1_SC	T52	TOG-HG92	2	12	2136	SL_mm		;missing_value
+S1	SC	S1_SC	T52	TOG-HG92	2	12	2136	SW_mm		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	2	13	2152	PL_mm		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	2	13	2152	PW_mm		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	2	13	2152	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	2	13	2152	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	2	13	2152	SHpct		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	2	13	2152	SL_mm		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	2	13	2152	SW_mm		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	3	1	3010	PL_mm		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	3	1	3010	PW_mm		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	3	1	3010	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	3	1	3010	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	3	1	3010	SHpct		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	3	1	3010	SL_mm		;missing_value
+S1	SC	S1_SC	T184	ZAM-6	3	1	3010	SW_mm		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	3	2	3022	PL_mm		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	3	2	3022	PW_mm		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	3	2	3022	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	3	2	3022	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	3	2	3022	SHpct		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	3	2	3022	SL_mm		;missing_value
+S1	SC	S1_SC	T104	GHA-ICGV-IS 13081	3	2	3022	SW_mm		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	3	3	3031	PL_mm		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	3	3	3031	PW_mm		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	3	3	3031	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	3	3	3031	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	3	3	3031	SHpct		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	3	3	3031	SL_mm		;missing_value
+S1	SC	S1_SC	T190	SEN-BOULKOUSS	3	3	3031	SW_mm		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	3	4	3038	PL_mm		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	3	4	3038	PW_mm		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	3	4	3038	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	3	4	3038	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	3	4	3038	SHpct		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	3	4	3038	SL_mm		;missing_value
+S1	SC	S1_SC	T140	MAL-ICGVIS 09996	3	4	3038	SW_mm		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	3	10	3115	DFF		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	3	10	3115	DFPF		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	3	10	3115	DM		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	3	10	3115	PHM_cm		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	3	10	3115	PL_mm		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	3	10	3115	PW_mm		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	3	10	3115	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	3	10	3115	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	3	10	3115	SHpct		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	3	10	3115	SL_mm		;missing_value
+S1	SC	S1_SC	T189	GHALL-ICGV 13077	3	10	3115	SW_mm		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	3	11	3126	PL_mm		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	3	11	3126	PW_mm		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	3	11	3126	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	3	11	3126	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	3	11	3126	SHpct		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	3	11	3126	SL_mm		;missing_value
+S1	SC	S1_SC	T115	Oug-ICGV SM 10005	3	11	3126	SW_mm		;missing_value
+S1	SC	S1_SC	T152	OUG-ICGV SM 05702	3	11	3129	PL_mm		;missing_value
+S1	SC	S1_SC	T152	OUG-ICGV SM 05702	3	11	3129	PW_mm		;missing_value
+S1	SC	S1_SC	T152	OUG-ICGV SM 05702	3	11	3129	PlantPodWgt		;missing_value
+S1	SC	S1_SC	T152	OUG-ICGV SM 05702	3	11	3129	PlantSeedWgt		;missing_value
+S1	SC	S1_SC	T152	OUG-ICGV SM 05702	3	11	3129	SHpct		;missing_value
+S1	SC	S1_SC	T152	OUG-ICGV SM 05702	3	11	3129	SL_mm		;missing_value
+S1	SC	S1_SC	T152	OUG-ICGV SM 05702	3	11	3129	SW_mm		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	1	1	1002	DFF		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	1	1	1002	DFPF		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	1	1	1002	DM		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	1	1	1002	PHM_cm		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	1	1	1002	PL_mm		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	1	1	1002	PW_mm		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	1	1	1002	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	1	1	1002	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	1	1	1002	SHpct		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	1	1	1002	SL_mm		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	1	1	1002	SW_mm		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	1	6	1052	PL_mm		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	1	6	1052	PW_mm		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	1	6	1052	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	1	6	1052	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	1	6	1052	SHpct		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	1	6	1052	SL_mm		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	1	6	1052	SW_mm		;missing_value
+S1	LC	S1_LC	T8	OUG-SGV 0023 UG	1	8	1072	DFF		;missing_value
+S1	LC	S1_LC	T8	OUG-SGV 0023 UG	1	8	1072	DFPF		;missing_value
+S1	LC	S1_LC	T8	OUG-SGV 0023 UG	1	8	1072	DM		;missing_value
+S1	LC	S1_LC	T8	OUG-SGV 0023 UG	1	8	1072	PHM_cm		;missing_value
+S1	LC	S1_LC	T8	OUG-SGV 0023 UG	1	8	1072	PL_mm		;missing_value
+S1	LC	S1_LC	T8	OUG-SGV 0023 UG	1	8	1072	PW_mm		;missing_value
+S1	LC	S1_LC	T8	OUG-SGV 0023 UG	1	8	1072	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T8	OUG-SGV 0023 UG	1	8	1072	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T8	OUG-SGV 0023 UG	1	8	1072	SHpct		;missing_value
+S1	LC	S1_LC	T8	OUG-SGV 0023 UG	1	8	1072	SL_mm		;missing_value
+S1	LC	S1_LC	T8	OUG-SGV 0023 UG	1	8	1072	SW_mm		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	1	9	1081	PL_mm		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	1	9	1081	PW_mm		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	1	9	1081	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	1	9	1081	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	1	9	1081	SHpct		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	1	9	1081	SL_mm		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	1	9	1081	SW_mm		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	1	10	1082	PL_mm		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	1	10	1082	PW_mm		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	1	10	1082	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	1	10	1082	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	1	10	1082	SHpct		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	1	10	1082	SL_mm		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	1	10	1082	SW_mm		;missing_value
+S1	LC	S1_LC	T85	TOG-HG100	1	11	1091	PL_mm		;missing_value
+S1	LC	S1_LC	T85	TOG-HG100	1	11	1091	PW_mm		;missing_value
+S1	LC	S1_LC	T85	TOG-HG100	1	11	1091	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T85	TOG-HG100	1	11	1091	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T85	TOG-HG100	1	11	1091	SHpct		;missing_value
+S1	LC	S1_LC	T85	TOG-HG100	1	11	1091	SL_mm		;missing_value
+S1	LC	S1_LC	T85	TOG-HG100	1	11	1091	SW_mm		;missing_value
+S1	LC	S1_LC	T41	GHALL-JENKAAR	2	1	2001	PL_mm		;missing_value
+S1	LC	S1_LC	T41	GHALL-JENKAAR	2	1	2001	PW_mm		;missing_value
+S1	LC	S1_LC	T41	GHALL-JENKAAR	2	1	2001	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T41	GHALL-JENKAAR	2	1	2001	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T41	GHALL-JENKAAR	2	1	2001	SHpct		;missing_value
+S1	LC	S1_LC	T41	GHALL-JENKAAR	2	1	2001	SL_mm		;missing_value
+S1	LC	S1_LC	T41	GHALL-JENKAAR	2	1	2001	SW_mm		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	2	2	2012	PL_mm		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	2	2	2012	PW_mm		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	2	2	2012	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	2	2	2012	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	2	2	2012	SHpct		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	2	2	2012	SL_mm		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	2	2	2012	SW_mm		;missing_value
+S1	LC	S1_LC	T23	MAL-ICG 14630	2	4	2035	PHM_cm		;missing_value
+S1	LC	S1_LC	T23	MAL-ICG 14630	2	4	2035	PL_mm		;missing_value
+S1	LC	S1_LC	T23	MAL-ICG 14630	2	4	2035	PW_mm		;missing_value
+S1	LC	S1_LC	T23	MAL-ICG 14630	2	4	2035	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T23	MAL-ICG 14630	2	4	2035	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T23	MAL-ICG 14630	2	4	2035	SHpct		;missing_value
+S1	LC	S1_LC	T23	MAL-ICG 14630	2	4	2035	SL_mm		;missing_value
+S1	LC	S1_LC	T23	MAL-ICG 14630	2	4	2035	SW_mm		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	2	5	2037	DFF		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	2	5	2037	DFPF		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	2	5	2037	DM		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	2	5	2037	PHM_cm		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	2	5	2037	PL_mm		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	2	5	2037	PW_mm		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	2	5	2037	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	2	5	2037	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	2	5	2037	SHpct		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	2	5	2037	SL_mm		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	2	5	2037	SW_mm		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	2	5	2045	PL_mm		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	2	5	2045	PW_mm		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	2	5	2045	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	2	5	2045	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	2	5	2045	SHpct		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	2	5	2045	SL_mm		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	2	5	2045	SW_mm		;missing_value
+S1	LC	S1_LC	T96	OUG-ICGV 15021	2	6	2050	DFF		;missing_value
+S1	LC	S1_LC	T96	OUG-ICGV 15021	2	6	2050	DFPF		;missing_value
+S1	LC	S1_LC	T96	OUG-ICGV 15021	2	6	2050	DM		;missing_value
+S1	LC	S1_LC	T96	OUG-ICGV 15021	2	6	2050	PHM_cm		;missing_value
+S1	LC	S1_LC	T96	OUG-ICGV 15021	2	6	2050	PL_mm		;missing_value
+S1	LC	S1_LC	T96	OUG-ICGV 15021	2	6	2050	PW_mm		;missing_value
+S1	LC	S1_LC	T96	OUG-ICGV 15021	2	6	2050	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T96	OUG-ICGV 15021	2	6	2050	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T96	OUG-ICGV 15021	2	6	2050	SHpct		;missing_value
+S1	LC	S1_LC	T96	OUG-ICGV 15021	2	6	2050	SL_mm		;missing_value
+S1	LC	S1_LC	T96	OUG-ICGV 15021	2	6	2050	SW_mm		;missing_value
+S1	LC	S1_LC	T3	MAL-ICG 7878	2	7	2057	PL_mm		;missing_value
+S1	LC	S1_LC	T3	MAL-ICG 7878	2	7	2057	PW_mm		;missing_value
+S1	LC	S1_LC	T3	MAL-ICG 7878	2	7	2057	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T3	MAL-ICG 7878	2	7	2057	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T3	MAL-ICG 7878	2	7	2057	SHpct		;missing_value
+S1	LC	S1_LC	T3	MAL-ICG 7878	2	7	2057	SL_mm		;missing_value
+S1	LC	S1_LC	T3	MAL-ICG 7878	2	7	2057	SW_mm		;missing_value
+S1	LC	S1_LC	T55	SEN-TURQUIE2	2	7	2062	PL_mm		;missing_value
+S1	LC	S1_LC	T55	SEN-TURQUIE2	2	7	2062	PW_mm		;missing_value
+S1	LC	S1_LC	T55	SEN-TURQUIE2	2	7	2062	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T55	SEN-TURQUIE2	2	7	2062	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T55	SEN-TURQUIE2	2	7	2062	SHpct		;missing_value
+S1	LC	S1_LC	T55	SEN-TURQUIE2	2	7	2062	SL_mm		;missing_value
+S1	LC	S1_LC	T55	SEN-TURQUIE2	2	7	2062	SW_mm		;missing_value
+S1	LC	S1_LC	T102	OUG-SGV 0084 UG	2	8	2070	PL_mm		;missing_value
+S1	LC	S1_LC	T102	OUG-SGV 0084 UG	2	8	2070	PW_mm		;missing_value
+S1	LC	S1_LC	T102	OUG-SGV 0084 UG	2	8	2070	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T102	OUG-SGV 0084 UG	2	8	2070	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T102	OUG-SGV 0084 UG	2	8	2070	SHpct		;missing_value
+S1	LC	S1_LC	T102	OUG-SGV 0084 UG	2	8	2070	SL_mm		;missing_value
+S1	LC	S1_LC	T102	OUG-SGV 0084 UG	2	8	2070	SW_mm		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	2	11	2095	PL_mm		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	2	11	2095	PW_mm		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	2	11	2095	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	2	11	2095	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	2	11	2095	SHpct		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	2	11	2095	SL_mm		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	2	11	2095	SW_mm		;missing_value
+S1	LC	S1_LC	T20	GHALL-NUMEX 05	3	1	3001	DFF		;missing_value
+S1	LC	S1_LC	T20	GHALL-NUMEX 05	3	1	3001	DFPF		;missing_value
+S1	LC	S1_LC	T20	GHALL-NUMEX 05	3	1	3001	DM		;missing_value
+S1	LC	S1_LC	T20	GHALL-NUMEX 05	3	1	3001	PHM_cm		;missing_value
+S1	LC	S1_LC	T20	GHALL-NUMEX 05	3	1	3001	PL_mm		;missing_value
+S1	LC	S1_LC	T20	GHALL-NUMEX 05	3	1	3001	PW_mm		;missing_value
+S1	LC	S1_LC	T20	GHALL-NUMEX 05	3	1	3001	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T20	GHALL-NUMEX 05	3	1	3001	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T20	GHALL-NUMEX 05	3	1	3001	SHpct		;missing_value
+S1	LC	S1_LC	T20	GHALL-NUMEX 05	3	1	3001	SL_mm		;missing_value
+S1	LC	S1_LC	T20	GHALL-NUMEX 05	3	1	3001	SW_mm		;missing_value
+S1	LC	S1_LC	T55	SEN-TURQUIE2	3	1	3003	PL_mm		;missing_value
+S1	LC	S1_LC	T55	SEN-TURQUIE2	3	1	3003	PW_mm		;missing_value
+S1	LC	S1_LC	T55	SEN-TURQUIE2	3	1	3003	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T55	SEN-TURQUIE2	3	1	3003	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T55	SEN-TURQUIE2	3	1	3003	SHpct		;missing_value
+S1	LC	S1_LC	T55	SEN-TURQUIE2	3	1	3003	SL_mm		;missing_value
+S1	LC	S1_LC	T55	SEN-TURQUIE2	3	1	3003	SW_mm		;missing_value
+S1	LC	S1_LC	T35	SEN-OZZIE	3	2	3012	PL_mm		;missing_value
+S1	LC	S1_LC	T35	SEN-OZZIE	3	2	3012	PW_mm		;missing_value
+S1	LC	S1_LC	T35	SEN-OZZIE	3	2	3012	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T35	SEN-OZZIE	3	2	3012	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T35	SEN-OZZIE	3	2	3012	SHpct		;missing_value
+S1	LC	S1_LC	T35	SEN-OZZIE	3	2	3012	SL_mm		;missing_value
+S1	LC	S1_LC	T35	SEN-OZZIE	3	2	3012	SW_mm		;missing_value
+S1	LC	S1_LC	T36	OUG-88711	3	2	3018	PL_mm		;missing_value
+S1	LC	S1_LC	T36	OUG-88711	3	2	3018	PW_mm		;missing_value
+S1	LC	S1_LC	T36	OUG-88711	3	2	3018	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T36	OUG-88711	3	2	3018	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T36	OUG-88711	3	2	3018	SHpct		;missing_value
+S1	LC	S1_LC	T36	OUG-88711	3	2	3018	SL_mm		;missing_value
+S1	LC	S1_LC	T36	OUG-88711	3	2	3018	SW_mm		;missing_value
+S1	LC	S1_LC	T21	SEN-HUAYU 33	3	3	3022	PL_mm		;missing_value
+S1	LC	S1_LC	T21	SEN-HUAYU 33	3	3	3022	PW_mm		;missing_value
+S1	LC	S1_LC	T21	SEN-HUAYU 33	3	3	3022	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T21	SEN-HUAYU 33	3	3	3022	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T21	SEN-HUAYU 33	3	3	3022	SHpct		;missing_value
+S1	LC	S1_LC	T21	SEN-HUAYU 33	3	3	3022	SL_mm		;missing_value
+S1	LC	S1_LC	T21	SEN-HUAYU 33	3	3	3022	SW_mm		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	3	3	3023	DFF		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	3	3	3023	DFPF		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	3	3	3023	DM		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	3	3	3023	PHM_cm		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	3	3	3023	PL_mm		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	3	3	3023	PW_mm		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	3	3	3023	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	3	3	3023	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	3	3	3023	SHpct		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	3	3	3023	SL_mm		;missing_value
+S1	LC	S1_LC	T12	0UG-ICGV SM 10034	3	3	3023	SW_mm		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	3	4	3034	PL_mm		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	3	4	3034	PW_mm		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	3	4	3034	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	3	4	3034	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	3	4	3034	SHpct		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	3	4	3034	SL_mm		;missing_value
+S1	LC	S1_LC	T88	SEN-CHARWMON	3	4	3034	SW_mm		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	3	5	3037	PL_mm		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	3	5	3037	PW_mm		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	3	5	3037	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	3	5	3037	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	3	5	3037	SHpct		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	3	5	3037	SL_mm		;missing_value
+S1	LC	S1_LC	T25	SEN-DOGO-CHIN4	3	5	3037	SW_mm		;missing_value
+S1	LC	S1_LC	T92	ZAM-ICGV-SM-0128	3	5	3045	PL_mm		;missing_value
+S1	LC	S1_LC	T92	ZAM-ICGV-SM-0128	3	5	3045	PW_mm		;missing_value
+S1	LC	S1_LC	T92	ZAM-ICGV-SM-0128	3	5	3045	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T92	ZAM-ICGV-SM-0128	3	5	3045	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T92	ZAM-ICGV-SM-0128	3	5	3045	SHpct		;missing_value
+S1	LC	S1_LC	T92	ZAM-ICGV-SM-0128	3	5	3045	SL_mm		;missing_value
+S1	LC	S1_LC	T92	ZAM-ICGV-SM-0128	3	5	3045	SW_mm		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	3	6	3050	PL_mm		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	3	6	3050	PW_mm		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	3	6	3050	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	3	6	3050	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	3	6	3050	SHpct		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	3	6	3050	SL_mm		;missing_value
+S1	LC	S1_LC	T38	OUG-BOUNDUCK UG	3	6	3050	SW_mm		;missing_value
+S1	LC	S1_LC	T75	GHA-GAF 1723	3	12	3107	DFF		;missing_value
+S1	LC	S1_LC	T75	GHA-GAF 1723	3	12	3107	DFPF		;missing_value
+S1	LC	S1_LC	T75	GHA-GAF 1723	3	12	3107	DM		;missing_value
+S1	LC	S1_LC	T75	GHA-GAF 1723	3	12	3107	PHM_cm		;missing_value
+S1	LC	S1_LC	T75	GHA-GAF 1723	3	12	3107	PL_mm		;missing_value
+S1	LC	S1_LC	T75	GHA-GAF 1723	3	12	3107	PW_mm		;missing_value
+S1	LC	S1_LC	T75	GHA-GAF 1723	3	12	3107	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T75	GHA-GAF 1723	3	12	3107	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T75	GHA-GAF 1723	3	12	3107	SHpct		;missing_value
+S1	LC	S1_LC	T75	GHA-GAF 1723	3	12	3107	SL_mm		;missing_value
+S1	LC	S1_LC	T75	GHA-GAF 1723	3	12	3107	SW_mm		;missing_value
+S1	LC	S1_LC	T2	GHALL-OBOSHIE	3	12	3108	PL_mm		;missing_value
+S1	LC	S1_LC	T2	GHALL-OBOSHIE	3	12	3108	PW_mm		;missing_value
+S1	LC	S1_LC	T2	GHALL-OBOSHIE	3	12	3108	PlantPodWgt		;missing_value
+S1	LC	S1_LC	T2	GHALL-OBOSHIE	3	12	3108	PlantSeedWgt		;missing_value
+S1	LC	S1_LC	T2	GHALL-OBOSHIE	3	12	3108	SHpct		;missing_value
+S1	LC	S1_LC	T2	GHALL-OBOSHIE	3	12	3108	SL_mm		;missing_value
+S1	LC	S1_LC	T2	GHALL-OBOSHIE	3	12	3108	SW_mm		;missing_value
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	1	12	1139	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	1	12	1139	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	1	12	1139	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	1	12	1139	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	1	12	1139	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	1	12	1139	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	1	12	1139	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	1	12	1139	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	1	12	1139	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	1	12	1139	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	1	12	1139	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	1	12	1139	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	1	12	1139	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	1	12	1139	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	1	12	1139	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	1	12	1144	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	1	12	1144	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	1	12	1144	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	1	12	1144	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	1	12	1144	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	1	12	1144	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	1	12	1144	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	1	12	1144	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	1	12	1144	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	1	12	1144	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	1	12	1144	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	1	12	1144	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	1	12	1144	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	1	12	1144	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	1	12	1144	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	1	15	1169	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	1	15	1169	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	1	15	1169	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	1	15	1169	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	1	15	1169	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	1	15	1169	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	1	15	1169	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	1	15	1169	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	1	15	1169	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	1	15	1169	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	1	15	1169	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	1	15	1169	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	1	15	1169	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	1	15	1169	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	1	15	1169	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	1	16	1186	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	1	16	1186	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	1	16	1186	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	1	16	1186	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	1	16	1186	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	1	16	1186	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	1	16	1186	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	1	16	1186	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	1	16	1186	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	1	16	1186	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	1	16	1186	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	1	16	1186	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	1	16	1186	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	1	16	1186	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	1	16	1186	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	2	17	2011	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	2	17	2011	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	2	17	2011	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	2	17	2011	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	2	17	2011	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	2	17	2011	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	2	17	2011	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	2	17	2011	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	2	17	2011	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	2	17	2011	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	2	17	2011	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	2	17	2011	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	2	17	2011	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	2	17	2011	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	2	17	2011	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	2	18	2016	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	2	18	2016	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	2	18	2016	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	2	18	2016	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	2	18	2016	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	2	18	2016	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	2	18	2016	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	2	18	2016	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	2	18	2016	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	2	18	2016	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	2	18	2016	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	2	18	2016	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	2	18	2016	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	2	18	2016	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	2	18	2016	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	2	19	2025	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	2	19	2025	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	2	19	2025	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	2	19	2025	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	2	19	2025	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	2	19	2025	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	2	19	2025	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	2	19	2025	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	2	19	2025	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	2	19	2025	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	2	19	2025	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	2	19	2025	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	2	19	2025	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	2	19	2025	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	2	19	2025	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T156	MWI-ICGV SM 07533	2	21	2055	SHpct		;missing_value
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	2	24	2085	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	2	24	2085	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	2	24	2085	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	2	24	2085	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	2	24	2085	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	2	24	2085	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	2	24	2085	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	2	24	2085	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	2	24	2085	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	2	24	2085	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	2	24	2085	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	2	24	2085	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	2	24	2085	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	2	24	2085	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	2	24	2085	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	2	24	2089	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	2	24	2089	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	2	24	2089	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	2	24	2089	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	2	24	2089	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	2	24	2089	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	2	24	2089	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	2	24	2089	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	2	24	2089	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	2	24	2089	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	2	24	2089	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	2	24	2089	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	2	24	2089	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	2	24	2089	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	2	24	2089	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	2	25	2105	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	2	25	2105	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	2	25	2105	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	2	25	2105	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	2	25	2105	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	2	25	2105	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	2	25	2105	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	2	25	2105	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	2	25	2105	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	2	25	2105	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	2	25	2105	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	2	25	2105	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	2	25	2105	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	2	25	2105	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	2	25	2105	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	2	26	2114	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	2	26	2114	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	2	26	2114	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	2	26	2114	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	2	26	2114	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	2	26	2114	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	2	26	2114	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	2	26	2114	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	2	26	2114	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	2	26	2114	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	2	26	2114	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	2	26	2114	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	2	26	2114	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	2	26	2114	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	2	26	2114	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	2	28	2142	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	2	28	2142	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	2	28	2142	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	2	28	2142	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	2	28	2142	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	2	28	2142	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	2	28	2142	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	2	28	2142	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	2	28	2142	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	2	28	2142	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	2	28	2142	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	2	28	2142	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	2	28	2142	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	2	28	2142	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	2	28	2142	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T54	MZG-CBA 13001	2	32	2186	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T54	MZG-CBA 13001	2	32	2186	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T54	MZG-CBA 13001	2	32	2186	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T54	MZG-CBA 13001	2	32	2186	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T54	MZG-CBA 13001	2	32	2186	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T54	MZG-CBA 13001	2	32	2186	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T54	MZG-CBA 13001	2	32	2186	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T54	MZG-CBA 13001	2	32	2186	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T54	MZG-CBA 13001	2	32	2186	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T54	MZG-CBA 13001	2	32	2186	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T54	MZG-CBA 13001	2	32	2186	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T54	MZG-CBA 13001	2	32	2186	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T54	MZG-CBA 13001	2	32	2186	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T54	MZG-CBA 13001	2	32	2186	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T54	MZG-CBA 13001	2	32	2186	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T84	MZG-ICGV-SM 01513	2	32	2187	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T84	MZG-ICGV-SM 01513	2	32	2187	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T84	MZG-ICGV-SM 01513	2	32	2187	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T84	MZG-ICGV-SM 01513	2	32	2187	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T84	MZG-ICGV-SM 01513	2	32	2187	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T84	MZG-ICGV-SM 01513	2	32	2187	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T84	MZG-ICGV-SM 01513	2	32	2187	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T84	MZG-ICGV-SM 01513	2	32	2187	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T84	MZG-ICGV-SM 01513	2	32	2187	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T84	MZG-ICGV-SM 01513	2	32	2187	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T84	MZG-ICGV-SM 01513	2	32	2187	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T84	MZG-ICGV-SM 01513	2	32	2187	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T84	MZG-ICGV-SM 01513	2	32	2187	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T84	MZG-ICGV-SM 01513	2	32	2187	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T84	MZG-ICGV-SM 01513	2	32	2187	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T85	NIG-TM-H-94	2	32	2192	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T85	NIG-TM-H-94	2	32	2192	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T85	NIG-TM-H-94	2	32	2192	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T85	NIG-TM-H-94	2	32	2192	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T85	NIG-TM-H-94	2	32	2192	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T85	NIG-TM-H-94	2	32	2192	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T85	NIG-TM-H-94	2	32	2192	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T85	NIG-TM-H-94	2	32	2192	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T85	NIG-TM-H-94	2	32	2192	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T85	NIG-TM-H-94	2	32	2192	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T85	NIG-TM-H-94	2	32	2192	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T85	NIG-TM-H-94	2	32	2192	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T85	NIG-TM-H-94	2	32	2192	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T85	NIG-TM-H-94	2	32	2192	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T85	NIG-TM-H-94	2	32	2192	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	3	33	3010	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	3	33	3010	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	3	33	3010	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	3	33	3010	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	3	33	3010	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	3	33	3010	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	3	33	3010	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	3	33	3010	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	3	33	3010	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	3	33	3010	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	3	33	3010	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	3	33	3010	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	3	33	3010	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	3	33	3010	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T184	ZAM-6	3	33	3010	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T140	MAL-ICGVIS 09996	3	36	3038	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T140	MAL-ICGVIS 09996	3	36	3038	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T140	MAL-ICGVIS 09996	3	36	3038	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T140	MAL-ICGVIS 09996	3	36	3038	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T140	MAL-ICGVIS 09996	3	36	3038	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T140	MAL-ICGVIS 09996	3	36	3038	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T140	MAL-ICGVIS 09996	3	36	3038	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T140	MAL-ICGVIS 09996	3	36	3038	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T140	MAL-ICGVIS 09996	3	36	3038	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T140	MAL-ICGVIS 09996	3	36	3038	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T140	MAL-ICGVIS 09996	3	36	3038	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T140	MAL-ICGVIS 09996	3	36	3038	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T140	MAL-ICGVIS 09996	3	36	3038	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T140	MAL-ICGVIS 09996	3	36	3038	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T140	MAL-ICGVIS 09996	3	36	3038	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T97	GHALL-ICGV-IS-1300	3	37	3056	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T97	GHALL-ICGV-IS-1300	3	37	3056	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T97	GHALL-ICGV-IS-1300	3	37	3056	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T97	GHALL-ICGV-IS-1300	3	37	3056	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T97	GHALL-ICGV-IS-1300	3	37	3056	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T97	GHALL-ICGV-IS-1300	3	37	3056	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T97	GHALL-ICGV-IS-1300	3	37	3056	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T97	GHALL-ICGV-IS-1300	3	37	3056	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T97	GHALL-ICGV-IS-1300	3	37	3056	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T97	GHALL-ICGV-IS-1300	3	37	3056	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T97	GHALL-ICGV-IS-1300	3	37	3056	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T97	GHALL-ICGV-IS-1300	3	37	3056	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T97	GHALL-ICGV-IS-1300	3	37	3056	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T97	GHALL-ICGV-IS-1300	3	37	3056	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T97	GHALL-ICGV-IS-1300	3	37	3056	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T134	NIG-ICGV 94434	3	38	3063	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T134	NIG-ICGV 94434	3	38	3063	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T134	NIG-ICGV 94434	3	38	3063	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T134	NIG-ICGV 94434	3	38	3063	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T134	NIG-ICGV 94434	3	38	3063	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T134	NIG-ICGV 94434	3	38	3063	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T134	NIG-ICGV 94434	3	38	3063	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T134	NIG-ICGV 94434	3	38	3063	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T134	NIG-ICGV 94434	3	38	3063	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T134	NIG-ICGV 94434	3	38	3063	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T134	NIG-ICGV 94434	3	38	3063	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T134	NIG-ICGV 94434	3	38	3063	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T134	NIG-ICGV 94434	3	38	3063	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T134	NIG-ICGV 94434	3	38	3063	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T134	NIG-ICGV 94434	3	38	3063	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	3	39	3075	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	3	39	3075	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	3	39	3075	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	3	39	3075	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	3	39	3075	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	3	39	3075	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	3	39	3075	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	3	39	3075	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	3	39	3075	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	3	39	3075	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	3	39	3075	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	3	39	3075	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	3	39	3075	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	3	39	3075	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T41	SEN-PUNGSAN	3	39	3075	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T63	SEN-L4	3	41	3099	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T63	SEN-L4	3	41	3099	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T63	SEN-L4	3	41	3099	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T63	SEN-L4	3	41	3099	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T63	SEN-L4	3	41	3099	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T63	SEN-L4	3	41	3099	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T63	SEN-L4	3	41	3099	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T63	SEN-L4	3	41	3099	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T63	SEN-L4	3	41	3099	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T63	SEN-L4	3	41	3099	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T63	SEN-L4	3	41	3099	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T63	SEN-L4	3	41	3099	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T63	SEN-L4	3	41	3099	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T63	SEN-L4	3	41	3099	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T63	SEN-L4	3	41	3099	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	3	42	3115	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	3	42	3115	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	3	42	3115	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	3	42	3115	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	3	42	3115	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	3	42	3115	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	3	42	3115	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	3	42	3115	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	3	42	3115	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	3	42	3115	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	3	42	3115	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	3	42	3115	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	3	42	3115	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	3	42	3115	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T189	GHALL-ICGV 13077	3	42	3115	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T64	OUG-ICGV SM 06518	3	42	3119	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T64	OUG-ICGV SM 06518	3	42	3119	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T64	OUG-ICGV SM 06518	3	42	3119	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T64	OUG-ICGV SM 06518	3	42	3119	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T64	OUG-ICGV SM 06518	3	42	3119	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T64	OUG-ICGV SM 06518	3	42	3119	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T64	OUG-ICGV SM 06518	3	42	3119	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T64	OUG-ICGV SM 06518	3	42	3119	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T64	OUG-ICGV SM 06518	3	42	3119	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T64	OUG-ICGV SM 06518	3	42	3119	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T64	OUG-ICGV SM 06518	3	42	3119	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T64	OUG-ICGV SM 06518	3	42	3119	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T64	OUG-ICGV SM 06518	3	42	3119	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T64	OUG-ICGV SM 06518	3	42	3119	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T64	OUG-ICGV SM 06518	3	42	3119	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	3	43	3126	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	3	43	3126	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	3	43	3126	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	3	43	3126	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	3	43	3126	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	3	43	3126	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	3	43	3126	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	3	43	3126	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	3	43	3126	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	3	43	3126	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	3	43	3126	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	3	43	3126	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	3	43	3126	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	3	43	3126	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T115	Oug-ICGV SM 10005	3	43	3126	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T44	MWI-ICGV SM 99594	3	43	3128	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T44	MWI-ICGV SM 99594	3	43	3128	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T44	MWI-ICGV SM 99594	3	43	3128	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T44	MWI-ICGV SM 99594	3	43	3128	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T44	MWI-ICGV SM 99594	3	43	3128	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T44	MWI-ICGV SM 99594	3	43	3128	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T44	MWI-ICGV SM 99594	3	43	3128	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T44	MWI-ICGV SM 99594	3	43	3128	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T44	MWI-ICGV SM 99594	3	43	3128	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T44	MWI-ICGV SM 99594	3	43	3128	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T44	MWI-ICGV SM 99594	3	43	3128	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T44	MWI-ICGV SM 99594	3	43	3128	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T44	MWI-ICGV SM 99594	3	43	3128	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T44	MWI-ICGV SM 99594	3	43	3128	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T44	MWI-ICGV SM 99594	3	43	3128	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	3	43	3129	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	3	43	3129	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	3	43	3129	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	3	43	3129	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	3	43	3129	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	3	43	3129	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	3	43	3129	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	3	43	3129	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	3	43	3129	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	3	43	3129	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	3	43	3129	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	3	43	3129	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	3	43	3129	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	3	43	3129	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T152	OUG-ICGV SM 05702	3	43	3129	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	3	45	3146	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	3	45	3146	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	3	45	3146	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	3	45	3146	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	3	45	3146	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	3	45	3146	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	3	45	3146	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	3	45	3146	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	3	45	3146	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	3	45	3146	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	3	45	3146	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	3	45	3146	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	3	45	3146	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	3	45	3146	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T21	SEN-LONGHU 1	3	45	3146	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	3	45	3151	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	3	45	3151	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	3	45	3151	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	3	45	3151	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	3	45	3151	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	3	45	3151	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	3	45	3151	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	3	45	3151	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	3	45	3151	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	3	45	3151	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	3	45	3151	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	3	45	3151	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	3	45	3151	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	3	45	3151	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T130	SEN-78-936	3	45	3151	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	3	47	3170	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	3	47	3170	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	3	47	3170	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	3	47	3170	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	3	47	3170	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	3	47	3170	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	3	47	3170	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	3	47	3170	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	3	47	3170	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	3	47	3170	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	3	47	3170	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	3	47	3170	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	3	47	3170	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	3	47	3170	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T107	OUG-ICGV SM 00537	3	47	3170	SW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T59	OUG-ACHOLI WHITE	3	47	3174	D50pcF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T59	OUG-ACHOLI WHITE	3	47	3174	DFF		;missing_value;plot_all_zero
+S2	SC	S2_SC	T59	OUG-ACHOLI WHITE	3	47	3174	DM		;missing_value;plot_all_zero
+S2	SC	S2_SC	T59	OUG-ACHOLI WHITE	3	47	3174	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T59	OUG-ACHOLI WHITE	3	47	3174	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T59	OUG-ACHOLI WHITE	3	47	3174	PHM_cm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T59	OUG-ACHOLI WHITE	3	47	3174	PL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T59	OUG-ACHOLI WHITE	3	47	3174	PW_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T59	OUG-ACHOLI WHITE	3	47	3174	PlantStdE	0	;plot_all_zero
+S2	SC	S2_SC	T59	OUG-ACHOLI WHITE	3	47	3174	PlantStdM	0	;plot_all_zero
+S2	SC	S2_SC	T59	OUG-ACHOLI WHITE	3	47	3174	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T59	OUG-ACHOLI WHITE	3	47	3174	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	SC	S2_SC	T59	OUG-ACHOLI WHITE	3	47	3174	SHpct		;missing_value;plot_all_zero
+S2	SC	S2_SC	T59	OUG-ACHOLI WHITE	3	47	3174	SL_mm		;missing_value;plot_all_zero
+S2	SC	S2_SC	T59	OUG-ACHOLI WHITE	3	47	3174	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	1	1	1002	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	1	1	1002	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	1	1	1002	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	1	1	1002	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	1	1	1002	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	1	1	1002	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	1	1	1002	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	1	1	1002	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	1	1	1002	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	1	1	1002	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	1	1	1002	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	1	1	1002	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	1	1	1002	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	1	1	1002	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	1	1	1002	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	1	3	1023	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	1	3	1023	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	1	3	1023	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	1	3	1023	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	1	3	1023	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	1	3	1023	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	1	3	1023	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	1	3	1023	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	1	3	1023	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	1	3	1023	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	1	3	1023	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	1	3	1023	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	1	3	1023	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	1	3	1023	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	1	3	1023	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	1	6	1052	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	1	6	1052	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	1	6	1052	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	1	6	1052	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	1	6	1052	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	1	6	1052	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	1	6	1052	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	1	6	1052	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	1	6	1052	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	1	6	1052	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	1	6	1052	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	1	6	1052	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	1	6	1052	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	1	6	1052	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	1	6	1052	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	1	7	1055	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	1	7	1055	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	1	7	1055	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	1	7	1055	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	1	7	1055	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	1	7	1055	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	1	7	1055	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	1	7	1055	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	1	7	1055	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	1	7	1055	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	1	7	1055	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	1	7	1055	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	1	7	1055	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	1	7	1055	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	1	7	1055	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T64	OUG-SGV 990400 UG	1	9	1076	Hundred_PodWgt_g		;missing_value
+S2	LC	S2_LC	T64	OUG-SGV 990400 UG	1	9	1076	SHpct		;missing_value
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	1	10	1082	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	1	10	1082	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	1	10	1082	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	1	10	1082	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	1	10	1082	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	1	10	1082	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	1	10	1082	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	1	10	1082	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	1	10	1082	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	1	10	1082	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	1	10	1082	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	1	10	1082	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	1	10	1082	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	1	10	1082	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	1	10	1082	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	1	11	1096	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	1	11	1096	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	1	11	1096	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	1	11	1096	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	1	11	1096	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	1	11	1096	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	1	11	1096	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	1	11	1096	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	1	11	1096	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	1	11	1096	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	1	11	1096	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	1	11	1096	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	1	11	1096	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	1	11	1096	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	1	11	1096	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	1	11	1098	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	1	11	1098	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	1	11	1098	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	1	11	1098	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	1	11	1098	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	1	11	1098	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	1	11	1098	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	1	11	1098	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	1	11	1098	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	1	11	1098	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	1	11	1098	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	1	11	1098	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	1	11	1098	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	1	11	1098	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	1	11	1098	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	2	14	2012	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	2	14	2012	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	2	14	2012	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	2	14	2012	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	2	14	2012	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	2	14	2012	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	2	14	2012	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	2	14	2012	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	2	14	2012	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	2	14	2012	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	2	14	2012	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	2	14	2012	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	2	14	2012	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	2	14	2012	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	2	14	2012	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	2	15	2021	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	2	15	2021	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	2	15	2021	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	2	15	2021	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	2	15	2021	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	2	15	2021	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	2	15	2021	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	2	15	2021	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	2	15	2021	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	2	15	2021	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	2	15	2021	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	2	15	2021	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	2	15	2021	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	2	15	2021	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	2	15	2021	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	2	16	2030	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	2	16	2030	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	2	16	2030	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	2	16	2030	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	2	16	2030	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	2	16	2030	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	2	16	2030	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	2	16	2030	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	2	16	2030	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	2	16	2030	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	2	16	2030	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	2	16	2030	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	2	16	2030	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	2	16	2030	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	2	16	2030	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	2	17	2037	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	2	17	2037	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	2	17	2037	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	2	17	2037	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	2	17	2037	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	2	17	2037	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	2	17	2037	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	2	17	2037	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	2	17	2037	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	2	17	2037	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	2	17	2037	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	2	17	2037	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	2	17	2037	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	2	17	2037	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	2	17	2037	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	2	17	2042	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	2	17	2042	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	2	17	2042	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	2	17	2042	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	2	17	2042	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	2	17	2042	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	2	17	2042	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	2	17	2042	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	2	17	2042	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	2	17	2042	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	2	17	2042	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	2	17	2042	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	2	17	2042	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	2	17	2042	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	2	17	2042	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	2	17	2043	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	2	17	2043	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	2	17	2043	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	2	17	2043	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	2	17	2043	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	2	17	2043	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	2	17	2043	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	2	17	2043	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	2	17	2043	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	2	17	2043	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	2	17	2043	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	2	17	2043	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	2	17	2043	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	2	17	2043	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	2	17	2043	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	2	17	2045	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	2	17	2045	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	2	17	2045	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	2	17	2045	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	2	17	2045	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	2	17	2045	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	2	17	2045	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	2	17	2045	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	2	17	2045	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	2	17	2045	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	2	17	2045	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	2	17	2045	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	2	17	2045	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	2	17	2045	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	2	17	2045	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	2	18	2050	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	2	18	2050	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	2	18	2050	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	2	18	2050	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	2	18	2050	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	2	18	2050	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	2	18	2050	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	2	18	2050	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	2	18	2050	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	2	18	2050	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	2	18	2050	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	2	18	2050	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	2	18	2050	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	2	18	2050	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	2	18	2050	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	2	19	2062	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	2	19	2062	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	2	19	2062	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	2	19	2062	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	2	19	2062	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	2	19	2062	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	2	19	2062	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	2	19	2062	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	2	19	2062	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	2	19	2062	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	2	19	2062	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	2	19	2062	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	2	19	2062	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	2	19	2062	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	2	19	2062	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	2	20	2064	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	2	20	2064	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	2	20	2064	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	2	20	2064	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	2	20	2064	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	2	20	2064	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	2	20	2064	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	2	20	2064	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	2	20	2064	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	2	20	2064	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	2	20	2064	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	2	20	2064	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	2	20	2064	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	2	20	2064	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	2	20	2064	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	2	23	2095	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	2	23	2095	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	2	23	2095	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	2	23	2095	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	2	23	2095	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	2	23	2095	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	2	23	2095	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	2	23	2095	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	2	23	2095	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	2	23	2095	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	2	23	2095	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	2	23	2095	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	2	23	2095	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	2	23	2095	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	2	23	2095	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	3	25	3001	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	3	25	3001	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	3	25	3001	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	3	25	3001	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	3	25	3001	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	3	25	3001	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	3	25	3001	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	3	25	3001	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	3	25	3001	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	3	25	3001	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	3	25	3001	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	3	25	3001	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	3	25	3001	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	3	25	3001	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T20	GHALL-NUMEX 05	3	25	3001	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	3	25	3003	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	3	25	3003	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	3	25	3003	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	3	25	3003	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	3	25	3003	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	3	25	3003	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	3	25	3003	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	3	25	3003	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	3	25	3003	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	3	25	3003	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	3	25	3003	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	3	25	3003	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	3	25	3003	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	3	25	3003	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T55	SEN-TURQUIE2	3	25	3003	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T43	ZAM-ICG-13099	3	25	3004	Hundred_PodWgt_g		;missing_value
+S2	LC	S2_LC	T43	ZAM-ICG-13099	3	25	3004	Hundred_SeedWgt_g		;missing_value
+S2	LC	S2_LC	T43	ZAM-ICG-13099	3	25	3004	PL_mm		;missing_value
+S2	LC	S2_LC	T43	ZAM-ICG-13099	3	25	3004	PW_mm		;missing_value
+S2	LC	S2_LC	T43	ZAM-ICG-13099	3	25	3004	PlotPodWgt_g		;missing_value
+S2	LC	S2_LC	T43	ZAM-ICG-13099	3	25	3004	PlotSeedWgt_g		;missing_value
+S2	LC	S2_LC	T43	ZAM-ICG-13099	3	25	3004	SHpct		;missing_value
+S2	LC	S2_LC	T43	ZAM-ICG-13099	3	25	3004	SL_mm		;missing_value
+S2	LC	S2_LC	T43	ZAM-ICG-13099	3	25	3004	SW_mm		;missing_value
+S2	LC	S2_LC	T32	MAL ICGV 99029	3	25	3005	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T32	MAL ICGV 99029	3	25	3005	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T32	MAL ICGV 99029	3	25	3005	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T32	MAL ICGV 99029	3	25	3005	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T32	MAL ICGV 99029	3	25	3005	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T32	MAL ICGV 99029	3	25	3005	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T32	MAL ICGV 99029	3	25	3005	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T32	MAL ICGV 99029	3	25	3005	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T32	MAL ICGV 99029	3	25	3005	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T32	MAL ICGV 99029	3	25	3005	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T32	MAL ICGV 99029	3	25	3005	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T32	MAL ICGV 99029	3	25	3005	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T32	MAL ICGV 99029	3	25	3005	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T32	MAL ICGV 99029	3	25	3005	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T32	MAL ICGV 99029	3	25	3005	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	3	27	3022	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	3	27	3022	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	3	27	3022	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	3	27	3022	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	3	27	3022	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	3	27	3022	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	3	27	3022	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	3	27	3022	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	3	27	3022	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	3	27	3022	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	3	27	3022	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	3	27	3022	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	3	27	3022	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	3	27	3022	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T21	SEN-HUAYU 33	3	27	3022	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	3	27	3023	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	3	27	3023	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	3	27	3023	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	3	27	3023	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	3	27	3023	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	3	27	3023	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	3	27	3023	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	3	27	3023	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	3	27	3023	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	3	27	3023	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	3	27	3023	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	3	27	3023	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	3	27	3023	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	3	27	3023	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T12	OUG-ICGV SM 10034	3	27	3023	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	3	28	3034	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	3	28	3034	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	3	28	3034	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	3	28	3034	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	3	28	3034	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	3	28	3034	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	3	28	3034	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	3	28	3034	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	3	28	3034	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	3	28	3034	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	3	28	3034	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	3	28	3034	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	3	28	3034	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	3	28	3034	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T88	SEN-CHARWMON	3	28	3034	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	3	29	3037	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	3	29	3037	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	3	29	3037	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	3	29	3037	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	3	29	3037	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	3	29	3037	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	3	29	3037	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	3	29	3037	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	3	29	3037	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	3	29	3037	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	3	29	3037	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	3	29	3037	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	3	29	3037	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	3	29	3037	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T25	SEN-DOGO-CHIN4	3	29	3037	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T102	OUG-SGV 0084 UG	3	29	3041	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T102	OUG-SGV 0084 UG	3	29	3041	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T102	OUG-SGV 0084 UG	3	29	3041	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T102	OUG-SGV 0084 UG	3	29	3041	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T102	OUG-SGV 0084 UG	3	29	3041	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T102	OUG-SGV 0084 UG	3	29	3041	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T102	OUG-SGV 0084 UG	3	29	3041	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T102	OUG-SGV 0084 UG	3	29	3041	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T102	OUG-SGV 0084 UG	3	29	3041	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T102	OUG-SGV 0084 UG	3	29	3041	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T102	OUG-SGV 0084 UG	3	29	3041	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T102	OUG-SGV 0084 UG	3	29	3041	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T102	OUG-SGV 0084 UG	3	29	3041	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T102	OUG-SGV 0084 UG	3	29	3041	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T102	OUG-SGV 0084 UG	3	29	3041	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T14	GHALL-AZIVIVI	3	29	3043	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T14	GHALL-AZIVIVI	3	29	3043	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T14	GHALL-AZIVIVI	3	29	3043	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T14	GHALL-AZIVIVI	3	29	3043	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T14	GHALL-AZIVIVI	3	29	3043	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T14	GHALL-AZIVIVI	3	29	3043	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T14	GHALL-AZIVIVI	3	29	3043	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T14	GHALL-AZIVIVI	3	29	3043	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T14	GHALL-AZIVIVI	3	29	3043	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T14	GHALL-AZIVIVI	3	29	3043	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T14	GHALL-AZIVIVI	3	29	3043	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T14	GHALL-AZIVIVI	3	29	3043	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T14	GHALL-AZIVIVI	3	29	3043	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T14	GHALL-AZIVIVI	3	29	3043	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T14	GHALL-AZIVIVI	3	29	3043	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	3	29	3045	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	3	29	3045	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	3	29	3045	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	3	29	3045	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	3	29	3045	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	3	29	3045	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	3	29	3045	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	3	29	3045	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	3	29	3045	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	3	29	3045	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	3	29	3045	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	3	29	3045	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	3	29	3045	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	3	29	3045	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T92	ZAM-ICGV-SM-0128	3	29	3045	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	3	30	3046	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	3	30	3046	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	3	30	3046	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	3	30	3046	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	3	30	3046	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	3	30	3046	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	3	30	3046	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	3	30	3046	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	3	30	3046	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	3	30	3046	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	3	30	3046	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	3	30	3046	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	3	30	3046	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	3	30	3046	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T96	OUG-ICGV 15021	3	30	3046	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	3	30	3050	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	3	30	3050	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	3	30	3050	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	3	30	3050	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	3	30	3050	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	3	30	3050	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	3	30	3050	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	3	30	3050	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	3	30	3050	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	3	30	3050	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	3	30	3050	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	3	30	3050	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	3	30	3050	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	3	30	3050	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T38	OUG-BOUNDUCK UG	3	30	3050	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T44	OUG-ICGV 15046	3	31	3058	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T44	OUG-ICGV 15046	3	31	3058	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T44	OUG-ICGV 15046	3	31	3058	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T44	OUG-ICGV 15046	3	31	3058	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T44	OUG-ICGV 15046	3	31	3058	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T44	OUG-ICGV 15046	3	31	3058	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T44	OUG-ICGV 15046	3	31	3058	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T44	OUG-ICGV 15046	3	31	3058	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T44	OUG-ICGV 15046	3	31	3058	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T44	OUG-ICGV 15046	3	31	3058	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T44	OUG-ICGV 15046	3	31	3058	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T44	OUG-ICGV 15046	3	31	3058	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T44	OUG-ICGV 15046	3	31	3058	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T44	OUG-ICGV 15046	3	31	3058	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T44	OUG-ICGV 15046	3	31	3058	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T98	MWI-ICG 14705	3	32	3065	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T98	MWI-ICG 14705	3	32	3065	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T98	MWI-ICG 14705	3	32	3065	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T98	MWI-ICG 14705	3	32	3065	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T98	MWI-ICG 14705	3	32	3065	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T98	MWI-ICG 14705	3	32	3065	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T98	MWI-ICG 14705	3	32	3065	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T98	MWI-ICG 14705	3	32	3065	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T98	MWI-ICG 14705	3	32	3065	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T98	MWI-ICG 14705	3	32	3065	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T98	MWI-ICG 14705	3	32	3065	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T98	MWI-ICG 14705	3	32	3065	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T98	MWI-ICG 14705	3	32	3065	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T98	MWI-ICG 14705	3	32	3065	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T98	MWI-ICG 14705	3	32	3065	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	3	32	3072	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	3	32	3072	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	3	32	3072	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	3	32	3072	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	3	32	3072	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	3	32	3072	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	3	32	3072	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	3	32	3072	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	3	32	3072	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	3	32	3072	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	3	32	3072	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	3	32	3072	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	3	32	3072	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	3	32	3072	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T65	ZAM-CHARLIMBANA	3	32	3072	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	3	33	3077	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	3	33	3077	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	3	33	3077	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	3	33	3077	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	3	33	3077	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	3	33	3077	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	3	33	3077	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	3	33	3077	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	3	33	3077	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	3	33	3077	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	3	33	3077	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	3	33	3077	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	3	33	3077	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	3	33	3077	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T39	73:33v	3	33	3077	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T41	GHALL-JENKAAR	3	34	3084	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T41	GHALL-JENKAAR	3	34	3084	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T41	GHALL-JENKAAR	3	34	3084	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T41	GHALL-JENKAAR	3	34	3084	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T41	GHALL-JENKAAR	3	34	3084	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T41	GHALL-JENKAAR	3	34	3084	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T41	GHALL-JENKAAR	3	34	3084	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T41	GHALL-JENKAAR	3	34	3084	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T41	GHALL-JENKAAR	3	34	3084	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T41	GHALL-JENKAAR	3	34	3084	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T41	GHALL-JENKAAR	3	34	3084	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T41	GHALL-JENKAAR	3	34	3084	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T41	GHALL-JENKAAR	3	34	3084	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T41	GHALL-JENKAAR	3	34	3084	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T41	GHALL-JENKAAR	3	34	3084	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T90	OUG-TATU 99024 UG	3	35	3099	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T90	OUG-TATU 99024 UG	3	35	3099	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T90	OUG-TATU 99024 UG	3	35	3099	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T90	OUG-TATU 99024 UG	3	35	3099	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T90	OUG-TATU 99024 UG	3	35	3099	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T90	OUG-TATU 99024 UG	3	35	3099	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T90	OUG-TATU 99024 UG	3	35	3099	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T90	OUG-TATU 99024 UG	3	35	3099	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T90	OUG-TATU 99024 UG	3	35	3099	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T90	OUG-TATU 99024 UG	3	35	3099	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T90	OUG-TATU 99024 UG	3	35	3099	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T90	OUG-TATU 99024 UG	3	35	3099	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T90	OUG-TATU 99024 UG	3	35	3099	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T90	OUG-TATU 99024 UG	3	35	3099	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T90	OUG-TATU 99024 UG	3	35	3099	SW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	3	36	3104	D50pcF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	3	36	3104	DFF		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	3	36	3104	DM		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	3	36	3104	Hundred_PodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	3	36	3104	Hundred_SeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	3	36	3104	PHM_cm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	3	36	3104	PL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	3	36	3104	PW_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	3	36	3104	PlantStdE	0	;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	3	36	3104	PlantStdM	0	;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	3	36	3104	PlotPodWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	3	36	3104	PlotSeedWgt_g		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	3	36	3104	SHpct		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	3	36	3104	SL_mm		;missing_value;plot_all_zero
+S2	LC	S2_LC	T82	Sen-ICGV SM 10034	3	36	3104	SW_mm		;missing_value;plot_all_zero

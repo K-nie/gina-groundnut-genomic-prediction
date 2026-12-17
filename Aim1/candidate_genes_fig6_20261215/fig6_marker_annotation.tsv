@@ -1,0 +1,24 @@
+marker	trait	model	chrom	pos	nlogp	n_genes	gene	dist_kb	within_gene	fn	flagged
+AX-176796231	ELS	FarmCPU	A09	51031505	6.02	13	Aradu.JJQ1T	26.9	FALSE	bZIP transcription factor family protein	""
+AX-176805962	ELS	FarmCPU	A08	25444223	6.02	85	Aradu.6AZ0N	36	FALSE	Ankyrin repeat family protein	Aradu.EF2HR (Cell wall protein EXP2 n=1 Tax=Mirabilis jalapa RepID=Q84L40_MIRJA, 344 kb); Aradu.QA3D9 (sucrose transporter 4, 479 kb)
+AX-147249033	ELS	BLINK	B05	6120319	5.67	77	Araip.N4EYT	0	TRUE	homolog of separase	Araip.H8VZN (receptor-like kinase 1, 125 kb); Araip.HL278 (ATP binding/protein serine/threonine kinase [Glycine max], 168 kb); Araip.Q44QN (receptor-like protein kinase 2, 218 kb)
+AX-176795317	ELS	BLINK	A06	3554099	5.44	97	Aradu.D5LDP	4.9	FALSE	Calcium-dependent lipid-binding (CaLB domain) family protein	Aradu.RDQ06 (Chitinase / Hevein / PR-4 / Wheatwin2, 155 kb)
+AX-147250373	Hundred-pod weight	BLINK	B05	124967139	12.88	41	Araip.42ERT	0	TRUE	Oxidoreductase, zinc-binding dehydrogenase family protein	Araip.ML28J (Sugar transporter SWEET n=2 Tax=Solanum RepID=M1CKY6_SOLTU, 308 kb); Araip.J86Y5 (Sugar transporter SWEET n=2 Tax=Triticum RepID=M7ZHQ6_TRIUA, 338 kb)
+AX-177639969	Hundred-pod weight	FarmCPU	A09	17939492	9.95	34	Aradu.66ZMT	23.5	FALSE	serine/threonine-protein phosphatase 7 long form homolog [Glycine max]	Aradu.Z7SY9 (receptor-like kinase 1, 96 kb)
+AX-176807312	Hundred-pod weight	FarmCPU	B07	112896367	7.33	58	Araip.JZ9QI	2.8	FALSE	neuroblastoma-amplified sequence-like [Glycine max]	Araip.LJV7C (receptor-like kinase 902, 213 kb)
+AX-147238636	Hundred-pod weight	FarmCPU	B01	91025316	6.96	14	Araip.HNB40	0	TRUE	PCF11P-related protein	""
+AX-177639969	Hundred-pod weight	BLINK	A09	17939492	6.95	34	Aradu.66ZMT	23.5	FALSE	serine/threonine-protein phosphatase 7 long form homolog [Glycine max]	Aradu.Z7SY9 (receptor-like kinase 1, 96 kb)
+AX-177639781	Hundred-pod weight	BLINK	A08	48339418	6.76	77	Aradu.D96PA	1.9	FALSE	membrane-anchored ubiquitin-fold protein 2	Aradu.XS7EJ (Sugar transporter SWEET n=2 Tax=Phaseoleae RepID=I1KC00_SOYBN, 25 kb); Aradu.VJ1BE (Sugar transporter SWEET n=4 Tax=Solanum RepID=K4BJH9_SOLLC, 64 kb); Aradu.4QJ7K (F-box/LRR-repeat protein At5g63520-like isoform X1 [Glycine max], 108 kb)
+AX-176795896	Hundred-seed weight	BLINK	A05	100554896	12.02	60	Aradu.FT7NJ	0	TRUE	uncharacterized protein LOC102666780 [Glycine max]	Aradu.S8AHT (Pentatricopeptide repeat (PPR-like) superfamily protein, 363 kb)
+AX-176795682	Hundred-seed weight	BLINK	A03	64670665	7.65	15	Aradu.DEY30	2.6	FALSE	BTB/POZ domain-containing protein [Glycine max]	""
+AX-147249643	Hundred-seed weight	BLINK	B05	23214935	7.25	21	Araip.6N22D	0	TRUE	cation/H+ exchanger 17	Araip.SP6K4 (receptor-like protein kinase 2, 70 kb)
+AX-176823150	Hundred-seed weight	FarmCPU	B03	99628943	6.2	16	Araip.3T3VH	9.8	FALSE	hypothetical protein	""
+AX-176795896	Hundred-seed weight	FarmCPU	A05	100554896	6.14	60	Aradu.FT7NJ	0	TRUE	uncharacterized protein LOC102666780 [Glycine max]	Aradu.S8AHT (Pentatricopeptide repeat (PPR-like) superfamily protein, 363 kb)
+AX-177638199	Hundred-seed weight	FarmCPU	B09	140304535	5.9	82	Araip.0XA60	14	FALSE	2-isopropylmalate synthase 1	""
+AX-176819531	LLS	BLINK	B07	151210	6.5	74	Araip.TS0AM	0	TRUE	Unknown protein	Araip.LN4NS (receptor-like protein kinase 2, 314 kb); Araip.PC466 (receptor-like protein, 317 kb)
+AX-176807472	LLS	BLINK	A06	2984332	6.1	96	Aradu.V0PXB	5	FALSE	Coatomer, beta' subunit	Aradu.Q566Q (chitinase A, 150 kb); Aradu.KG41H (WRKY family transcription factor, 396 kb); Aradu.C0ZT2 (chitinase domain-containing protein 1 isoform X1 [Glycine max], 444 kb)
+AX-176815388	LLS	BLINK	A08	44888104	5.35	71	Aradu.B4Z82	1.8	FALSE	acyl thioesterase-like protein	Aradu.PSR3T (EIN3-binding F box protein 1, 281 kb)
+AX-176819424	LLS	FarmCPU	A04	119347780	5.32	80	Aradu.E0FC7	0	TRUE	protein kinase family protein	Aradu.B5ML3 (disease resistance protein, 43 kb); Aradu.9401Q (receptor-like protein kinase 2, 213 kb); Aradu.BJC34 (receptor-like protein kinase 2, 227 kb)
+AX-176812054	Rust	BLINK	A04	113360557	15.9	75	Aradu.D0263	1.4	FALSE	Uncharacterized protein family (UPF0016)	Aradu.2SS2B (WRKY family transcription factor family protein, 86 kb)
+AX-176822990	Rust	BLINK	B04	125664435	9.61	59	Araip.UT0IP	12.8	FALSE	serine/threonine-protein phosphatase 7 long form homolog [Glycine max]	Araip.87H6Q (LRR receptor-like kinase, 213 kb); Araip.XH0WK (receptor-like protein kinase 2, 276 kb); Araip.A4XPB (LRR receptor-like kinase, 306 kb)
+AX-177637289	Rust	BLINK	B10	124483001	6.13	45	Araip.PU2CP	4.6	FALSE	Unknown protein	Araip.R3HX1 (LRR and NB-ARC domain disease resistance protein, 31 kb); Araip.EA0AH (Pathogenesis-related thaumatin superfamily protein, 386 kb)

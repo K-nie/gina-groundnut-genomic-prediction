@@ -1,0 +1,85 @@
+Family	Subspecies	Cycle	Trait	n	Max -log10 p	Markers -log10 p >= 4	Markers above Bonferroni (5.23)
+All traits x cycle	Both	SC	PlantSeedWgt	177	5.97	3	1
+All traits x cycle	Both	LC	PHM_cm	102	5.87	2	2
+All traits x cycle	Both	SC	PlantPodWgt	177	5.44	3	1
+All traits x cycle	Both	SC	PW_mm	181	5.04	2	0
+All traits x cycle	Both	LC	Hundred_PodWgt_g	97	5.01	1	0
+All traits x cycle	Both	SC	D50pcF	178	4.57	4	0
+All traits x cycle	Both	SC	PL_mm	181	4.45	2	0
+All traits x cycle	Both	LC	PlotPodWgt_g	97	4.3	2	0
+All traits x cycle	Both	SC	Hundred_SeedWgt_g	178	4.29	1	0
+All traits x cycle	Both	SC	PlantStdM	178	4.17	1	0
+All traits x cycle	Both	SC	DFF	182	4.15	2	0
+All traits x cycle	Both	SC	DFPF	182	4.14	2	0
+All traits x cycle	Both	SC	SHpct	181	4.12	1	0
+All traits x cycle	Both	LC	SL_mm	100	4.1	1	0
+All traits x cycle	Both	SC	PlantStdE	178	4.06	2	0
+All traits x cycle	Both	LC	PlotSeedWgt_g	97	4.02	1	0
+All traits x cycle	Both	SC	PHM_cm	182	3.96	0	0
+All traits x cycle	Both	SC	Hundred_PodWgt_g	178	3.92	0	0
+All traits x cycle	Both	LC	PlantSeedWgt	99	3.86	0	0
+All traits x cycle	Both	SC	SW_mm	181	3.85	0	0
+All traits x cycle	Both	SC	SL_mm	181	3.82	0	0
+All traits x cycle	Both	SC	DM	182	3.67	0	0
+All traits x cycle	Both	LC	PW_mm	100	3.64	0	0
+All traits x cycle	Both	LC	PlantPodWgt	99	3.64	0	0
+All traits x cycle	Both	LC	SHpct	100	3.61	0	0
+All traits x cycle	Both	LC	PlantStdE	97	3.52	0	0
+All traits x cycle	Both	LC	SW_mm	100	3.49	0	0
+All traits x cycle	Both	LC	DM	102	3.49	0	0
+All traits x cycle	Both	LC	DFPF	102	3.35	0	0
+All traits x cycle	Both	SC	PlotPodWgt_g	178	3.33	0	0
+All traits x cycle	Both	LC	Hundred_SeedWgt_g	97	3.33	0	0
+All traits x cycle	Both	LC	DFF	102	3.17	0	0
+All traits x cycle	Both	SC	PlotSeedWgt_g	178	3.06	0	0
+All traits x cycle	Both	LC	PL_mm	100	3.05	0	0
+All traits x cycle	Both	LC	D50pcF	97	2.74	0	0
+All traits x cycle	Both	LC	PlantStdM	97	2.66	0	0
+Disease x cycle	Both	LC	ELS INC	102	3.49	0	0
+Disease x cycle	Both	LC	ELS SV	97	3.48	0	0
+Disease x cycle	Both	LC	LLS INC	102	3.99	0	0
+Disease x cycle	Both	LC	LLS SV	97	3.22	0	0
+Disease x cycle	Both	LC	RS INC	102	3.46	0	0
+Disease x cycle	Both	LC	RS SV	97	3.08	0	0
+Disease x cycle	Both	SC	ELS INC	182	4.94	1	0
+Disease x cycle	Both	SC	ELS SV	178	3.05	0	0
+Disease x cycle	Both	SC	LLS INC	182	3.93	0	0
+Disease x cycle	Both	SC	LLS SV	178	3.5	0	0
+Disease x cycle	Both	SC	RS INC	182	4.6	3	0
+Disease x cycle	Both	SC	RS SV	178	4.07	1	0
+Within subspecies	C2 fastigiata	SC	D50pcF	162	5.95	2	1
+Within subspecies	C2 fastigiata	SC	PlantSeedWgt	160	5.54	2	1
+Within subspecies	C2 fastigiata	SC	PlantPodWgt	160	5.17	2	0
+Within subspecies	C1 hypogaea	LC	PHM_cm	81	5.15	2	0
+Within subspecies	C2 fastigiata	SC	PlotPodWgt_g	162	4.69	3	0
+Within subspecies	C2 fastigiata	SC	DFF	165	4.63	1	0
+Within subspecies	C1 hypogaea	LC	DFF	81	4.43	2	0
+Within subspecies	C2 fastigiata	SC	PHM_cm	165	4.41	1	0
+Within subspecies	C1 hypogaea	LC	PW_mm	79	4.41	1	0
+Within subspecies	C2 fastigiata	SC	Hundred_SeedWgt_g	162	4.35	1	0
+Within subspecies	C2 fastigiata	SC	Hundred_PodWgt_g	162	4.34	1	0
+Within subspecies	C1 hypogaea	LC	Hundred_PodWgt_g	76	4.32	1	0
+Within subspecies	C2 fastigiata	SC	SW_mm	164	4.21	2	0
+Within subspecies	C2 fastigiata	SC	PL_mm	164	4.07	1	0
+Within subspecies	C1 hypogaea	LC	SHpct	79	4.03	1	0
+Within subspecies	C2 fastigiata	SC	SL_mm	164	3.98	0	0
+Within subspecies	C1 hypogaea	LC	PlantSeedWgt	78	3.96	0	0
+Within subspecies	C2 fastigiata	SC	PlotSeedWgt_g	162	3.8	0	0
+Within subspecies	C1 hypogaea	LC	SL_mm	79	3.73	0	0
+Within subspecies	C2 fastigiata	SC	PlantStdM	162	3.73	0	0
+Within subspecies	C1 hypogaea	LC	PlotPodWgt_g	76	3.68	0	0
+Within subspecies	C1 hypogaea	LC	PL_mm	79	3.58	0	0
+Within subspecies	C1 hypogaea	LC	PlantPodWgt	78	3.52	0	0
+Within subspecies	C2 fastigiata	SC	PW_mm	164	3.45	0	0
+Within subspecies	C2 fastigiata	SC	DFPF	165	3.44	0	0
+Within subspecies	C2 fastigiata	SC	SHpct	164	3.44	0	0
+Within subspecies	C1 hypogaea	LC	PlotSeedWgt_g	76	3.41	0	0
+Within subspecies	C1 hypogaea	LC	DFPF	81	3.34	0	0
+Within subspecies	C1 hypogaea	LC	SW_mm	79	3.29	0	0
+Within subspecies	C1 hypogaea	LC	DM	81	3.24	0	0
+Within subspecies	C1 hypogaea	LC	Hundred_SeedWgt_g	76	3.2	0	0
+Within subspecies	C1 hypogaea	LC	D50pcF	76	3.09	0	0
+Within subspecies	C1 hypogaea	LC	PlantStdE	76	3.07	0	0
+Within subspecies	C2 fastigiata	SC	DM	165	3.01	0	0
+Within subspecies	C2 fastigiata	SC	PlantStdE	162	3	0	0
+Within subspecies	C1 hypogaea	LC	PlantStdM	76	2.63	0	0

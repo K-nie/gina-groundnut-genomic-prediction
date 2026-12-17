@@ -1,0 +1,7 @@
+Marker	Trait	Model	Chromosome	Position (bp)	-log10 p primary	-log10 p LOCO kinship	-log10 p SC only	SC same direction	-log10 p LC only	LC same direction	-log10 p inverse-normal	-log10 p raw BLUE	Subsample top within 1 Mb	Subsample -log10 p >= 3	Freq. increasing allele C1	C2	C3	Effect pooled (SD)	SE pooled	Effect C1	SE C1	n C1	Effect C2	SE C2	n C2	z heterogeneity	p heterogeneity
+AX-176795317	Early leaf spot severity	EMMAX Q+K (ancestry)	A06	3554099	4.009	4.307	2.682	TRUE	2.324	TRUE	4.157	4.04	0.425	0.785	0.161	0.648	0.086	-0.292	0.072	-0.255	0.126	91	-0.309	0.083	183	0.361	0.718
+AX-176807312	Hundred-pod weight	EMMAX Q+K (ancestry)	B07	112896367	4.573	4.731	0.972	TRUE	4.288	TRUE	3.539	5.718	0.41	0.86	0.414	0.011	0.005	-0.431	0.101	-0.507	0.103	91	-0.203	0.197	183	-1.371	0.17
+AX-176817586	Late leaf spot severity	EMMAX Q+K (ancestry)	A06	73820624	3.532	3.737	2.909	TRUE	1.279	TRUE	3.321	3.65	0.055	0.46	0.286	0.056	0.018	-0.377	0.103	-0.318	0.118	91	-0.387	0.151	183	0.358	0.72
+AX-176819531	Late leaf spot severity	EMMAX K	B07	151210	3.702	3.591	2.922	TRUE	2.689	TRUE	3.607	3.92	0.13	0.57	0.113	0.95	0.876	-0.354	0.092	-0.162	0.142	91	-0.513	0.129	183	1.822	0.068
+AX-177637289	Rust severity	EMMAX Q+K (ancestry)	B10	124483001	4.225	4.713	3.105	TRUE	1.867	TRUE	3.961	4.385	0.29	0.785	0.065	0.168	0.064	-0.389	0.093	-0.295	0.253	91	-0.399	0.101	183	0.381	0.704
+AX-177639781	Hundred-seed weight	EMMAX Q+K (ancestry)	A08	48339418	4.709	4.809	3.84	TRUE	0.757	TRUE	4.401	3.218	0.44	0.92	0.003	0.281	0.018	-0.44	0.1	-0.353	0.532	91	-0.416	0.098	183	0.117	0.907

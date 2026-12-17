@@ -1,0 +1,53 @@
+Design	Trial	Trait	Target	n_train	Within	Cross	Within - cross	95% CI low	95% CI high	J	p	p (Holm)
+Paired, both trials	LC + SC	Days to first flower	C1 hypogaea	78	0.164	0.059	0.105	-0.131	0.341	100	0.38	1
+Paired, both trials	LC + SC	Days to first flower	C2 fastigiata	97	0.209	0.045	0.163	-0.052	0.378	100	0.135	1
+Paired, both trials	LC + SC	Days to maturity	C1 hypogaea	78	0.098	0.014	0.084	-0.155	0.322	100	0.488	1
+Paired, both trials	LC + SC	Days to maturity	C2 fastigiata	97	0.206	-0.017	0.223	-0.037	0.484	100	0.0922	1
+Paired, both trials	LC + SC	Early leaf spot severity	C1 hypogaea	73	0.273	0.202	0.071	-0.183	0.325	100	0.58	1
+Paired, both trials	LC + SC	Early leaf spot severity	C2 fastigiata	91	0.31	0.268	0.043	-0.125	0.21	100	0.615	1
+Paired, both trials	LC + SC	Hundred-pod weight	C1 hypogaea	73	0.338	0.148	0.19	-0.089	0.47	100	0.179	1
+Paired, both trials	LC + SC	Hundred-pod weight	C2 fastigiata	91	0.447	0.192	0.255	0.028	0.482	100	0.028	0.615
+Paired, both trials	LC + SC	Hundred-seed weight	C1 hypogaea	73	0.386	0.319	0.067	-0.161	0.294	100	0.561	1
+Paired, both trials	LC + SC	Hundred-seed weight	C2 fastigiata	91	0.322	0.182	0.14	-0.094	0.373	100	0.238	1
+Paired, both trials	LC + SC	Late leaf spot severity	C1 hypogaea	73	0.312	0.245	0.067	-0.176	0.31	100	0.585	1
+Paired, both trials	LC + SC	Late leaf spot severity	C2 fastigiata	91	0.303	0.24	0.063	-0.119	0.246	100	0.494	1
+Paired, both trials	LC + SC	Plant height	C1 hypogaea	78	0.083	0.07	0.013	-0.315	0.341	100	0.936	1
+Paired, both trials	LC + SC	Plant height	C2 fastigiata	97	0.396	0.162	0.234	-0.013	0.481	100	0.0634	1
+Paired, both trials	LC + SC	Pod length	C1 hypogaea	76	0.435	0.089	0.346	0.12	0.572	100	0.00305	0.0762
+Paired, both trials	LC + SC	Pod length	C2 fastigiata	95	0.488	0.071	0.417	0.204	0.631	100	0.000193	0.00501
+Paired, both trials	LC + SC	Pod width	C1 hypogaea	76	0.12	0.09	0.029	-0.243	0.302	100	0.831	1
+Paired, both trials	LC + SC	Pod width	C2 fastigiata	95	0.359	0.166	0.193	-0.014	0.4	100	0.0678	1
+Paired, both trials	LC + SC	Rust severity	C1 hypogaea	73	0.432	0.214	0.217	-0.075	0.51	100	0.144	1
+Paired, both trials	LC + SC	Rust severity	C2 fastigiata	91	0.369	0.229	0.14	-0.065	0.345	100	0.179	1
+Paired, both trials	LC + SC	Seed length	C1 hypogaea	76	0.379	0.246	0.133	-0.105	0.371	100	0.271	1
+Paired, both trials	LC + SC	Seed length	C2 fastigiata	95	0.169	0.146	0.023	-0.18	0.226	100	0.821	1
+Paired, both trials	LC + SC	Seed width	C1 hypogaea	76	0.339	-0.021	0.361	0.057	0.664	100	0.0203	0.467
+Paired, both trials	LC + SC	Seed width	C2 fastigiata	95	0.196	-0.071	0.267	-0.116	0.65	100	0.17	1
+Paired, both trials	LC + SC	Shelling percentage	C1 hypogaea	76	-0.117	-0.088	-0.029	-0.351	0.292	100	0.856	1
+Paired, both trials	LC + SC	Shelling percentage	C2 fastigiata	95	0.218	-0.129	0.346	0.101	0.591	100	0.00609	0.146
+Within one trial	LC	Days to first flower	C1 hypogaea	20	0.054	-0.092	0.146	-0.445	0.737	250	0.627	1
+Within one trial	SC	Days to first flower	C2 fastigiata	17	0.149	0.055	0.094	-0.616	0.805	250	0.794	1
+Within one trial	LC	Days to maturity	C1 hypogaea	20	0.056	-0.189	0.244	-0.441	0.93	250	0.483	1
+Within one trial	SC	Days to maturity	C2 fastigiata	17	0.186	0.066	0.12	-0.545	0.785	250	0.723	1
+Within one trial	LC	Early leaf spot severity	C1 hypogaea	20	0.137	0.09	0.047	-0.494	0.588	250	0.864	1
+Within one trial	SC	Early leaf spot severity	C2 fastigiata	16	0.265	0.234	0.031	-0.57	0.632	250	0.918	1
+Within one trial	LC	Hundred-pod weight	C1 hypogaea	20	0.336	-0.272	0.609	0.085	1.132	250	0.0229	0.594
+Within one trial	SC	Hundred-pod weight	C2 fastigiata	16	0.401	0.467	-0.066	-0.614	0.482	250	0.811	1
+Within one trial	LC	Hundred-seed weight	C1 hypogaea	20	0.392	-0.067	0.46	-0.136	1.056	250	0.13	1
+Within one trial	SC	Hundred-seed weight	C2 fastigiata	16	0.263	0.146	0.117	-0.516	0.751	250	0.716	1
+Within one trial	LC	Late leaf spot severity	C1 hypogaea	20	0.192	-0.113	0.305	-0.395	1.004	250	0.392	1
+Within one trial	SC	Late leaf spot severity	C2 fastigiata	16	0.285	0.304	-0.019	-0.611	0.573	250	0.95	1
+Within one trial	LC	Plant height	C1 hypogaea	20	0.056	0.086	-0.03	-0.626	0.567	250	0.922	1
+Within one trial	SC	Plant height	C2 fastigiata	17	0.243	0.052	0.191	-0.405	0.788	250	0.529	1
+Within one trial	LC	Pod length	C1 hypogaea	20	0.37	-0.2	0.57	-0.049	1.189	250	0.0708	1
+Within one trial	SC	Pod length	C2 fastigiata	17	0.449	0.138	0.312	-0.31	0.934	250	0.325	1
+Within one trial	LC	Pod width	C1 hypogaea	20	0.159	-0.033	0.192	-0.518	0.902	250	0.594	1
+Within one trial	SC	Pod width	C2 fastigiata	17	0.282	0.313	-0.031	-0.649	0.587	250	0.922	1
+Within one trial	LC	Rust severity	C1 hypogaea	20	0.315	0.125	0.19	-0.397	0.776	250	0.525	1
+Within one trial	SC	Rust severity	C2 fastigiata	16	0.247	0.167	0.08	-0.48	0.64	250	0.779	1
+Within one trial	LC	Seed length	C1 hypogaea	20	0.429	-0.217	0.646	0.054	1.239	250	0.0326	0.816
+Within one trial	SC	Seed length	C2 fastigiata	17	0.139	0.133	0.006	-0.607	0.619	250	0.984	1
+Within one trial	LC	Seed width	C1 hypogaea	20	0.29	-0.036	0.325	-0.276	0.926	250	0.288	1
+Within one trial	SC	Seed width	C2 fastigiata	17	0.098	-0.143	0.241	-0.485	0.968	250	0.514	1
+Within one trial	LC	Shelling percentage	C1 hypogaea	20	0.011	-0.193	0.204	-0.401	0.808	250	0.508	1
+Within one trial	SC	Shelling percentage	C2 fastigiata	17	0.119	0.001	0.117	-0.622	0.857	250	0.755	1

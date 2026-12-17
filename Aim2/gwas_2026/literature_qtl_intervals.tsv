@@ -1,0 +1,8 @@
+qtl_id	chr	start	end	trait_lit
+Pa_SS_A05	Aradu.A05	9.2e+07	1.05e+08	HSW (Chu 2020)
+Pa_SS_A06	Aradu.A06	5e+06	1.5e+07	HPW/HSW (Chu 2020)
+qHSW_A03_distal	Aradu.A03	1.1e+08	1.35e+08	HSW (Pandey 2020)
+Pa_SS_B05	Araip.B05	1.15e+08	1.3e+08	HSW (Hake 2017)
+Pa_SS_B06	Araip.B06	5e+06	1.5e+07	HPW (Hake 2017)
+qHSW_A05_distal	Aradu.A05	1.08e+08	1.12e+08	HSW (Kayam 2017)
+qHSW_A06_proximal	Aradu.A06	5e+06	1.5e+07	HPW (Wang 2019)

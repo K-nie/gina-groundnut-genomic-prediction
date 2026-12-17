@@ -1,0 +1,227 @@
+locus	marker	chr	gene	start	end	dist_to_marker_kb	flag	note
+A01_rust	AX-176819342	Aradu.A01	Aradu.RL2B3	106355308	106358111	3.1	""	BHLH transcription factor; IPR011598 (Myc-type, basic helix-loop-helix (bHLH) domain); GO:0046983 (protein dimerization activity)
+A01_rust	AX-176819342	Aradu.A01	Aradu.G4DCM	106379285	106381495	27	""	HVA22 homologue A; IPR004345 (TB2/DP1/HVA22-related protein)
+A01_rust	AX-176819342	Aradu.A01	Aradu.3SM7F	106394967	106399259	42.7	""	microtubule end binding protein EB1A; IPR001715 (Calponin homology domain), IPR004953 (EB1, C-terminal), IPR027328 (Microtubule-associated protein RP/EB); GO:00
+A01_rust	AX-176819342	Aradu.A01	Aradu.MQ8J2	106421250	106424055	69	""	Unknown protein
+A01_rust	AX-176819342	Aradu.A01	Aradu.BP49S	106281764	106282582	69.7	""	serine/threonine-protein phosphatase 7 long form homolog [Glycine max]; IPR019557 (Aminotransferase-like, plant mobile domain)
+A01_rust	AX-176819342	Aradu.A01	Aradu.6E94N	106256184	106260643	91.6	""	Unknown protein
+A01_rust	AX-176819342	Aradu.A01	Aradu.K1HGS	106455526	106456776	103.3	""	transcription factor bHLH135 [Glycine max]; IPR011598 (Myc-type, basic helix-loop-helix (bHLH) domain); GO:0046983 (protein dimerization activity)
+A01_rust	AX-176819342	Aradu.A01	Aradu.NXB9J	106458632	106461677	106.4	""	40S ribosomal protein S14-like [Glycine max]; IPR001971 (Ribosomal protein S11), IPR022771 (Wings apart-like protein); GO:0003735 (structural constituent of rib
+A01_rust	AX-176819342	Aradu.A01	Aradu.IW8J6	106213663	106216568	135.7	""	transcription regulators; zinc ion binding; IPR009349 (Zinc finger, C2HC5-type); GO:0005634 (nucleus), GO:0008270 (zinc ion binding)
+A01_rust	AX-176819342	Aradu.A01	Aradu.5C50M	106208532	106212283	140	""	Protein kinase superfamily protein; IPR011009 (Protein kinase-like domain)
+A01_rust	AX-176819342	Aradu.A01	Aradu.47ARL	106204129	106206396	145.8	""	probable methyltransferase PMT2-like [Glycine max]; IPR004159 (Putative S-adenosyl-L-methionine-dependent methyltransferase); GO:0008168 (methyltransferase acti
+A01_rust	AX-176819342	Aradu.A01	Aradu.G2NMN	106503736	106504522	151.5	""	Protein kinase superfamily protein; IPR011009 (Protein kinase-like domain), IPR013320 (Concanavalin A-like lectin/glucanase, subgroup)
+A01_rust	AX-176819342	Aradu.A01	Aradu.008V1	106504729	106506463	152.5	""	protein kinase 2B; IPR011009 (Protein kinase-like domain); GO:0004672 (protein kinase activity), GO:0006468 (protein phosphorylation)
+A01_rust	AX-176819342	Aradu.A01	Aradu.RC9DQ	106192702	106195443	156.8	""	nucleosome assembly protein 1; 2; IPR002164 (Nucleosome assembly protein (NAP)); GO:0005634 (nucleus), GO:0006334 (nucleosome assembly)
+A01_rust	AX-176819342	Aradu.A01	Aradu.GTJ2E	106518771	106521369	166.5	""	aldose 1-epimerase-like [Glycine max]; IPR008183 (Aldose 1-/Glucose-6-phosphate 1-epimerase), IPR011013 (Galactose mutarotase-like domain); GO:0003824 (catalyti
+A01_rust	AX-176819342	Aradu.A01	Aradu.Q37ME	106176620	106181009	171.2	""	Unknown protein
+A01_rust	AX-176819342	Aradu.A01	Aradu.DYL9E	106171319	106172538	179.7	""	uncharacterized protein LOC100800865 isoform X3 [Glycine max]; IPR004332 (Transposase, MuDR, plant)
+A01_rust	AX-176819342	Aradu.A01	Aradu.RV9GW	106533789	106541289	181.6	""	ATP binding cassette subfamily A4; IPR026082 (ABC transporter A, ABCA), IPR027417 (P-loop containing nucleoside triphosphate hydrolase); GO:0000166 (nucleotide 
+A01_rust	AX-176819342	Aradu.A01	Aradu.WWY9R	106163462	106165597	186.6	""	Pentatricopeptide repeat (PPR) superfamily protein; IPR002885 (Pentatricopeptide repeat), IPR011990 (Tetratricopeptide-like helical); GO:0005515 (protein bindin
+A01_rust	AX-176819342	Aradu.A01	Aradu.V7ZLW	106160274	106163146	189.1	""	alpha/beta hydrolase family protein
+A01_rust	AX-176819342	Aradu.A01	Aradu.KVX0Z	106547844	106554049	195.6	""	protein IQ-DOMAIN 31-like isoform X1 [Glycine max]; IPR000048 (IQ motif, EF-hand binding site), IPR025064 (Domain of unknown function DUF4005); GO:0005515 (prot
+A01_rust	AX-176819342	Aradu.A01	Aradu.17JE2	106155002	106155942	196.3	""	DNA binding protein n=1 Tax=Zea mays RepID=B6TVL1_MAIZE; IPR009057 (Homeodomain-like); GO:0003677 (DNA binding), GO:0003682 (chromatin binding)
+A01_rust	AX-176819342	Aradu.A01	Aradu.51KU5	106555395	106557904	203.2	""	muscle M-line assembly protein unc-89-like isoform X1 [Glycine max]
+A01_rust	AX-176819342	Aradu.A01	Aradu.A31P1	106558828	106561459	206.6	""	ubiquitin-conjugating enzyme 3; IPR016135 (Ubiquitin-conjugating enzyme/RWD-like); GO:0016881 (acid-amino acid ligase activity)
+A01_rust	AX-176819342	Aradu.A01	Aradu.7WL5U	106131115	106132100	220.1	""	ZF-HD homeobox protein At4g24660-like [Glycine max]; IPR006456 (ZF-HD homeobox protein, Cys/His-rich dimerisation domain)
+A01_rust	AX-176819342	Aradu.A01	Aradu.VMS4A	106574821	106578856	222.6	""	Ulp1 protease family, carboxy-terminal domain protein
+A01_rust	AX-176819342	Aradu.A01	Aradu.R5YE9	106111533	106113146	239.1	""	RWP-RK domain-containing protein; IPR003035 (RWP-RK domain)
+A01_rust	AX-176819342	Aradu.A01	Aradu.FFX4X	106592566	106595206	240.3	""	Ulp1 protease family, carboxy-terminal domain protein
+A01_rust	AX-176819342	Aradu.A01	Aradu.TQJ94	106108257	106108661	243.6	""	Unknown protein
+A01_rust	AX-176819342	Aradu.A01	Aradu.51INX	106596228	106600264	244	""	Ulp1 protease family, carboxy-terminal domain protein
+A01_rust	AX-176819342	Aradu.A01	Aradu.7K065	106105417	106107190	245	""	malate dehydrogenase; IPR001557 (L-lactate/malate dehydrogenase); GO:0003824 (catalytic activity), GO:0005975 (carbohydrate metabolic process), GO:0006108 (mala
+A01_rust	AX-176819342	Aradu.A01	Aradu.NU2AP	106099897	106101111	251.1	""	n=1 Tax=Oryza sativa subsp. japonica RepID=Q7XU62_ORYSJ
+A01_rust	AX-176819342	Aradu.A01	Aradu.7R2WH	106609140	106613171	256.9	resistance family	WRKY family transcription factor; IPR003657 (DNA-binding WRKY); GO:0003700 (sequence-specific DNA binding transcription factor activity), GO:0043565 (sequence-s
+A01_rust	AX-176819342	Aradu.A01	Aradu.646B6	106061034	106063294	288.9	""	geranylgeranyl diphosphate reductase, chloroplastic [Glycine max]; IPR003042 (Aromatic-ring hydroxylase-like), IPR011777 (Geranylgeranyl reductase family), IPR0
+A01_rust	AX-176819342	Aradu.A01	Aradu.TMP0B	106052048	106054064	298.2	""	GDSL-like Lipase/Acylhydrolase superfamily protein; IPR001087 (Lipase, GDSL); GO:0006629 (lipid metabolic process), GO:0016787 (hydrolase activity)
+A01_rust	AX-176819342	Aradu.A01	Aradu.A0Z5X	106650774	106657798	298.5	""	aldehyde dehydrogenase 12A1; IPR016161 (Aldehyde/histidinol dehydrogenase); GO:0008152 (metabolic process), GO:0016491 (oxidoreductase activity), GO:0055114 (ox
+A01_rust	AX-176819342	Aradu.A01	Aradu.HTL3B	106048008	106049403	302.8	""	translocon at the inner envelope membrane of chloroplasts 110
+A01_rust	AX-176819342	Aradu.A01	Aradu.465G0	106045493	106047904	304.3	""	protein FAR1-RELATED SEQUENCE 5-like [Glycine max]
+A01_rust	AX-176819342	Aradu.A01	Aradu.F94AN	106043168	106045051	307.2	""	Unknown protein
+A01_rust	AX-176819342	Aradu.A01	Aradu.3TC3I	106660811	106663315	308.6	""	uncharacterized protein LOC100806052 isoform X2 [Glycine max]
+A01_rust	AX-176819342	Aradu.A01	Aradu.YUN9S	106036404	106041577	310.7	""	Ulp1 protease family, carboxy-terminal domain protein
+A01_rust	AX-176819342	Aradu.A01	Aradu.Y391G	106665754	106673708	313.5	""	P-loop containing nucleoside triphosphate hydrolases superfamily protein; IPR026314 (YLP motif-containing protein 1), IPR027417 (P-loop containing nucleoside tr
+A01_rust	AX-176819342	Aradu.A01	Aradu.A6F6J	106033751	106034380	317.9	""	Cell wall-associated hydrolase n=1 Tax=Medicago truncatula RepID=G7JVL6_MEDTR
+A01_rust	AX-176819342	Aradu.A01	Aradu.A4MFG	106021642	106033750	318.5	""	Cell wall-associated hydrolase n=3 Tax=Streptomyces RepID=B5HM15_9ACTO
+A01_rust	AX-176819342	Aradu.A01	Aradu.S42HR	106673768	106674448	321.5	""	Unknown protein
+A01_rust	AX-176819342	Aradu.A01	Aradu.I1RXA	106673929	106676135	321.7	""	Pectate lyase family protein; IPR007524 (Pectate lyase, N-terminal), IPR011050 (Pectin lyase fold/virulence factor), IPR018082 (AmbAllergen); GO:0030570 (pectat
+A01_rust	AX-176819342	Aradu.A01	Aradu.S5ZPW	106021204	106021527	330.7	""	ORF64c n=1 Tax=Pinus koraiensis RepID=UPI000017DDE6
+A01_rust	AX-176819342	Aradu.A01	Aradu.8T9YS	106020841	106021098	331.1	""	ORF46f n=1 Tax=Pinus koraiensis RepID=Q85WT3_PINKO
+A01_rust	AX-176819342	Aradu.A01	Aradu.Q2V8T	106020091	106020638	331.6	""	hypothetical protein
+A01_rust	AX-176819342	Aradu.A01	Aradu.EM2UC	106706744	106707725	354.5	""	18.1 kDa class I heat shock protein-like [Glycine max]; IPR008978 (HSP20-like chaperone)
+A01_rust	AX-176819342	Aradu.A01	Aradu.DGR2N	105986830	105990097	362.1	""	DOF zinc finger protein 2; IPR003851 (Zinc finger, Dof-type); GO:0003677 (DNA binding)
+A01_rust	AX-176819342	Aradu.A01	Aradu.G8W4L	106716410	106718076	364.2	""	mitochondrial outer membrane protein porin 1-like [Glycine max]; IPR023614 (Porin domain), IPR027246 (Eukaryotic porin/Tom40); GO:0005741 (mitochondrial outer m
+A01_rust	AX-176819342	Aradu.A01	Aradu.0B0KP	106718322	106720916	366.1	""	SPFH/Band 7/PHB domain-containing membrane-associated protein family; IPR001107 (Band 7 protein); GO:0016020 (membrane)
+A01_rust	AX-176819342	Aradu.A01	Aradu.P24XG	106721564	106726899	369.3	""	nitrate transporter 1:2; IPR000109 (Proton-dependent oligopeptide transporter family), IPR016196 (Major facilitator superfamily domain, general substrate transp
+A01_rust	AX-176819342	Aradu.A01	Aradu.Z0H3H	105974337	105977033	375.2	""	HNH endonuclease
+A01_rust	AX-176819342	Aradu.A01	Aradu.8JL27	105968643	105974759	377.5	seed-size family	MADS-box transcription factor family protein; IPR002100 (Transcription factor, MADS-box); GO:0003677 (DNA binding), GO:0046983 (protein dimerization activity)
+A01_rust	AX-176819342	Aradu.A01	Aradu.ZD9KZ	105965953	105968222	384	seed-size family	Cell wall protein Exp4 n=1 Tax=Mirabilis jalapa RepID=Q84L38_MIRJA; IPR007118 (Expansin/Lol pI); GO:0005576 (extracellular region), GO:0009664 (plant-type cell 
+A01_rust	AX-176819342	Aradu.A01	Aradu.Q2VUT	106748146	106749407	395.9	""	DNA ligase 1-like [Glycine max]
+A01_rust	AX-176819342	Aradu.A01	Aradu.B7BPA	106770433	106771911	418.2	""	DNA-binding protein n=1 Tax=Daucus carota RepID=Q43427_DAUCA; IPR003106 (Leucine zipper, homeobox-associated), IPR009057 (Homeodomain-like); GO:0003677 (DNA bin
+A01_rust	AX-176819342	Aradu.A01	Aradu.JL7G4	105910924	105911800	440.4	""	Unknown protein; IPR015300 (DNA-binding pseudobarrel domain); GO:0003677 (DNA binding)
+A01_rust	AX-176819342	Aradu.A01	Aradu.RKH9D	106796061	106797706	443.8	""	Integral membrane HPP family protein; IPR007065 (HPP)
+A01_rust	AX-176819342	Aradu.A01	Aradu.9W4JC	106798700	106805051	446.5	resistance family	receptor-like kinase 1; IPR001611 (Leucine-rich repeat), IPR011009 (Protein kinase-like domain), IPR013210 (Leucine-rich repeat-containing N-terminal, type 2); 
+A01_rust	AX-176819342	Aradu.A01	Aradu.19HN8	105902922	105904339	447.9	""	uncharacterized protein LOC102670101 [Glycine max]; IPR007527 (Zinc finger, SWIM-type); GO:0008270 (zinc ion binding)
+A01_rust	AX-176819342	Aradu.A01	Aradu.F6Z4G	105899703	105901040	451.2	""	NAC domain protein,; IPR003441 (NAC domain); GO:0003677 (DNA binding)
+A01_rust	AX-176819342	Aradu.A01	Aradu.1E8XD	105893985	105896231	456	""	animal RPA1 domain protein; IPR012340 (Nucleic acid-binding, OB-fold)
+A01_rust	AX-176819342	Aradu.A01	Aradu.YRI3B	106810459	106821801	458.2	""	nitrate transporter 1.7; IPR000109 (Proton-dependent oligopeptide transporter family), IPR016196 (Major facilitator superfamily domain, general substrate transp
+A01_rust	AX-176819342	Aradu.A01	Aradu.Y6NXB	105893377	105893901	458.3	""	replication factor-A carboxy-terminal domain protein; IPR012340 (Nucleic acid-binding, OB-fold)
+A01_rust	AX-176819342	Aradu.A01	Aradu.C6PYH	105878114	105879440	472.8	""	E3 ubiquitin-protein ligase ARI7, putative
+A01_rust	AX-176819342	Aradu.A01	Aradu.405P3	105862222	105865007	487.2	""	galactoside 2-alpha-L-fucosyltransferase-like protein; IPR004938 (Xyloglucan fucosyltransferase); GO:0008107 (galactoside 2-alpha-L-fucosyltransferase activity)
+A01_rust	AX-176819342	Aradu.A01	Aradu.CLQ9M	106840772	106843792	488.5	""	nitrate transporter 1.7; IPR000109 (Proton-dependent oligopeptide transporter family), IPR016196 (Major facilitator superfamily domain, general substrate transp
+A03_seed	AX-147217820	Aradu.A03	Aradu.7A6EX	123006302	123010529	0	""	polyamine oxidase 4; IPR001613 (Flavin amine oxidase), IPR016040 (NAD(P)-binding domain); GO:0016491 (oxidoreductase activity), GO:0055114 (oxidation-reduction 
+A03_seed	AX-147217820	Aradu.A03	Aradu.9CH46	123001358	123005982	1.5	""	GTP-binding nuclear protein Ran-3 [Glycine max]; IPR001806 (Small GTPase superfamily), IPR002041 (Ran GTPase), IPR005225 (Small GTP-binding protein domain), IPR
+A03_seed	AX-147217820	Aradu.A03	Aradu.D1CUJ	122988099	122990344	17.1	""	acyl-CoA synthetase 5; IPR000873 (AMP-dependent synthetase/ligase), IPR025110 (AMP-binding enzyme C-terminal domain); GO:0003824 (catalytic activity), GO:000815
+A03_seed	AX-147217820	Aradu.A03	Aradu.PY4IT	123029397	123030085	21.9	""	unknown protein
+A03_seed	AX-147217820	Aradu.A03	Aradu.5FQ1Z	123036465	123037665	29	""	Uncharacterised protein family (UPF0497); IPR006702 (Uncharacterised protein family UPF0497, trans-membrane plant)
+A03_seed	AX-147217820	Aradu.A03	Aradu.P2I9N	122972850	122973924	33.6	""	Unknown protein
+A03_seed	AX-147217820	Aradu.A03	Aradu.DDP86	122968235	122968699	38.8	""	Unknown protein
+A03_seed	AX-147217820	Aradu.A03	Aradu.DHG6I	122957864	122960478	47	""	protein n=1 Tax=Oryza sativa subsp. japonica RepID=C7J340_ORYSJ; IPR004332 (Transposase, MuDR, plant)
+A03_seed	AX-147217820	Aradu.A03	Aradu.SU3ZV	122954000	122957816	49.7	""	serine/threonine-protein phosphatase 7 long form homolog [Glycine max]; IPR019557 (Aminotransferase-like, plant mobile domain)
+A03_seed	AX-147217820	Aradu.A03	Aradu.G8TL9	123057458	123058125	50	""	F-box protein interaction domain protein
+A03_seed	AX-147217820	Aradu.A03	Aradu.9V7IE	122942044	122944437	63	""	uncharacterized protein LOC100800865 isoform X3 [Glycine max]; IPR001878 (Zinc finger, CCHC-type), IPR007527 (Zinc finger, SWIM-type); GO:0003676 (nucleic acid 
+A03_seed	AX-147217820	Aradu.A03	Aradu.5UT0G	122941340	122941765	65.7	""	Unknown protein
+A03_seed	AX-147217820	Aradu.A03	Aradu.A8KIV	123073719	123077740	66.2	""	beta-catenin-like protein; IPR016024 (Armadillo-type fold); GO:0005488 (binding)
+A03_seed	AX-147217820	Aradu.A03	Aradu.092KC	122939095	122940368	67.1	""	serine/threonine-protein phosphatase 7 long form homolog [Glycine max]; IPR019557 (Aminotransferase-like, plant mobile domain)
+A03_seed	AX-147217820	Aradu.A03	Aradu.33Q41	123077957	123081607	70.5	""	Class I glutamine amidotransferase-like superfamily protein; IPR006286 (Peptidase C56, PfpI)
+A03_seed	AX-147217820	Aradu.A03	Aradu.WG73C	123096803	123099662	89.3	""	LisH/CRA/RING-U-box domains-containing protein; IPR006595 (CTLH, C-terminal LisH motif), IPR013083 (Zinc finger, RING/FYVE/PHD-type), IPR013144 (CRA domain), IP
+A03_seed	AX-147217820	Aradu.A03	Aradu.Z61GF	122902852	122914997	92.5	""	FACT complex subunit SPT16-like isoform X3 [Glycine max]; IPR000994 (Peptidase M24, structural domain), IPR013719 (Domain of unknown function DUF1747), IPR01395
+A03_seed	AX-147217820	Aradu.A03	Aradu.G0G0R	123114531	123116630	107.1	""	Zinc finger (C3HC4-type RING finger) family protein; IPR013083 (Zinc finger, RING/FYVE/PHD-type); GO:0005515 (protein binding), GO:0008270 (zinc ion binding)
+A03_seed	AX-147217820	Aradu.A03	Aradu.810XL	122865829	122871897	135.6	""	UTP-glucose-1-phosphate uridylyltransferase; IPR002618 (UTP--glucose-1-phosphate uridylyltransferase); GO:0008152 (metabolic process), GO:0016779 (nucleotidyltr
+A03_seed	AX-147217820	Aradu.A03	Aradu.T65KX	123166060	123170414	158.6	""	indole-3-acetic acid inducible 9; IPR003311 (AUX/IAA protein); GO:0005634 (nucleus)
+A03_seed	AX-147217820	Aradu.A03	Aradu.N2IL4	122843530	122845092	162.4	""	receptor kinase 2; IPR011009 (Protein kinase-like domain); GO:0004672 (protein kinase activity), GO:0005524 (ATP binding), GO:0006468 (protein phosphorylation)
+A03_seed	AX-147217820	Aradu.A03	Aradu.3A9K0	122839559	122842665	164.8	""	receptor kinase 3
+A03_seed	AX-147217820	Aradu.A03	Aradu.QT30W	122832897	122837699	169.8	""	rac-like GTP-binding protein 7-like [Glycine max]; IPR001806 (Small GTPase superfamily), IPR003594 (Histidine kinase-like ATPase, ATP-binding domain), IPR027417
+A03_seed	AX-147217820	Aradu.A03	Aradu.RB14Z	122825148	122828625	178.9	""	MYB transcription factor MYB114 isoform X2 [Glycine max]; IPR009057 (Homeodomain-like); GO:0003677 (DNA binding), GO:0003682 (chromatin binding)
+A03_seed	AX-147217820	Aradu.A03	Aradu.9WA3D	123193238	123194024	185.8	""	uncharacterized protein At5g65660-like [Glycine max]
+A03_seed	AX-147217820	Aradu.A03	Aradu.8YD7R	122812131	122815290	192.2	seed-size family	expansin A9; IPR007118 (Expansin/Lol pI); GO:0005576 (extracellular region), GO:0009664 (plant-type cell wall organization)
+A03_seed	AX-147217820	Aradu.A03	Aradu.CAS0A	123200428	123200764	192.9	""	photosystem II CP43 chlorophyll apoprotein; IPR000932 (Photosystem antenna protein-like); GO:0009521 (photosystem), GO:0009767 (photosynthetic electron transpor
+A03_seed	AX-147217820	Aradu.A03	Aradu.R6YAY	122810128	122811993	195.5	""	Glutathione S-transferase family protein; IPR010987 (Glutathione S-transferase, C-terminal-like), IPR012336 (Thioredoxin-like fold); GO:0005515 (protein binding
+A03_seed	AX-147217820	Aradu.A03	Aradu.MYF6W	123209395	123209947	201.9	""	uncharacterized protein At5g65660-like [Glycine max]
+A03_seed	AX-147217820	Aradu.A03	Aradu.N5F6J	123213398	123215577	205.9	""	transcription factor bHLH93-like [Glycine max]; IPR011598 (Myc-type, basic helix-loop-helix (bHLH) domain); GO:0046983 (protein dimerization activity)
+A03_seed	AX-147217820	Aradu.A03	Aradu.V3TV0	122796542	122799002	208.5	""	Unknown protein
+A03_seed	AX-147217820	Aradu.A03	Aradu.5X2IT	123226470	123229307	219	""	beta-D-xylosidase 4; IPR002772 (Glycoside hydrolase family 3 C-terminal domain), IPR017853 (Glycoside hydrolase, superfamily), IPR026892 (Glycoside hydrolase fa
+A03_seed	AX-147217820	Aradu.A03	Aradu.P8MSW	123232294	123237783	224.8	resistance family	protein kinase family protein; IPR011009 (Protein kinase-like domain), IPR013210 (Leucine-rich repeat-containing N-terminal, type 2), IPR013320 (Concanavalin A-
+A03_seed	AX-147217820	Aradu.A03	Aradu.RYT34	123237932	123244671	230.5	""	Oligopeptidase A. Metallo peptidase. MEROPS family M03A n=3 Tax=Synechococcus RepID=Q3AYD1_SYNS9; IPR001567 (Peptidase M3A/M3B), IPR024077 (Neurolysin/Thimet ol
+A03_seed	AX-147217820	Aradu.A03	Aradu.MUM0J	123245256	123250811	237.8	""	serine hydroxymethyltransferase 2; IPR001085 (Serine hydroxymethyltransferase), IPR015424 (Pyridoxal phosphate-dependent transferase); GO:0003824 (catalytic act
+A03_seed	AX-147217820	Aradu.A03	Aradu.RQ0GF	122761509	122767177	240.3	""	Regulator of chromosome condensation (RCC1) family protein; IPR009091 (Regulator of chromosome condensation 1/beta-lactamase-inhibitor protein II), IPR011993 (P
+A03_seed	AX-147217820	Aradu.A03	Aradu.U974Q	122754748	122758369	249.1	""	NAC domain protein,; IPR003441 (NAC domain); GO:0003677 (DNA binding)
+A03_seed	AX-147217820	Aradu.A03	Aradu.G71TJ	122747057	122750714	256.8	""	uncharacterized protein LOC100816954 isoform X2 [Glycine max]
+A03_seed	AX-147217820	Aradu.A03	Aradu.DAS60	122742468	122746732	260.7	""	sucrose synthase 6; IPR012820 (Sucrose synthase, plant/cyanobacteria); GO:0005985 (sucrose metabolic process), GO:0009058 (biosynthetic process), GO:0016157 (su
+A03_seed	AX-147217820	Aradu.A03	Aradu.RG8ZZ	123268382	123270286	260.9	""	Unknown protein
+A03_seed	AX-147217820	Aradu.A03	Aradu.Z9RFX	122739312	122740854	266.6	""	Glutathione S-transferase family protein; IPR010987 (Glutathione S-transferase, C-terminal-like), IPR012336 (Thioredoxin-like fold); GO:0005515 (protein binding
+A03_seed	AX-147217820	Aradu.A03	Aradu.9L801	123275256	123275897	267.8	""	Unknown protein
+A03_seed	AX-147217820	Aradu.A03	Aradu.XCE88	123277523	123282017	270	""	receptor kinase 2; IPR008985 (Concanavalin A-like lectin/glucanases superfamily), IPR011009 (Protein kinase-like domain), IPR013320 (Concanavalin A-like lectin/
+A03_seed	AX-147217820	Aradu.A03	Aradu.UFY1P	122734536	122735607	271.9	""	Unknown protein
+A03_seed	AX-147217820	Aradu.A03	Aradu.A8Y1L	122733812	122734467	273	""	Unknown protein
+A03_seed	AX-147217820	Aradu.A03	Aradu.Q98P4	123282036	123295093	274.6	""	receptor kinase 2; IPR008985 (Concanavalin A-like lectin/glucanases superfamily), IPR011009 (Protein kinase-like domain), IPR013320 (Concanavalin A-like lectin/
+A03_seed	AX-147217820	Aradu.A03	Aradu.2GH9Y	122712703	122717423	290.1	""	glutamate decarboxylase; IPR002129 (Pyridoxal phosphate-dependent decarboxylase), IPR015424 (Pyridoxal phosphate-dependent transferase); GO:0003824 (catalytic a
+A03_seed	AX-147217820	Aradu.A03	Aradu.9A5PX	123308496	123314703	301	""	Rhamnogalacturonate lyase family protein; IPR008979 (Galactose-binding domain-like), IPR010325 (Rhamnogalacturonate lyase), IPR011013 (Galactose mutarotase-like
+A03_seed	AX-147217820	Aradu.A03	Aradu.V8KPM	123316148	123318313	308.7	""	cinnamyl alcohol dehydrogenase 6; IPR002085 (Alcohol dehydrogenase superfamily, zinc-type), IPR016040 (NAD(P)-binding domain), IPR020843 (Polyketide synthase, e
+A03_seed	AX-147217820	Aradu.A03	Aradu.YQU8F	122691910	122693879	313.6	""	protein XRI1-like isoform X4 [Glycine max]
+A03_seed	AX-147217820	Aradu.A03	Aradu.2T2XJ	122685542	122689182	318.3	""	TPX2 (targeting protein for Xklp2) protein family; IPR009675 (TPX2), IPR027329 (TPX2, C-terminal domain); GO:0005819 (spindle), GO:0005874 (microtubule), GO:000
+A03_seed	AX-147217820	Aradu.A03	Aradu.YI13V	122670940	122675558	331.9	""	cytochrome c oxidase assembly protein CtaG / Cox11 family; IPR007533 (Cytochrome c oxidase assembly protein CtaG/Cox11), IPR023471 (Cytochrome c oxidase assembl
+A03_seed	AX-147217820	Aradu.A03	Aradu.734M4	123345365	123346445	337.9	""	cinnamyl alcohol dehydrogenase 6; IPR002085 (Alcohol dehydrogenase superfamily, zinc-type), IPR013149 (Alcohol dehydrogenase, C-terminal), IPR016040 (NAD(P)-bin
+A03_seed	AX-147217820	Aradu.A03	Aradu.GP6IB	123348792	123350903	341.3	""	cinnamyl alcohol dehydrogenase 9; IPR002085 (Alcohol dehydrogenase superfamily, zinc-type), IPR016040 (NAD(P)-binding domain), IPR020843 (Polyketide synthase, e
+A03_seed	AX-147217820	Aradu.A03	Aradu.N3CHA	122643232	122643663	363.8	""	Unknown protein
+A03_seed	AX-147217820	Aradu.A03	Aradu.42JCM	123376136	123376969	368.7	""	membrane protein Ycf1, putative; IPR008896 (Uncharacterised protein family Ycf1)
+A03_seed	AX-147217820	Aradu.A03	Aradu.AT44H	122609049	122612755	394.7	""	myb family transcription factor APL-like isoform X1 [Glycine max]; IPR009057 (Homeodomain-like); GO:0003677 (DNA binding), GO:0003682 (chromatin binding)
+A03_seed	AX-147217820	Aradu.A03	Aradu.C5TRQ	122603796	122606701	400.8	""	transmembrane protein, putative
+A03_seed	AX-147217820	Aradu.A03	Aradu.AYR8X	122600425	122601977	405.5	""	replication factor-A carboxy-terminal domain protein
+A03_seed	AX-147217820	Aradu.A03	Aradu.S8U9Q	123415245	123420648	407.8	""	methylmalonate-semialdehyde dehydrogenase; IPR010061 (Methylmalonate-semialdehyde dehydrogenase), IPR016161 (Aldehyde/histidinol dehydrogenase); GO:0004491 (met
+A03_seed	AX-147217820	Aradu.A03	Aradu.9YU4G	122593032	122595792	411.7	""	nonsense-mediated mRNA decay NMD3 family protein; IPR007064 (NMD3)
+A03_seed	AX-147217820	Aradu.A03	Aradu.L273D	123421081	123424503	413.6	""	RNA methyltransferase-like protein n=1 Tax=Medicago truncatula RepID=G7LIJ4_MEDTR; IPR001537 (tRNA/rRNA methyltransferase, SpoU type); GO:0003723 (RNA binding),
+A03_seed	AX-147217820	Aradu.A03	Aradu.M5PNA	122589326	122592872	414.6	""	importin beta-3, putative; IPR016024 (Armadillo-type fold); GO:0005488 (binding)
+A03_seed	AX-147217820	Aradu.A03	Aradu.KFS5I	122583361	122584529	422.9	""	Oxidoreductase family protein; IPR016040 (NAD(P)-binding domain); GO:0016491 (oxidoreductase activity)
+A03_seed	AX-147217820	Aradu.A03	Aradu.792L3	122580492	122583030	424.4	""	gamete-like protein
+A03_seed	AX-147217820	Aradu.A03	Aradu.2GQ7A	123436312	123437602	428.8	""	Unknown protein
+A03_seed	AX-147217820	Aradu.A03	Aradu.S056J	122573987	122576818	430.7	""	zinc finger protein 4-like [Glycine max]
+A03_seed	AX-147217820	Aradu.A03	Aradu.J1PHS	123440082	123443886	432.6	""	1-deoxy-D-xylulose 5-phosphate synthase 1; IPR005477 (Deoxyxylulose-5-phosphate synthase), IPR009014 (Transketolase, C-terminal/Pyruvate-ferredoxin oxidoreducta
+A03_seed	AX-147217820	Aradu.A03	Aradu.X8TLY	123447119	123448259	439.6	""	serine/threonine-protein phosphatase 7 long form homolog [Glycine max]
+A03_seed	AX-147217820	Aradu.A03	Aradu.EX4JT	123448327	123450089	440.8	""	Unknown protein
+A03_seed	AX-147217820	Aradu.A03	Aradu.UIA9Y	123449761	123451697	442.3	""	WD repeat-containing protein 82-B-like isoform X5 [Glycine max]; IPR015943 (WD40/YVTN repeat-like-containing domain); GO:0005515 (protein binding)
+A03_seed	AX-147217820	Aradu.A03	Aradu.7VN57	123453742	123454017	446.3	""	Unknown protein
+A03_seed	AX-147217820	Aradu.A03	Aradu.AA5CG	122555442	122559534	447.9	resistance family	Protein kinase superfamily protein; IPR003591 (Leucine-rich repeat, typical subtype), IPR011009 (Protein kinase-like domain), IPR013210 (Leucine-rich repeat-con
+A03_seed	AX-147217820	Aradu.A03	Aradu.MAM9J	123456735	123457826	449.3	""	WD repeat-containing protein 82-B-like isoform X5 [Glycine max]; IPR015943 (WD40/YVTN repeat-like-containing domain); GO:0005515 (protein binding)
+A03_seed	AX-147217820	Aradu.A03	Aradu.8KH6E	122548204	122551352	456.1	seed-size family	MADS-box family protein; IPR002100 (Transcription factor, MADS-box); GO:0003677 (DNA binding), GO:0046983 (protein dimerization activity)
+A03_seed	AX-147217820	Aradu.A03	Aradu.Q3EPY	122541901	122544013	463.5	""	PLATZ transcription factor family protein; IPR000315 (Zinc finger, B-box), IPR006734 (Protein of unknown function DUF597); GO:0005622 (intracellular), GO:000827
+A03_seed	AX-147217820	Aradu.A03	Aradu.H9ZSN	123473600	123478665	466.1	""	WD repeat-containing protein 5-like [Glycine max]; IPR015943 (WD40/YVTN repeat-like-containing domain), IPR020472 (G-protein beta WD-40 repeat); GO:0005515 (pro
+A03_seed	AX-147217820	Aradu.A03	Aradu.1DD8W	122530760	122537160	470.3	""	M28 Zn-peptidase nicastrin; IPR008710 (Nicastrin); GO:0016021 (integral component of membrane), GO:0016485 (protein processing)
+A03_seed	AX-147217820	Aradu.A03	Aradu.6T93V	123495326	123497132	487.8	""	Unknown protein
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.D96PA	48341347	48347181	1.9	""	membrane-anchored ubiquitin-fold protein 2
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.S45P6	48328096	48333544	5.9	""	Pseudouridine synthase family protein; IPR020103 (Pseudouridine synthase, catalytic domain); GO:0001522 (pseudouridine synthesis), GO:0003723 (RNA binding), GO:
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.97PVW	48364221	48368351	24.8	""	HXXXD-type acyl-transferase family protein; IPR003480 (Transferase), IPR023213 (Chloramphenicol acetyltransferase-like domain)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.XS7EJ	48311534	48314172	25.2	seed-size family	Sugar transporter SWEET n=2 Tax=Phaseoleae RepID=I1KC00_SOYBN ; GO:0016021 (integral component of membrane)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.MN998	48372350	48377560	32.9	""	protein DEK-like [Glycine max]; IPR009057 (Homeodomain-like), IPR014876 (DEK, C-terminal); GO:0003677 (DNA binding)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.C2HZQ	48385040	48388260	45.6	""	DNA-binding family protein; IPR009057 (Homeodomain-like), IPR011991 (Winged helix-turn-helix DNA-binding domain); GO:0003677 (DNA binding), GO:0003682 (chromati
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.LPH3J	48389135	48390057	49.7	""	ACT domain repeat 6 isoform 1 n=1 Tax=Theobroma cacao RepID=UPI00042B67B2
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.8VB5P	48399429	48402124	60	""	HVA22 homologue D; IPR004345 (TB2/DP1/HVA22-related protein)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.VJ1BE	48272680	48275246	64.2	seed-size family	Sugar transporter SWEET n=4 Tax=Solanum RepID=K4BJH9_SOLLC; IPR016196 (Major facilitator superfamily domain, general substrate transporter); GO:0016021 (integra
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.D1B7C	48406185	48409959	66.8	""	palmitoyl-acyl carrier protein thioesterase, chloroplastic-like [Glycine max]; IPR002864 (Acyl-ACP thioesterase); GO:0006633 (fatty acid biosynthetic process), 
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.T081A	48414105	48416203	74.7	""	Heavy metal transport/detoxification superfamily protein; IPR006121 (Heavy metal-associated domain, HMA); GO:0030001 (metal ion transport), GO:0046872 (metal io
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.053WE	48253467	48257374	82	""	DHHC-type zinc finger family protein; IPR001594 (Zinc finger, DHHC-type, palmitoyltransferase); GO:0008270 (zinc ion binding)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.PSB1Y	48252570	48253124	86.3	""	hypothetical protein; IPR001810 (F-box domain); GO:0005515 (protein binding)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.0AE9J	48248648	48250553	88.9	""	mitochondrial import inner membrane translocase subunit TIM8-like [Glycine max]; IPR004217 (Tim10/DDP family zinc finger)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.58D1A	48242229	48244188	95.2	""	NAC domain protein,; IPR003441 (NAC domain); GO:0003677 (DNA binding)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.4QJ7K	48447585	48455365	108.2	resistance family	F-box/LRR-repeat protein At5g63520-like isoform X1 [Glycine max]; IPR019494 (FIST C domain)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.LQC6W	48225882	48229618	109.8	""	ubiquitin-conjugating enzyme 27; IPR009060 (UBA-like), IPR016135 (Ubiquitin-conjugating enzyme/RWD-like); GO:0005515 (protein binding), GO:0016881 (acid-amino a
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.R9QYW	48456131	48457176	116.7	""	Unknown protein
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.7S3KY	48458531	48463893	119.1	""	CBS domain-containing protein CBSCBSPB1-like isoform X2 [Glycine max]; IPR000270 (Phox/Bem1p), IPR000644 (CBS domain); GO:0005515 (protein binding), GO:0030554 
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.8T260	48208584	48213160	126.3	""	Protein kinase superfamily protein; IPR011009 (Protein kinase-like domain); GO:0004672 (protein kinase activity), GO:0005524 (ATP binding), GO:0006468 (protein 
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.M2IMN	48467117	48469631	127.7	""	non-specific phospholipase C6; IPR007312 (Phosphoesterase), IPR017850 (Alkaline-phosphatase-like, core domain); GO:0003824 (catalytic activity), GO:0008152 (met
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.PGE9Y	48470281	48475947	130.9	""	mediator of RNA polymerase II transcription subunit 30-like [Glycine max]
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.Z5F79	48202259	48206640	132.8	""	uncharacterized protein LOC100793556 isoform X7 [Glycine max]; IPR025261 (Domain of unknown function DUF4210)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.N21E2	48198201	48201719	137.7	""	GAGA-binding protein isoform X3 [Glycine max]; IPR010409 (GAGA-binding transcriptional activator)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.04QLM	48483389	48487805	144	""	tyrosine sulfotransferase-like protein; IPR010635 (Heparan sulphate 6-sulfotransferase/Protein-tyrosine sulfotransferase), IPR027417 (P-loop containing nucleosi
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.1ZZ0Q	48488915	48492207	149.5	""	thylakoid lumenal 17.9 kDa protein, chloroplast
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.X9VR7	48495623	48499205	156.2	""	Major facilitator superfamily protein; IPR010658 (Nodulin-like), IPR016196 (Major facilitator superfamily domain, general substrate transporter)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.5E40Q	48165332	48167584	171.8	""	transcription factor bHLH137-like [Glycine max]; IPR011598 (Myc-type, basic helix-loop-helix (bHLH) domain); GO:0046983 (protein dimerization activity)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.B2S0B	48513197	48515576	173.8	""	dnaJ homolog subfamily B member 1-like isoform 1 [Glycine max]; IPR001623 (DnaJ domain), IPR024593 (Domain of unknown function DUF3444)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.0BJ82	48536240	48536596	196.8	""	nuclear factor Y, subunit C1; IPR009072 (Histone-fold), IPR027170 (Transcriptional activator NFYC/HAP5 subunit); GO:0003700 (sequence-specific DNA binding trans
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.3GN04	48541435	48545222	202	""	nuclear factor Y, subunit C4; IPR009072 (Histone-fold), IPR027170 (Transcriptional activator NFYC/HAP5 subunit); GO:0003700 (sequence-specific DNA binding trans
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.77XYB	48125312	48132040	207.4	""	unknown protein
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.6V66D	48119465	48122074	217.3	""	aspartate aminotransferase; IPR015424 (Pyridoxal phosphate-dependent transferase)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.5E20L	48561504	48563272	222.1	""	molybdenum cofactor sulfurase-like [Glycine max]; IPR015421 (Pyridoxal phosphate-dependent transferase, major region, subdomain 1); GO:0003824 (catalytic activi
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.A797S	48567283	48570616	227.9	""	hypothetical protein; IPR028015 (Coiled-coil domain-containing protein 84)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.D92C4	48109544	48109919	229.5	""	serine carboxypeptidase-like 45; IPR001563 (Peptidase S10, serine carboxypeptidase); GO:0004185 (serine-type carboxypeptidase activity), GO:0006508 (proteolysis
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.4A1WF	48097690	48109459	230	""	serine carboxypeptidase-like 45; IPR000340 (Dual specificity phosphatase, catalytic domain), IPR001563 (Peptidase S10, serine carboxypeptidase), IPR011009 (Prot
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.T1E6I	48091481	48096900	242.5	""	ATP-dependent Clp protease ATP-binding subunit; IPR001270 (ClpA/B family), IPR001943 (UVR domain), IPR004176 (Clp, N-terminal), IPR019489 (Clp ATPase, C-termina
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.FI2AB	48591859	48593045	252.4	""	HCP-like superfamily protein with MYND-type zinc finger; IPR002893 (Zinc finger, MYND-type), IPR011990 (Tetratricopeptide-like helical); GO:0005515 (protein bin
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.Z89UJ	48600465	48604315	261	""	uncharacterized protein LOC100820572 isoform X1 [Glycine max]
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.DRR9K	48061750	48067471	271.9	""	transcription factor ICE1-like [Glycine max]; IPR011598 (Myc-type, basic helix-loop-helix (bHLH) domain); GO:0046983 (protein dimerization activity)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.4WT7F	48055417	48060145	279.3	seed-size family	auxin response factor 2; IPR003311 (AUX/IAA protein), IPR010525 (Auxin response factor), IPR015300 (DNA-binding pseudobarrel domain); GO:0003677 (DNA binding), 
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.TI3VR	48624231	48629986	284.8	""	purple acid phosphatase 27; IPR004843 (Calcineurin-like phosphoesterase domain, apaH type), IPR008963 (Purple acid phosphatase-like, N-terminal), IPR025733 (Iro
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.IQK2Q	48630524	48633764	291.1	""	snurportin-1-like [Glycine max]
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.6DL9M	48634120	48635985	294.7	""	protein FAR1-RELATED SEQUENCE 3-like isoform X2 [Glycine max]
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.YAN97	48654511	48657116	315.1	""	SNF1-related protein kinase regulatory subunit gamma 1; IPR000644 (CBS domain), IPR013785 (Aldolase-type TIM barrel); GO:0003824 (catalytic activity), GO:003055
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.0R03A	48008615	48011158	328.3	""	ADP-ribosylation factor GTPase-activating protein AGD10
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.47V8T	48007823	48008606	330.8	""	ADP-ribosylation factor GTPase-activating protein AGD10; IPR027267 (Arfaptin homology (AH) domain/BAR domain)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.W4W1A	47995928	48003272	336.1	""	lysosomal alpha-mannosidase-like [Glycine max]; IPR011013 (Galactose mutarotase-like domain), IPR011330 (Glycoside hydrolase/deacetylase, beta/alpha-barrel), IP
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.NC8PG	48678400	48687922	339	""	peptidyl-prolyl cis-trans isomerases; hydrolases; nucleoside-triphosphatases; ATP binding; nucleotide binding; ATPases; IPR008984 (SMAD/FHA domain), IPR027417 (
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.IIZ8F	47986944	47994372	345	""	signal recognition particle subunit SRP68-like [Glycine max]; IPR026258 (Signal recognition particle subunit SRP68); GO:0005047 (signal recognition particle bin
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.IRH1H	48693015	48696661	353.6	""	proteasome subunit beta type-7-A protein; IPR001353 (Proteasome, subunit alpha/beta); GO:0004175 (endopeptidase activity), GO:0004298 (threonine-type endopeptid
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.W1519	47972826	47982706	356.7	""	ADP-ribosylation factor GTPase-activating protein AGD3-like [Glycine max]; IPR001164 (Arf GTPase activating protein), IPR011993 (Pleckstrin homology-like domain
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.859SE	48697227	48704547	357.8	""	RNA-metabolising metallo-beta-lactamase family protein; IPR004613 (Ribonuclease J), IPR009057 (Homeodomain-like); GO:0003677 (DNA binding), GO:0003723 (RNA bind
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.I0JQ8	48705469	48708765	366.1	""	cycloeucalenol cycloisomerase
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.WY7K7	48720236	48726300	380.8	resistance family	Protein kinase superfamily protein; IPR001611 (Leucine-rich repeat), IPR011009 (Protein kinase-like domain), IPR013320 (Concanavalin A-like lectin/glucanase, su
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.C8CH8	47955930	47957296	382.1	""	centromere protein S-like isoform X3 [Glycine max]; IPR009072 (Histone-fold); GO:0046982 (protein heterodimerization activity)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.9M4ZC	47944250	47948259	391.2	""	Rhodanese/Cell cycle control phosphatase superfamily protein; IPR001763 (Rhodanese-like domain)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.E8PJN	47941733	47943833	395.6	""	centromere protein S-like isoform X3 [Glycine max]; IPR009072 (Histone-fold); GO:0046982 (protein heterodimerization activity)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.WD298	48740075	48742478	400.7	""	adenylate kinase 1; IPR000850 (Adenylate kinase/UMP-CMP kinase), IPR027417 (P-loop containing nucleoside triphosphate hydrolase); GO:0004017 (adenylate kinase a
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.99AQ5	48743919	48749958	404.5	""	4-coumarate:CoA ligase 2; IPR000873 (AMP-dependent synthetase/ligase), IPR025110 (AMP-binding enzyme C-terminal domain); GO:0003824 (catalytic activity), GO:000
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.P5ZX0	48757949	48761281	418.5	""	transcription factor, putative
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.UJU30	48761284	48764383	421.9	""	Unknown protein
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.ZI60A	48766387	48767111	427	""	Unknown protein
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.0L7Y0	48771681	48773316	432.3	""	F-box family protein; IPR001810 (F-box domain), IPR017451 (F-box associated interaction domain); GO:0005515 (protein binding)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.QGK65	48779341	48781168	439.9	""	U-box domain-containing protein 9-like [Glycine max]; IPR013083 (Zinc finger, RING/FYVE/PHD-type), IPR016024 (Armadillo-type fold); GO:0005488 (binding)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.L6791	48783693	48788327	444.3	""	transcription factor, putative; IPR003347 (JmjC domain); GO:0005515 (protein binding)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.1935X	47886120	47893930	445.5	""	protein MEI2-like 4-like isoform X2 [Glycine max]; IPR007201 (RNA recognition motif 2), IPR012677 (Nucleotide-binding, alpha-beta plait); GO:0000166 (nucleotide
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.TKK59	48790046	48795565	450.6	""	Protein of Unknown Function (DUF239); IPR004314 (Domain of unknown function DUF239), IPR025521 (Domain of unknown function DUF4409)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.1VB35	47878646	47883981	455.4	""	Transducin/WD40 repeat-like superfamily protein; IPR015943 (WD40/YVTN repeat-like-containing domain); GO:0005515 (protein binding)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.H0ZGB	47873927	47877453	462	""	DCD (Development and Cell Death) domain protein; IPR013989 (Development/cell death domain)
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.P1ZPQ	48805870	48809770	466.5	""	uncharacterized protein LOC100796720 isoform X3 [Glycine max]
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.B99AB	48813851	48817881	474.4	resistance family	receptor-like protein kinase 2; IPR001611 (Leucine-rich repeat), IPR003591 (Leucine-rich repeat, typical subtype), IPR013210 (Leucine-rich repeat-containing N-t
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.D2J87	47857146	47864341	475.1	""	E3 ubiquitin-protein ligase RGLG2-like isoform X1 [Glycine max]; IPR000008 (C2 domain), IPR002035 (von Willebrand factor, type A), IPR010734 (Copine); GO:000551
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.PAD3K	48824030	48828462	484.6	""	E3 ubiquitin-protein ligase n=5 Tax=Solanum RepID=M1BDZ1_SOLTU
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.85JZK	48828621	48830078	489.2	""	Unknown protein
+A08_seed_pod	AX-177639781	Aradu.A08	Aradu.SJ7WR	48830950	48831557	491.5	""	protein FAR1-RELATED SEQUENCE 6-like isoform X2 [Glycine max]

@@ -1,0 +1,33 @@
+Trait	Trial	Lines	Scheme	Main-effect model	Reaction-norm model	Gain
+Days to first flower	LC	96	CV1	0.333	0.314	-0.019
+Days to first flower	LC	96	CV2	0.459	0.431	-0.028
+Days to first flower	SC	179	CV1	0.228	0.22	-0.008
+Days to first flower	SC	179	CV2	0.485	0.434	-0.051
+Days to maturity	LC	96	CV1	0.269	0.26	-0.009
+Days to maturity	LC	96	CV2	0.375	0.338	-0.037
+Days to maturity	SC	179	CV1	0.304	0.298	-0.007
+Days to maturity	SC	179	CV2	0.398	0.34	-0.058
+Plant height	LC	96	CV1	0.164	0.132	-0.032
+Plant height	LC	96	CV2	0.065	0.07	0.005
+Plant height	SC	179	CV1	0.334	0.414	0.08
+Plant height	SC	179	CV2	0.315	0.395	0.08
+Pod length	LC	95	CV1	0.443	0.429	-0.014
+Pod length	LC	95	CV2	0.659	0.615	-0.044
+Pod length	SC	175	CV1	0.522	0.518	-0.004
+Pod length	SC	175	CV2	0.67	0.668	-0.002
+Pod width	LC	95	CV1	0.291	0.279	-0.012
+Pod width	LC	95	CV2	0.667	0.653	-0.014
+Pod width	SC	175	CV1	0.379	0.38	0.001
+Pod width	SC	175	CV2	0.574	0.556	-0.018
+Shelling percentage	LC	95	CV1	-0.022	0.056	0.078
+Shelling percentage	LC	95	CV2	-0.042	0.095	0.138
+Shelling percentage	SC	175	CV1	0.259	0.224	-0.036
+Shelling percentage	SC	175	CV2	0.39	0.359	-0.031
+Seed length	LC	95	CV1	0.52	0.522	0.002
+Seed length	LC	95	CV2	0.608	0.593	-0.015
+Seed length	SC	175	CV1	0.383	0.407	0.024
+Seed length	SC	175	CV2	0.562	0.589	0.027
+Seed width	LC	95	CV1	0.186	0.176	-0.01
+Seed width	LC	95	CV2	0.294	0.281	-0.012
+Seed width	SC	175	CV1	0.206	0.244	0.037
+Seed width	SC	175	CV2	0.428	0.444	0.015

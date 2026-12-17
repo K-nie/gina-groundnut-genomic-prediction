@@ -1,0 +1,4 @@
+test	value	interpretation
+f3(C3; C1, C2)	0.0940273426085102	C3 distinct from C1 x C2 admixture
+f3(C1; C2, C3)	0.265049018924926	C1 distinct from C2 x C3 admixture
+f3(C2; C1, C3)	0.0702658266090163	C2 distinct from C1 x C3 admixture

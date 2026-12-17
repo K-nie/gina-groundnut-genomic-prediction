@@ -1,0 +1,220 @@
+locus	marker	chr	gene	start	end	dist_to_marker_kb	flag	note
+B01_ELS	AX-176812313	Araip.B01	Araip.GP33L	131716037	131717253	8.5	""	IST1 homolog isoform X1 [Glycine max]
+B01_ELS	AX-176812313	Araip.B01	Araip.RP0ET	131705724	131706234	19.5	""	Unknown protein
+B01_ELS	AX-176812313	Araip.B01	Araip.M5Y2Z	131751975	131753722	26.2	""	Unknown protein
+B01_ELS	AX-176812313	Araip.B01	Araip.3280G	131754063	131756892	28.3	""	protein FAR1-RELATED SEQUENCE 6-like isoform X2 [Glycine max]; IPR004330 (FAR1 DNA binding domain), IPR007527 (Zinc finger, SWIM-type); GO:0008270 (zinc ion bin
+B01_ELS	AX-176812313	Araip.B01	Araip.07H1P	131695946	131696464	29.3	""	plant invertase/pectin methylesterase inhibitor; IPR006501 (Pectinesterase inhibitor domain); GO:0004857 (enzyme inhibitor activity), GO:0030599 (pectinesterase
+B01_ELS	AX-176812313	Araip.B01	Araip.16PHC	131691906	131692424	33.3	""	plant invertase/pectin methylesterase inhibitor; IPR006501 (Pectinesterase inhibitor domain); GO:0004857 (enzyme inhibitor activity), GO:0030599 (pectinesterase
+B01_ELS	AX-176812313	Araip.B01	Araip.Z8XGI	131677435	131677922	47.8	""	E3 ubiquitin-protein ligase RGLG2-like isoform X1 [Glycine max]; IPR013083 (Zinc finger, RING/FYVE/PHD-type)
+B01_ELS	AX-176812313	Araip.B01	Araip.M88I4	131664910	131665738	60	""	Unknown protein
+B01_ELS	AX-176812313	Araip.B01	Araip.T8C8V	131611313	131613632	112.1	""	uncharacterized protein LOC100778592 isoform X3 [Glycine max]
+B01_ELS	AX-176812313	Araip.B01	Araip.XG7T5	131600140	131605883	119.9	""	Mevalonate/galactokinase family protein; IPR006206 (Mevalonate/galactokinase); GO:0004335 (galactokinase activity), GO:0005524 (ATP binding), GO:0005737 (cytopl
+B01_ELS	AX-176812313	Araip.B01	Araip.2U0X0	131854507	131856011	128.8	""	Unknown protein
+B01_ELS	AX-176812313	Araip.B01	Araip.S2J45	131854838	131859263	129.1	""	protein FAR1-RELATED SEQUENCE 6-like isoform X2 [Glycine max]; IPR004330 (FAR1 DNA binding domain), IPR007527 (Zinc finger, SWIM-type); GO:0008270 (zinc ion bin
+B01_ELS	AX-176812313	Araip.B01	Araip.ES10R	131867132	131867650	141.4	""	plant invertase/pectin methylesterase inhibitor; IPR006501 (Pectinesterase inhibitor domain); GO:0004857 (enzyme inhibitor activity), GO:0030599 (pectinesterase
+B01_ELS	AX-176812313	Araip.B01	Araip.S0EL9	131568973	131578900	146.8	""	RNA-binding protein 24-A-like isoform X2 [Glycine max]; IPR012677 (Nucleotide-binding, alpha-beta plait); GO:0000166 (nucleotide binding), GO:0003676 (nucleic a
+B01_ELS	AX-176812313	Araip.B01	Araip.9H5ME	131875227	131877291	149.5	""	plant invertase/pectin methylesterase inhibitor; IPR006501 (Pectinesterase inhibitor domain); GO:0004857 (enzyme inhibitor activity), GO:0030599 (pectinesterase
+B01_ELS	AX-176812313	Araip.B01	Araip.99L3G	131567202	131568415	157.3	""	Peroxidase superfamily protein; IPR010255 (Haem peroxidase); GO:0004601 (peroxidase activity), GO:0006979 (response to oxidative stress), GO:0020037 (heme bindi
+B01_ELS	AX-176812313	Araip.B01	Araip.DB79L	131557092	131563327	162.4	""	Helicase-like protein n=1 Tax=Medicago truncatula RepID=G7JP74_MEDTR
+B01_ELS	AX-176812313	Araip.B01	Araip.L5JBB	131556409	131557064	168.7	""	Helicase-like protein n=1 Tax=Medicago truncatula RepID=G7J5V9_MEDTR; IPR025476 (Helitron helicase-like domain)
+B01_ELS	AX-176812313	Araip.B01	Araip.P0MAE	131555623	131556297	169.4	""	Helicase-like protein n=1 Tax=Medicago truncatula RepID=G7JN81_MEDTR; IPR025476 (Helitron helicase-like domain)
+B01_ELS	AX-176812313	Araip.B01	Araip.EAQ43	131554952	131555479	170.3	""	Helicase-like protein n=1 Tax=Oryza sativa subsp. japonica RepID=Q5NAA4_ORYSJ
+B01_ELS	AX-176812313	Araip.B01	Araip.WH7IR	131542919	131544212	181.5	resistance family	probable WRKY transcription factor 48 [Glycine max]; IPR003657 (DNA-binding WRKY); GO:0003700 (sequence-specific DNA binding transcription factor activity), GO:
+B01_ELS	AX-176812313	Araip.B01	Araip.QHW9F	131506811	131510418	215.3	""	prefoldin 3; IPR009053 (Prefoldin), IPR016655 (Prefoldin, subunit 3); GO:0006457 (protein folding), GO:0016272 (prefoldin complex), GO:0051082 (unfolded protein
+B01_ELS	AX-176812313	Araip.B01	Araip.FLV3A	131482349	131491992	233.8	""	Unknown protein
+B01_ELS	AX-176812313	Araip.B01	Araip.G6I0D	131993784	131995821	268	""	ATP-dependent DNA helicase REP
+B01_ELS	AX-176812313	Araip.B01	Araip.9JG3Y	131446334	131447601	278.1	""	Unknown protein
+B01_ELS	AX-176812313	Araip.B01	Araip.2WB4K	132009363	132015309	283.6	""	O-acetyltransferase family protein; IPR012419 (Cas1p 10 TM acyl transferase domain)
+B01_ELS	AX-176812313	Araip.B01	Araip.CF8RS	132019082	132021734	293.3	""	desiccation-related protein PCC13-62-like [Glycine max]
+B01_ELS	AX-176812313	Araip.B01	Araip.K79R5	131423911	131429409	296.3	""	DNA replication licensing factor MCM2, putative; IPR001208 (Mini-chromosome maintenance, DNA-dependent ATPase), IPR027417 (P-loop containing nucleoside triphosp
+B01_ELS	AX-176812313	Araip.B01	Araip.R511F	132035581	132041018	309.8	""	serine carboxypeptidase-like 33; IPR001563 (Peptidase S10, serine carboxypeptidase); GO:0004185 (serine-type carboxypeptidase activity), GO:0006508 (proteolysis
+B01_ELS	AX-176812313	Araip.B01	Araip.7AY2C	131408239	131410964	314.8	""	serine/threonine-protein phosphatase 7 long form homolog [Glycine max]; IPR019557 (Aminotransferase-like, plant mobile domain)
+B01_ELS	AX-176812313	Araip.B01	Araip.I3S7Y	132043747	132049287	318	""	glutamate synthase 1; IPR002634 (BolA protein), IPR013785 (Aldolase-type TIM barrel); GO:0003824 (catalytic activity), GO:0006537 (glutamate biosynthetic proces
+B01_ELS	AX-176812313	Araip.B01	Araip.98635	131385242	131391344	334.4	""	unknown protein; FUNCTIONS IN: molecular_function unknown; INVOLVED IN: biological_process unknown; LOCATED IN: plasma membrane
+B01_ELS	AX-176812313	Araip.B01	Araip.L4H9I	131376775	131380562	345.2	""	Protein phosphatase 2C family protein; IPR001932 (Protein phosphatase 2C (PP2C)-like domain), IPR015655 (Protein phosphatase 2C); GO:0003824 (catalytic activity
+B01_ELS	AX-176812313	Araip.B01	Araip.VQ20S	131369621	131370901	354.8	""	Unknown protein
+B01_ELS	AX-176812313	Araip.B01	Araip.JM070	132087692	132092257	362	""	gibberellin 20 oxidase 1-like [Glycine max]; IPR002283 (Isopenicillin N synthase), IPR026992 (Non-haem dioxygenase N-terminal domain), IPR027443 (Isopenicillin 
+B01_ELS	AX-176812313	Araip.B01	Araip.238IA	132092369	132096326	366.6	""	alkaline/neutral invertase; IPR008928 (Six-hairpin glycosidase-like), IPR024746 (Glycosyl hydrolase family 100); GO:0003824 (catalytic activity), GO:0033926 (gl
+B01_ELS	AX-176812313	Araip.B01	Araip.ZEC5D	131330048	131332708	393	""	protein FAR1-RELATED SEQUENCE 3-like isoform X1 [Glycine max]; IPR001878 (Zinc finger, CCHC-type), IPR004330 (FAR1 DNA binding domain), IPR006564 (Zinc finger, 
+B01_ELS	AX-176812313	Araip.B01	Araip.KHB2Z	132119944	132122440	394.2	""	myb transcription factor; IPR009057 (Homeodomain-like); GO:0003677 (DNA binding), GO:0003682 (chromatin binding)
+B01_ELS	AX-176812313	Araip.B01	Araip.GR4Q0	131323097	131324173	401.6	""	ubiquitin-conjugating enzyme 23; IPR016135 (Ubiquitin-conjugating enzyme/RWD-like); GO:0016881 (acid-amino acid ligase activity)
+B01_ELS	AX-176812313	Araip.B01	Araip.YK4U0	131318093	131319199	406.5	""	Ubiquitin-conjugating enzyme family protein; IPR016135 (Ubiquitin-conjugating enzyme/RWD-like); GO:0016881 (acid-amino acid ligase activity)
+B01_ELS	AX-176812313	Araip.B01	Araip.1ZG04	131296664	131298602	427.1	""	enoyl-CoA hydratase/isomerase A; IPR001753 (Crotonase superfamily); GO:0003824 (catalytic activity), GO:0008152 (metabolic process)
+B01_ELS	AX-176812313	Araip.B01	Araip.C3ELW	131290917	131291433	434.3	""	peroxisomal enoyl-CoA hydratase/isomerase family protein [Glycine max]
+B01_ELS	AX-176812313	Araip.B01	Araip.65HZ4	132174939	132184561	449.2	""	ubiquitin protein ligase 6; IPR000048 (IQ motif, EF-hand binding site), IPR000569 (HECT); GO:0004842 (ubiquitin-protein ligase activity), GO:0005515 (protein bi
+B01_ELS	AX-176812313	Araip.B01	Araip.UH3IE	131271486	131276231	449.5	""	protein kinase family protein; IPR000014 (PAS domain), IPR011009 (Protein kinase-like domain), IPR028324 (Serine/threonine-protein kinase CTR1); GO:0004672 (pro
+B01_ELS	AX-176812313	Araip.B01	Araip.0B12L	132185437	132187640	459.7	""	ribosomal protein S1; IPR000110 (Ribosomal protein S1); GO:0003723 (RNA binding), GO:0003735 (structural constituent of ribosome), GO:0005840 (ribosome), GO:000
+B01_ELS	AX-176812313	Araip.B01	Araip.JNJ91	131258469	131263561	462.2	""	ATP-citrate synthase (ATP-citrate (Pro-S-)-lyase) n=2 Tax=Nautiliaceae RepID=B9L917_NAUPA; IPR002020 (Citrate synthase-like), IPR005810 (Succinyl-CoA ligase, al
+B01_ELS	AX-176812313	Araip.B01	Araip.Z0AKG	132194338	132196213	468.6	""	disease-resistance response protein; IPR000916 (Bet v I domain), IPR023393 (START-like domain), IPR024949 (Bet v I type allergen); GO:0006952 (defense response)
+B01_ELS	AX-176812313	Araip.B01	Araip.L4QVD	132207068	132212598	481.3	""	Unknown protein
+B01_ELS	AX-176812313	Araip.B01	Araip.46A6Q	132216548	132217483	490.8	""	Unknown protein
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.KHB2Z	132119944	132122440	0.4	""	myb transcription factor; IPR009057 (Homeodomain-like); GO:0003677 (DNA binding), GO:0003682 (chromatin binding)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.238IA	132092369	132096326	23.3	""	alkaline/neutral invertase; IPR008928 (Six-hairpin glycosidase-like), IPR024746 (Glycosyl hydrolase family 100); GO:0003824 (catalytic activity), GO:0033926 (gl
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.JM070	132087692	132092257	27.3	""	gibberellin 20 oxidase 1-like [Glycine max]; IPR002283 (Isopenicillin N synthase), IPR026992 (Non-haem dioxygenase N-terminal domain), IPR027443 (Isopenicillin 
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.65HZ4	132174939	132184561	55.4	""	ubiquitin protein ligase 6; IPR000048 (IQ motif, EF-hand binding site), IPR000569 (HECT); GO:0004842 (ubiquitin-protein ligase activity), GO:0005515 (protein bi
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.0B12L	132185437	132187640	65.9	""	ribosomal protein S1; IPR000110 (Ribosomal protein S1); GO:0003723 (RNA binding), GO:0003735 (structural constituent of ribosome), GO:0005840 (ribosome), GO:000
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.I3S7Y	132043747	132049287	70.3	""	glutamate synthase 1; IPR002634 (BolA protein), IPR013785 (Aldolase-type TIM barrel); GO:0003824 (catalytic activity), GO:0006537 (glutamate biosynthetic proces
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.Z0AKG	132194338	132196213	74.8	""	disease-resistance response protein; IPR000916 (Bet v I domain), IPR023393 (START-like domain), IPR024949 (Bet v I type allergen); GO:0006952 (defense response)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.R511F	132035581	132041018	78.6	""	serine carboxypeptidase-like 33; IPR001563 (Peptidase S10, serine carboxypeptidase); GO:0004185 (serine-type carboxypeptidase activity), GO:0006508 (proteolysis
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.L4QVD	132207068	132212598	87.5	""	Unknown protein
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.46A6Q	132216548	132217483	97	""	Unknown protein
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.CF8RS	132019082	132021734	97.8	""	desiccation-related protein PCC13-62-like [Glycine max]
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.2WB4K	132009363	132015309	104.3	""	O-acetyltransferase family protein; IPR012419 (Cas1p 10 TM acyl transferase domain)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.XA9BE	132228783	132231418	109.2	""	uncharacterized protein LOC100811354 isoform X5 [Glycine max]
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.G6I0D	131993784	131995821	123.8	""	ATP-dependent DNA helicase REP
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.H1IIW	132256999	132257878	137.4	""	disease-resistance response protein; IPR000916 (Bet v I domain), IPR023393 (START-like domain), IPR024949 (Bet v I type allergen); GO:0006952 (defense response)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.Z24SH	132269622	132270542	150	""	disease-resistance response protein; IPR000916 (Bet v I domain), IPR023393 (START-like domain), IPR024949 (Bet v I type allergen); GO:0006952 (defense response)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.M4CKX	132276066	132297910	156.5	""	Malate dehydrogenase (Oxaloacetate-decarboxylating) (NADP(+)) n=1 Tax=Flavobacterium enshiense DK69 RepID=V6S7P7_9FLAO; IPR016040 (NAD(P)-binding domain); GO:00
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.G8F4I	132286171	132287797	166.6	""	NADP-dependent malic enzyme; IPR016040 (NAD(P)-binding domain)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.W4VVJ	132295227	132297113	175.6	""	Unknown protein
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.J0C95	132306951	132307876	187.4	""	disease-resistance response protein; IPR000916 (Bet v I domain), IPR023393 (START-like domain), IPR024949 (Bet v I type allergen); GO:0006952 (defense response)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.MQ6CB	132315135	132315959	195.6	""	disease-resistance response protein; IPR000916 (Bet v I domain), IPR023393 (START-like domain), IPR024949 (Bet v I type allergen); GO:0006952 (defense response)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.TSU7Y	132320049	132321020	200.5	""	disease-resistance response protein; IPR000916 (Bet v I domain), IPR023393 (START-like domain), IPR024949 (Bet v I type allergen); GO:0006952 (defense response)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.W3N2F	132331609	132332553	212	""	disease-resistance response protein; IPR000916 (Bet v I domain), IPR023393 (START-like domain), IPR024949 (Bet v I type allergen); GO:0006952 (defense response)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.23EKN	132337007	132337900	217.4	""	disease-resistance response protein; IPR000916 (Bet v I domain), IPR023393 (START-like domain), IPR024949 (Bet v I type allergen); GO:0006952 (defense response)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.JPJ83	132347292	132348145	227.7	""	disease-resistance response protein; IPR000916 (Bet v I domain), IPR023393 (START-like domain), IPR024949 (Bet v I type allergen); GO:0006952 (defense response)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.9H5ME	131875227	131877291	242.3	""	plant invertase/pectin methylesterase inhibitor; IPR006501 (Pectinesterase inhibitor domain); GO:0004857 (enzyme inhibitor activity), GO:0030599 (pectinesterase
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.ES10R	131867132	131867650	251.9	""	plant invertase/pectin methylesterase inhibitor; IPR006501 (Pectinesterase inhibitor domain); GO:0004857 (enzyme inhibitor activity), GO:0030599 (pectinesterase
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.D2NS0	132372298	132373406	252.7	""	disease-resistance response protein; IPR000916 (Bet v I domain), IPR023393 (START-like domain), IPR024949 (Bet v I type allergen); GO:0006952 (defense response)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.JI6RK	132379811	132388263	260.2	""	Unknown protein
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.S2J45	131854838	131859263	260.3	""	protein FAR1-RELATED SEQUENCE 6-like isoform X2 [Glycine max]; IPR004330 (FAR1 DNA binding domain), IPR007527 (Zinc finger, SWIM-type); GO:0008270 (zinc ion bin
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.2U0X0	131854507	131856011	263.6	""	Unknown protein
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.T0JCJ	132407147	132408842	287.6	""	Stress responsive alpha-beta barrel domain protein; IPR011008 (Dimeric alpha-beta barrel)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.BH7A1	132409902	132411469	290.3	""	transcription termination factor, mitochondrial-like [Glycine max]; IPR003690 (Mitochodrial transcription termination factor-related)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.7E6GL	132427763	132429226	308.2	""	transcription termination factor, mitochondrial-like [Glycine max]; IPR003690 (Mitochodrial transcription termination factor-related)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.F6PQL	132430573	132432718	311	""	craniofacial development protein; IPR011421 (BCNT-C domain), IPR027124 (SWR1-complex protein 5/Craniofacial development protein)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.Q71DN	132432888	132435086	313.3	""	dihydrolipoyl dehydrogenase; IPR006258 (Dihydrolipoamide dehydrogenase), IPR013027 (FAD-dependent pyridine nucleotide-disulphide oxidoreductase), IPR016156 (FAD
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.8VK7X	132436271	132438110	316.7	""	Protein phosphatase 2C family protein; IPR001932 (Protein phosphatase 2C (PP2C)-like domain), IPR015655 (Protein phosphatase 2C); GO:0003824 (catalytic activity
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.17ZYU	132440873	132445413	321.3	""	Galactosyltransferase family protein; IPR002659 (Glycosyl transferase, family 31), IPR008985 (Concanavalin A-like lectin/glucanases superfamily), IPR013320 (Con
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.FC5EL	132448396	132493473	328.8	""	vacuolar protein sorting protein; IPR009543 (Vacuolar protein sorting-associated protein 13 domain), IPR010482 (Peroxin/Dysferlin domain), IPR026847 (Vacuolar p
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.Z62SA	132475120	132477257	355.5	""	uncharacterized protein LOC100820019 isoform X4 [Glycine max]
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.3280G	131754063	131756892	362.7	""	protein FAR1-RELATED SEQUENCE 6-like isoform X2 [Glycine max]; IPR004330 (FAR1 DNA binding domain), IPR007527 (Zinc finger, SWIM-type); GO:0008270 (zinc ion bin
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.M5Y2Z	131751975	131753722	365.9	""	Unknown protein
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.IV2RH	132495695	132501377	376.1	""	Unknown protein
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.C87D1	132501580	132504433	382	""	serine/threonine-protein phosphatase 7 long form homolog isoform X2 [Glycine max]; IPR019557 (Aminotransferase-like, plant mobile domain)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.G4JRD	132508330	132513173	388.7	""	evolutionarily conserved C-terminal region 7; IPR007275 (YTH domain)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.6N803	132517322	132518590	397.7	""	uncharacterized protein LOC100813288 isoform X2 [Glycine max]; IPR025124 (Domain of unknown function DUF4050)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.A5PZJ	132520345	132527669	400.8	""	zinc finger MYM-type protein 1-like [Glycine max]; IPR008906 (HAT dimerisation domain, C-terminal), IPR010666 (Zinc finger, GRF-type); GO:0008270 (zinc ion bind
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.GP33L	131716037	131717253	402.3	""	IST1 homolog isoform X1 [Glycine max]
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.V1KLK	132528019	132528708	408.4	""	GDP-mannose transporter GONST3-like isoform X2 [Glycine max]
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.RP0ET	131705724	131706234	413.3	""	Unknown protein
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.07H1P	131695946	131696464	423.1	""	plant invertase/pectin methylesterase inhibitor; IPR006501 (Pectinesterase inhibitor domain); GO:0004857 (enzyme inhibitor activity), GO:0030599 (pectinesterase
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.D0QI8	132544380	132546175	424.8	""	uncharacterized protein LOC102667573 [Glycine max]; IPR004332 (Transposase, MuDR, plant)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.16PHC	131691906	131692424	427.2	""	plant invertase/pectin methylesterase inhibitor; IPR006501 (Pectinesterase inhibitor domain); GO:0004857 (enzyme inhibitor activity), GO:0030599 (pectinesterase
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.CTR7R	132548283	132550705	428.7	""	serine/threonine-protein phosphatase 7 long form homolog [Glycine max]; IPR019557 (Aminotransferase-like, plant mobile domain)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.Z8XGI	131677435	131677922	441.7	""	E3 ubiquitin-protein ligase RGLG2-like isoform X1 [Glycine max]; IPR013083 (Zinc finger, RING/FYVE/PHD-type)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.B52YR	132568450	132570848	448.9	resistance family	EIN3-binding F box protein 1; IPR001810 (F-box domain), IPR006553 (Leucine-rich repeat, cysteine-containing subtype); GO:0005515 (protein binding)
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.M88I4	131664910	131665738	453.8	""	Unknown protein
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.J6DER	132576931	132582529	457.4	""	protein kinase family protein; IPR004041 (NAF domain), IPR011009 (Protein kinase-like domain); GO:0004672 (protein kinase activity), GO:0004674 (protein serine/
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.8L1R3	132589240	132590027	469.7	seed-size family	MADS-box transcription factor family protein; IPR002100 (Transcription factor, MADS-box), IPR002487 (Transcription factor, K-box); GO:0003677 (DNA binding), GO:
+B01_ELS_blink	AX-176815784	Araip.B01	Araip.98JWE	132593042	132596569	473.5	""	12-oxophytodienoate reductase 1
+B07_pod	AX-176807312	Araip.B07	Araip.JZ9QI	112899132	112911375	2.8	""	neuroblastoma-amplified sequence-like [Glycine max]
+B07_pod	AX-176807312	Araip.B07	Araip.N3MV4	112888260	112888789	7.6	""	GRF zinc finger protein; IPR010666 (Zinc finger, GRF-type); GO:0008270 (zinc ion binding)
+B07_pod	AX-176807312	Araip.B07	Araip.CD6ZR	112883752	112886636	9.7	""	uncharacterized protein LOC100804348 isoform X8 [Glycine max]; IPR005484 (Ribosomal protein L18/L5); GO:0003735 (structural constituent of ribosome), GO:0005622
+B07_pod	AX-176807312	Araip.B07	Araip.I3KYM	112877048	112878759	17.6	""	F-box/WD repeat-containing protein n=2 Tax=Medicago truncatula RepID=G7J857_MEDTR; IPR001810 (F-box domain); GO:0005515 (protein binding)
+B07_pod	AX-176807312	Araip.B07	Araip.7WV1U	112872726	112876051	20.3	""	Major facilitator superfamily protein; IPR008509 (Protein of unknown function DUF791), IPR016196 (Major facilitator superfamily domain, general substrate transp
+B07_pod	AX-176807312	Araip.B07	Araip.CG59I	112852216	112853621	42.7	""	ATP-dependent DNA helicase Q-like 4A-like isoform X2 [Glycine max]; IPR011991 (Winged helix-turn-helix DNA-binding domain), IPR018982 (RQC domain); GO:0006260 (
+B07_pod	AX-176807312	Araip.B07	Araip.D569R	112846188	112847746	48.6	""	Unknown protein
+B07_pod	AX-176807312	Araip.B07	Araip.W7TUC	112949880	112950422	53.5	""	uncharacterized protein LOC100820019 isoform X4 [Glycine max]
+B07_pod	AX-176807312	Araip.B07	Araip.AG52C	112956774	112957417	60.4	""	C-terminal domain phosphatase-like 4
+B07_pod	AX-176807312	Araip.B07	Araip.RBA5R	112830843	112833217	63.1	""	Rhodanese/Cell cycle control phosphatase superfamily protein; IPR001763 (Rhodanese-like domain)
+B07_pod	AX-176807312	Araip.B07	Araip.NF80X	112828803	112831658	64.7	""	Metal-dependent protein hydrolase; IPR003226 (Metal-dependent protein hydrolase)
+B07_pod	AX-176807312	Araip.B07	Araip.J87L2	112975736	112976395	79.4	""	Unknown protein
+B07_pod	AX-176807312	Araip.B07	Araip.M4RA8	112977249	112978231	80.9	""	Unknown protein
+B07_pod	AX-176807312	Araip.B07	Araip.L6J2Z	112786723	112787977	108.4	""	Unknown protein
+B07_pod	AX-176807312	Araip.B07	Araip.MLC5R	113008860	113015596	112.5	""	U-box domain-containing protein 43-like isoform X2 [Glycine max]; IPR013083 (Zinc finger, RING/FYVE/PHD-type), IPR015947 (PUA-like domain), IPR016024 (Armadillo
+B07_pod	AX-176807312	Araip.B07	Araip.W7VQM	113017948	113020293	121.6	""	protein yippee-like isoform 2 [Glycine max]; IPR004910 (Yippee/Mis18)
+B07_pod	AX-176807312	Araip.B07	Araip.ZJE85	112751642	112755482	140.9	""	ATPase family AAA domain-containing protein 1-like [Glycine max]; IPR027417 (P-loop containing nucleoside triphosphate hydrolase); GO:0000166 (nucleotide bindin
+B07_pod	AX-176807312	Araip.B07	Araip.U8SW2	112745934	112751160	145.2	""	metal-nicotianamine transporter YSL3-like isoform X1 [Glycine max]; IPR004813 (Oligopeptide transporter, OPT superfamily); GO:0055085 (transmembrane transport)
+B07_pod	AX-176807312	Araip.B07	Araip.A33WF	113049725	113050933	153.4	""	dof zinc finger protein DOF5.6 [Glycine max]; IPR003851 (Zinc finger, Dof-type); GO:0003677 (DNA binding)
+B07_pod	AX-176807312	Araip.B07	Araip.V67NY	112741336	112741755	154.6	""	metal-nicotianamine transporter YSL3-like isoform X3 [Glycine max]; IPR004813 (Oligopeptide transporter, OPT superfamily); GO:0055085 (transmembrane transport)
+B07_pod	AX-176807312	Araip.B07	Araip.D7QWM	112735129	112737751	158.6	""	metal-nicotianamine transporter YSL3-like isoform X1 [Glycine max]; IPR004813 (Oligopeptide transporter, OPT superfamily); GO:0055085 (transmembrane transport)
+B07_pod	AX-176807312	Araip.B07	Araip.T83YA	112710755	112712496	183.9	""	cytochrome b5-like heme/steroid-binding domain protein; IPR001199 (Cytochrome b5-like heme/steroid binding domain); GO:0020037 (heme binding)
+B07_pod	AX-176807312	Araip.B07	Araip.9FD7Y	113095255	113098167	198.9	""	DNA mismatch repair MUTS family protein
+B07_pod	AX-176807312	Araip.B07	Araip.B6USA	112692497	112696878	199.5	""	Ypt/Rab-GAP domain of gyp1p superfamily protein; IPR000195 (Rab-GTPase-TBC domain); GO:0005097 (Rab GTPase activator activity), GO:0032313 (regulation of Rab GT
+B07_pod	AX-176807312	Araip.B07	Araip.75GVA	113098876	113104561	202.5	""	Unknown protein
+B07_pod	AX-176807312	Araip.B07	Araip.LJV7C	113109003	113109588	212.6	resistance family	receptor-like kinase 902; IPR001611 (Leucine-rich repeat); GO:0005515 (protein binding)
+B07_pod	AX-176807312	Araip.B07	Araip.XTA56	113130500	113132475	234.1	""	n=1 Tax=Oryza sativa subsp. japonica RepID=Q7XU62_ORYSJ; IPR004332 (Transposase, MuDR, plant)
+B07_pod	AX-176807312	Araip.B07	Araip.VE5TX	113134363	113135815	238	""	serine/threonine-protein phosphatase 7 long form homolog [Glycine max]; IPR019557 (Aminotransferase-like, plant mobile domain)
+B07_pod	AX-176807312	Araip.B07	Araip.DGW0S	113183056	113187795	286.7	""	WD repeat-containing protein 44-like [Glycine max]; IPR015943 (WD40/YVTN repeat-like-containing domain), IPR020472 (G-protein beta WD-40 repeat); GO:0005515 (pr
+B07_pod	AX-176807312	Araip.B07	Araip.BCK9L	113191725	113192643	295.4	""	protein FAR1-RELATED SEQUENCE 5-like isoform X4 [Glycine max]; IPR004330 (FAR1 DNA binding domain)
+B07_pod	AX-176807312	Araip.B07	Araip.330I4	113192644	113194413	296.3	""	protein FAR1-RELATED SEQUENCE 5-like [Glycine max]; IPR007527 (Zinc finger, SWIM-type); GO:0008270 (zinc ion binding)
+B07_pod	AX-176807312	Araip.B07	Araip.2K4MB	112593574	112595498	300.9	""	Reticulata-related 1 isoform 3 n=1 Tax=Theobroma cacao RepID=UPI00042B6B13; IPR021825 (Protein of unknown function DUF3411, plant)
+B07_pod	AX-176807312	Araip.B07	Araip.UYN2R	112584949	112590824	305.5	""	serine/threonine-protein phosphatase 7 long form homolog [Glycine max]; IPR019557 (Aminotransferase-like, plant mobile domain)
+B07_pod	AX-176807312	Araip.B07	Araip.J8U2G	112576164	112582873	313.5	""	6-phosphogluconolactonase 2; IPR006148 (Glucosamine/galactosamine-6-phosphate isomerase); GO:0005975 (carbohydrate metabolic process), GO:0006098 (pentose-phosp
+B07_pod	AX-176807312	Araip.B07	Araip.DF2A0	113215561	113216361	319.2	""	Unknown protein; IPR009027 (Ribosomal protein L9/RNase H1, N-terminal)
+B07_pod	AX-176807312	Araip.B07	Araip.HK5CX	113234356	113236488	338	""	Pentapeptide repeat-containing protein; IPR001646 (Pentapeptide repeat)
+B07_pod	AX-176807312	Araip.B07	Araip.S0E50	112552010	112554622	341.7	""	magnesium transporter 2; IPR002523 (Mg2+ transporter protein, CorA-like/Zinc transport protein ZntB), IPR026573 (Magnesium transporter MRS2/LPE10); GO:0015095 (
+B07_pod	AX-176807312	Araip.B07	Araip.6G6LV	113250926	113254328	354.6	""	mediator of RNA polymerase II transcription subunit 30, putative
+B07_pod	AX-176807312	Araip.B07	Araip.E00MA	113255413	113256491	359	""	non-specific phospholipase C6
+B07_pod	AX-176807312	Araip.B07	Araip.ZAP29	113256275	113256806	359.9	""	thylakoid lumenal 17.4 kDa protein; IPR001646 (Pentapeptide repeat)
+B07_pod	AX-176807312	Araip.B07	Araip.UTT4Z	113260220	113260821	363.9	""	replication factor-A carboxy-terminal domain protein; IPR012340 (Nucleic acid-binding, OB-fold)
+B07_pod	AX-176807312	Araip.B07	Araip.ZY92U	112515102	112523446	372.9	""	DNA polymerase epsilon catalytic subunit
+B07_pod	AX-176807312	Araip.B07	Araip.RQ4IC	112512575	112513629	382.7	""	Zinc finger MYM-type protein n=1 Tax=Medicago truncatula RepID=G7LFJ4_MEDTR; IPR025398 (Domain of unknown function DUF4371)
+B07_pod	AX-176807312	Araip.B07	Araip.R5IMV	112501506	112504826	391.5	""	nucleotide binding; nucleic acid binding; RNA binding; IPR006515 (Polyadenylate binding protein, human types 1, 2, 3, 4), IPR012677 (Nucleotide-binding, alpha-b
+B07_pod	AX-176807312	Araip.B07	Araip.KDH9N	113292320	113295523	396	""	ankyrin repeat domain-containing protein 50-like [Glycine max]; IPR020683 (Ankyrin repeat-containing domain); GO:0005515 (protein binding)
+B07_pod	AX-176807312	Araip.B07	Araip.0Y7IG	113297115	113301914	400.7	""	importin subunit beta-like protein; IPR016024 (Armadillo-type fold), IPR027140 (Importin subunit beta-1); GO:0005488 (binding), GO:0006886 (intracellular protei
+B07_pod	AX-176807312	Araip.B07	Araip.4670W	112479237	112481451	414.9	""	Unknown protein
+B07_pod	AX-176807312	Araip.B07	Araip.1217A	113316917	113320334	420.6	""	protein phosphatase 2C 57-like isoform X2 [Glycine max]; IPR001932 (Protein phosphatase 2C (PP2C)-like domain), IPR015655 (Protein phosphatase 2C); GO:0003824 (
+B07_pod	AX-176807312	Araip.B07	Araip.FSR01	113332813	113337416	436.4	""	RNA-binding KH domain-containing protein; IPR004087 (K Homology domain); GO:0003723 (RNA binding)
+B07_pod	AX-176807312	Araip.B07	Araip.QG0GP	113338473	113342264	442.1	""	Tetratricopeptide repeat (TPR)-like superfamily protein; IPR011990 (Tetratricopeptide-like helical); GO:0005515 (protein binding)
+B07_pod	AX-176807312	Araip.B07	Araip.5X62T	113342909	113344597	446.5	""	transcription factor Pcc1; IPR015419 (EKC/KEOPS complex, subunit Pcc1)
+B07_pod	AX-176807312	Araip.B07	Araip.JY5I9	113345072	113348488	448.7	""	protein ABIL2-like isoform X3 [Glycine max]
+B07_pod	AX-176807312	Araip.B07	Araip.3A328	112431970	112436470	459.9	""	HXXXD-type acyl-transferase family protein; IPR003480 (Transferase), IPR023213 (Chloramphenicol acetyltransferase-like domain)
+B07_pod	AX-176807312	Araip.B07	Araip.X4GVE	113358804	113359575	462.4	""	RWP-RK domain-containing protein; IPR003035 (RWP-RK domain)
+B07_pod	AX-176807312	Araip.B07	Araip.FW2PX	112419812	112423023	473.3	""	serine/threonine-protein phosphatase 7 long form homolog [Glycine max]; IPR019557 (Aminotransferase-like, plant mobile domain)
+B07_pod	AX-176807312	Araip.B07	Araip.SMQ66	113374166	113375347	477.8	""	uncharacterized protein At4g00950-like isoform X1 [Glycine max]; IPR007789 (Protein of unknown function DUF688)
+B07_pod	AX-176807312	Araip.B07	Araip.0R69M	113382146	113385976	485.8	""	plectin-like isoform X3 [Glycine max]
+B07_pod	AX-176807312	Araip.B07	Araip.ZDT9K	113388385	113391715	492	""	PP2A regulatory subunit TAP46-like protein; IPR007304 (TAP42-like protein); GO:0009966 (regulation of signal transduction)
+B08_LLS	AX-177639584	Araip.B08	Araip.TVY9U	124263790	124265447	3.2	""	Ran BP2/NZF zinc finger-like superfamily protein; IPR001876 (Zinc finger, RanBP2-type); GO:0008270 (zinc ion binding)
+B08_LLS	AX-177639584	Araip.B08	Araip.S4KD8	124252038	124256378	4.2	""	Tesmin/TSO1-like CXC domain-containing protein; IPR005172 (CRC domain)
+B08_LLS	AX-177639584	Araip.B08	Araip.GZ59D	124246978	124251636	8.9	""	acyl thioesterase-like protein; IPR003140 (Phospholipase/carboxylesterase/thioesterase); GO:0016787 (hydrolase activity)
+B08_LLS	AX-177639584	Araip.B08	Araip.VR8QA	124283947	124286671	23.4	""	UPF0481 protein [Glycine max]; IPR004158 (Protein of unknown function DUF247, plant)
+B08_LLS	AX-177639584	Araip.B08	Araip.PZE6T	124286673	124287025	26.1	""	putative UPF0481 protein At3g02645-like isoform X2 [Glycine max]
+B08_LLS	AX-177639584	Araip.B08	Araip.HI36M	124287346	124289766	26.8	""	unknown protein
+B08_LLS	AX-177639584	Araip.B08	Araip.PC2P2	124225985	124233351	27.2	""	Pantoate--beta-alanine ligase n=1 Tax=Lotus japonicus RepID=PANC_LOTJA; IPR003721 (Pantoate-beta-alanine ligase); GO:0004592 (pantoate-beta-alanine ligase activ
+B08_LLS	AX-177639584	Araip.B08	Araip.R8DEK	124204851	124205787	54.8	""	Unknown protein
+B08_LLS	AX-177639584	Araip.B08	Araip.66MBX	124198547	124198964	61.6	""	Unknown protein
+B08_LLS	AX-177639584	Araip.B08	Araip.XZE7W	124323928	124326900	63.4	""	F-box family protein; IPR001810 (F-box domain), IPR017451 (F-box associated interaction domain); GO:0005515 (protein binding)
+B08_LLS	AX-177639584	Araip.B08	Araip.0N9JC	124335488	124336616	74.9	""	F-box protein interaction domain protein; IPR001810 (F-box domain), IPR017451 (F-box associated interaction domain); GO:0005515 (protein binding)
+B08_LLS	AX-177639584	Araip.B08	Araip.8WS8L	124340719	124345034	80.2	""	protein FAR1-RELATED SEQUENCE 5-like [Glycine max]; IPR001878 (Zinc finger, CCHC-type), IPR004330 (FAR1 DNA binding domain), IPR007527 (Zinc finger, SWIM-type);
+B08_LLS	AX-177639584	Araip.B08	Araip.ZF0ZR	124363992	124365458	103.4	""	dolichyl-diphosphooligosaccharide--protein glycosyltransferase subunit 2-like [Glycine max]; IPR008814 (Dolichyl-diphosphooligosaccharide--protein glycosyltrans
+B08_LLS	AX-177639584	Araip.B08	Araip.YLF4H	124373919	124377691	113.4	""	Unknown protein
+B08_LLS	AX-177639584	Araip.B08	Araip.M5LQN	124141614	124146825	113.7	""	alpha/beta-Hydrolases superfamily protein
+B08_LLS	AX-177639584	Araip.B08	Araip.UH81C	124139796	124141547	119	""	Unknown protein
+B08_LLS	AX-177639584	Araip.B08	Araip.P9QNP	124411105	124412723	150.6	resistance family	LRR receptor-like kinase
+B08_LLS	AX-177639584	Araip.B08	Araip.DB4TT	124454948	124457761	194.4	""	serine/threonine-protein phosphatase 7 long form homolog [Glycine max]; IPR019557 (Aminotransferase-like, plant mobile domain)
+B08_LLS	AX-177639584	Araip.B08	Araip.VU9GQ	124479243	124480507	218.7	""	E3 ubiquitin-protein ligase n=5 Tax=Solanum RepID=M1BDZ1_SOLTU
+B08_LLS	AX-177639584	Araip.B08	Araip.2L714	124487267	124488183	226.7	""	Plant natriuretic peptide A n=1 Tax=Theobroma cacao RepID=UPI00042B0936; IPR009009 (RlpA-like double-psi beta-barrel domain)
+B08_LLS	AX-177639584	Araip.B08	Araip.YE2RW	123995432	123998914	261.6	""	uncharacterized protein LOC100812171 isoform X6 [Glycine max]; IPR005491 (EMSY N-terminal), IPR008395 (Agenet-like domain), IPR014002 (Tudor-like, plant)
+B08_LLS	AX-177639584	Araip.B08	Araip.V71XV	123990154	123993003	267.5	""	GTP-binding nuclear Ran-like protein; IPR001806 (Small GTPase superfamily), IPR002041 (Ran GTPase), IPR005225 (Small GTP-binding protein domain), IPR027417 (P-l
+B08_LLS	AX-177639584	Araip.B08	Araip.W3FNL	123983695	123984045	276.5	""	Unknown protein
+B08_LLS	AX-177639584	Araip.B08	Araip.0Y0MB	124544887	124545731	284.3	""	Unknown protein
+B08_LLS	AX-177639584	Araip.B08	Araip.JUJ0V	123955680	123965301	295.2	""	Protein of unknown function, DUF642; IPR006946 (Protein of unknown function DUF642), IPR008979 (Galactose-binding domain-like)
+B08_LLS	AX-177639584	Araip.B08	Araip.NT1RC	123950588	123951324	309.2	""	Zinc finger GRF-type protein n=1 Tax=Arachis hypogaea RepID=G0Y6U2_ARAHY; IPR010666 (Zinc finger, GRF-type); GO:0008270 (zinc ion binding)
+B08_LLS	AX-177639584	Araip.B08	Araip.H1Q2C	124587656	124590413	327.1	""	F-box family protein; IPR001810 (F-box domain), IPR017451 (F-box associated interaction domain); GO:0005515 (protein binding)
+B08_LLS	AX-177639584	Araip.B08	Araip.E6Q2M	124591473	124597933	330.9	""	cellulose synthase 1; IPR005150 (Cellulose synthase), IPR013083 (Zinc finger, RING/FYVE/PHD-type); GO:0005515 (protein binding), GO:0008270 (zinc ion binding), 
+B08_LLS	AX-177639584	Araip.B08	Araip.IR1BZ	124599035	124602390	338.5	""	uncharacterized protein LOC100784216 [Glycine max]; IPR009057 (Homeodomain-like); GO:0003677 (DNA binding), GO:0003700 (sequence-specific DNA binding transcript
+B08_LLS	AX-177639584	Araip.B08	Araip.2SE7J	123911834	123917889	342.7	""	cyclic nucleotide-gated ion channel 1-like isoform X4 [Glycine max]; IPR003938 (Potassium channel, voltage-dependent, EAG/ELK/ERG), IPR020683 (Ankyrin repeat-co
+B08_LLS	AX-177639584	Araip.B08	Araip.02IFK	123906734	123910642	349.9	""	Anion exchanger family protein n=1 Tax=Medicago truncatula RepID=G7JBM4_MEDTR; IPR003020 (Bicarbonate transporter, eukaryotic); GO:0005452 (inorganic anion exch
+B08_LLS	AX-177639584	Araip.B08	Araip.KSS1C	124611314	124614985	350.8	""	mitochondrial substrate carrier family protein B-like [Glycine max]; IPR002067 (Mitochondrial carrier protein), IPR023395 (Mitochondrial carrier domain); GO:005
+B08_LLS	AX-177639584	Araip.B08	Araip.NB117	124621511	124623384	361	""	serine/threonine-protein phosphatase 7 long form homolog [Glycine max]; IPR019557 (Aminotransferase-like, plant mobile domain)
+B08_LLS	AX-177639584	Araip.B08	Araip.S5MTR	123895262	123895944	364.6	""	boron transporter 4-like isoform X3 [Glycine max]
+B08_LLS	AX-177639584	Araip.B08	Araip.927V1	124631992	124632559	371.4	""	Unknown protein
+B08_LLS	AX-177639584	Araip.B08	Araip.IC6BW	123874142	123884895	375.7	""	Anion exchanger family protein n=1 Tax=Medicago truncatula RepID=G7JBM4_MEDTR; IPR003020 (Bicarbonate transporter, eukaryotic); GO:0005452 (inorganic anion exch
+B08_LLS	AX-177639584	Araip.B08	Araip.EN2TW	124638806	124639725	378.3	""	Plant natriuretic peptide A n=1 Tax=Theobroma cacao RepID=UPI00042B0936; IPR009009 (RlpA-like double-psi beta-barrel domain)
+B08_LLS	AX-177639584	Araip.B08	Araip.MQW3B	124647685	124648986	387.1	""	MACPF domain-containing protein At4g24290-like isoform X3 [Glycine max]; IPR020864 (Membrane attack complex component/perforin (MACPF) domain)
+B08_LLS	AX-177639584	Araip.B08	Araip.BN4UN	124662911	124666469	402.4	""	Pentatricopeptide repeat (PPR) superfamily protein; IPR002885 (Pentatricopeptide repeat), IPR011990 (Tetratricopeptide-like helical); GO:0005515 (protein bindin
+B08_LLS	AX-177639584	Araip.B08	Araip.FJ13R	123842928	123847313	413.2	""	cytosolic Fe-S cluster assembly factor NUBP1-like protein; IPR019591 (ATPase-like, ParA/MinD), IPR025723 (Anion-transporting ATPase-like domain), IPR027417 (P-l
+B08_LLS	AX-177639584	Araip.B08	Araip.U2M8L	123831945	123841087	419.5	""	nucleolar complex-associated protein; IPR005612 (CCAAT-binding factor), IPR011501 (Nucleolar complex-associated), IPR016024 (Armadillo-type fold); GO:0005488 (b
+B08_LLS	AX-177639584	Araip.B08	Araip.DDE3E	123821288	123827794	432.8	""	1-deoxy-D-xylulose 5-phosphate synthase 3; IPR005477 (Deoxyxylulose-5-phosphate synthase); GO:0008661 (1-deoxy-D-xylulose-5-phosphate synthase activity), GO:001
+B08_LLS	AX-177639584	Araip.B08	Araip.X14G7	123809111	123815580	445	""	Plant natriuretic peptide A n=1 Tax=Theobroma cacao RepID=UPI00042B8031; IPR009009 (RlpA-like double-psi beta-barrel domain)
+B08_LLS	AX-177639584	Araip.B08	Araip.10BCN	124710749	124714704	450.2	""	mitochondrial import inner membrane translocase subunit TIM17-2-like [Glycine max]; IPR003397 (Mitochondrial inner membrane translocase subunit Tim17/Tim22/Tim2
+B08_LLS	AX-177639584	Araip.B08	Araip.SRK2A	123801650	123805558	455	""	Unknown protein
+B08_LLS	AX-177639584	Araip.B08	Araip.M7PQD	124727894	124728562	467.3	""	mitochondrial import inner membrane translocase subunit TIM17-2-like [Glycine max]; IPR003397 (Mitochondrial inner membrane translocase subunit Tim17/Tim22/Tim2
+B08_LLS	AX-177639584	Araip.B08	Araip.QG9WY	123791083	123792738	467.8	""	uncharacterized protein LOC100776940 isoform X4 [Glycine max]; IPR001878 (Zinc finger, CCHC-type), IPR007527 (Zinc finger, SWIM-type); GO:0003676 (nucleic acid 
+B08_LLS	AX-177639584	Araip.B08	Araip.BW3PB	123788956	123789618	470.9	""	SMAD/FHA domain-containing protein; IPR008984 (SMAD/FHA domain); GO:0005515 (protein binding)
+B08_LLS	AX-177639584	Araip.B08	Araip.3J01I	124731780	124733270	471.2	""	DnaJ/Hsp40 cysteine-rich domain superfamily protein isoform 1 n=1 Tax=Theobroma cacao RepID=UPI00042B23E4; IPR001305 (Heat shock protein DnaJ, cysteine-rich dom
+B08_LLS	AX-177639584	Araip.B08	Araip.XTJ47	123780795	123781613	478.9	""	SMAD/FHA domain-containing protein
+B08_LLS	AX-177639584	Araip.B08	Araip.25JLZ	123763815	123766033	494.5	""	protein FAR1-RELATED SEQUENCE 5-like [Glycine max]; IPR004330 (FAR1 DNA binding domain)
+B08_LLS	AX-177639584	Araip.B08	Araip.HLR4Y	123759829	123762950	497.6	""	unknown protein; FUNCTIONS IN: molecular_function unknown; INVOLVED IN: biological_process unknown; LOCATED IN: chloroplast; Has 75 Blast hits to 75 proteins in

@@ -1,0 +1,3 @@
+comparison	marker	observed_named	observed_max	empirical_p_max	empirical_p_named	n_perms
+SC SeedWgt A03 distal	AX-147217820	4.23094855194095	4.23094855194095	0.118	0.002	500
+LC PodWgt  A01 ~7 Mb	AX-176823812	4.73270339877119	4.73270339877119	0.042	0	500

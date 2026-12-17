@@ -1,0 +1,2 @@
+test	f3	n_markers	n_blocks	method	jackknife_SE	Z
+f3(C3; C1, C2)	0.0940273426085102	8429	100	weighted block-jackknife (Busing et al. 1999), contiguous chr:pos blocks	0.00462821470608134	20.3161150853613

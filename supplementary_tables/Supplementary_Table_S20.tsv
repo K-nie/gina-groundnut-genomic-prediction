@@ -1,0 +1,7 @@
+Cluster pair	Within a cluster	Pairs (distance)	Mean IBS distance	Median IBS distance	SD IBS distance	Pairs (progeny variance)	Mean progeny variance	Median progeny variance
+C1 x C1	TRUE	42778	0.248	0.256	0.092	435	1.165	1.226
+C1 x C2	FALSE	188985	0.575	0.566	0.099	900	3.112	3.083
+C1 x C3	FALSE	32523	0.518	0.513	0.058	900	2.736	2.767
+C2 x C2	TRUE	207690	0.24	0.238	0.096	435	1.24	1.212
+C2 x C3	FALSE	71595	0.322	0.317	0.061	900	1.634	1.624
+C3 x C3	TRUE	6105	0.08	0.038	0.078	435	0.259	0.169

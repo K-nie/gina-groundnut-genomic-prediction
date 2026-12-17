@@ -1,0 +1,133 @@
+category	value	set	n
+Subspecies		set300	189
+Subspecies		set250	139
+Subspecies		set200	89
+Subspecies	Arachis hypogea L	set300	11
+Subspecies	Arachis hypogea L	set250	11
+Subspecies	Arachis hypogea L	set200	11
+Subspecies	Fastigiata	set300	41
+Subspecies	Fastigiata	set250	41
+Subspecies	Fastigiata	set200	41
+Subspecies	Hypogaea	set300	10
+Subspecies	Hypogaea	set250	10
+Subspecies	Hypogaea	set200	10
+Subspecies	Hypogea	set300	3
+Subspecies	Hypogea	set250	3
+Subspecies	Hypogea	set200	3
+Subspecies	Vulgaris	set300	6
+Subspecies	Vulgaris	set250	6
+Subspecies	Vulgaris	set200	6
+Subspecies	fastigiata	set300	11
+Subspecies	fastigiata	set250	11
+Subspecies	fastigiata	set200	11
+Subspecies	hypogaea	set300	13
+Subspecies	hypogaea	set250	13
+Subspecies	hypogaea	set200	13
+Subspecies	hypogea	set300	2
+Subspecies	hypogea	set250	2
+Subspecies	hypogea	set200	2
+Subspecies	hypogeae	set300	7
+Subspecies	hypogeae	set250	7
+Subspecies	hypogeae	set200	7
+Subspecies	vulgaris	set300	7
+Subspecies	vulgaris	set250	7
+Subspecies	vulgaris	set200	7
+Market.type		set300	191
+Market.type		set250	141
+Market.type		set200	91
+Market.type	Confectionary	set300	2
+Market.type	Confectionary	set250	2
+Market.type	Confectionary	set200	2
+Market.type	Confectionery	set300	3
+Market.type	Confectionery	set250	3
+Market.type	Confectionery	set200	3
+Market.type	Oil and confectionery	set300	2
+Market.type	Oil and confectionery	set250	2
+Market.type	Oil and confectionery	set200	2
+Market.type	Spanish	set300	31
+Market.type	Spanish	set250	31
+Market.type	Spanish	set200	31
+Market.type	Spanish 	set300	15
+Market.type	Spanish 	set250	15
+Market.type	Spanish 	set200	15
+Market.type	Valencia	set300	4
+Market.type	Valencia	set250	4
+Market.type	Valencia	set200	4
+Market.type	Virginia	set300	17
+Market.type	Virginia	set250	17
+Market.type	Virginia	set200	17
+Market.type	confectionary	set300	1
+Market.type	confectionary	set250	1
+Market.type	confectionary	set200	1
+Market.type	confectionery	set300	1
+Market.type	confectionery	set250	1
+Market.type	confectionery	set200	1
+Market.type	confectionery and nutrient dense	set300	1
+Market.type	confectionery and nutrient dense	set250	1
+Market.type	confectionery and nutrient dense	set200	1
+Market.type	oil	set300	1
+Market.type	oil	set250	1
+Market.type	oil	set200	1
+Market.type	spanish	set300	15
+Market.type	spanish	set250	15
+Market.type	spanish	set200	15
+Market.type	valencia	set300	1
+Market.type	valencia	set250	1
+Market.type	valencia	set200	1
+Market.type	virginia	set300	15
+Market.type	virginia	set250	15
+Market.type	virginia	set200	15
+Plant.growth.habit		set300	190
+Plant.growth.habit		set250	140
+Plant.growth.habit		set200	90
+Plant.growth.habit	Bunch	set300	11
+Plant.growth.habit	Bunch	set250	11
+Plant.growth.habit	Bunch	set200	11
+Plant.growth.habit	E	set300	5
+Plant.growth.habit	E	set250	5
+Plant.growth.habit	E	set200	5
+Plant.growth.habit	Erect	set300	17
+Plant.growth.habit	Erect	set250	17
+Plant.growth.habit	Erect	set200	17
+Plant.growth.habit	Erect 	set300	15
+Plant.growth.habit	Erect 	set250	15
+Plant.growth.habit	Erect 	set200	15
+Plant.growth.habit	Erect and Bunch	set300	3
+Plant.growth.habit	Erect and Bunch	set250	3
+Plant.growth.habit	Erect and Bunch	set200	3
+Plant.growth.habit	Prostrate	set300	1
+Plant.growth.habit	Prostrate	set250	1
+Plant.growth.habit	Prostrate	set200	1
+Plant.growth.habit	Runner	set300	1
+Plant.growth.habit	Runner	set250	1
+Plant.growth.habit	Runner	set200	1
+Plant.growth.habit	SE	set300	9
+Plant.growth.habit	SE	set250	9
+Plant.growth.habit	SE	set200	9
+Plant.growth.habit	Semi erect	set300	4
+Plant.growth.habit	Semi erect	set250	4
+Plant.growth.habit	Semi erect	set200	4
+Plant.growth.habit	Semi-erect	set300	9
+Plant.growth.habit	Semi-erect	set250	9
+Plant.growth.habit	Semi-erect	set200	9
+Plant.growth.habit	Spreading	set300	4
+Plant.growth.habit	Spreading	set250	4
+Plant.growth.habit	Spreading	set200	4
+Plant.growth.habit	Upright	set300	1
+Plant.growth.habit	Upright	set250	1
+Plant.growth.habit	Upright	set200	1
+Plant.growth.habit	bunch	set300	8
+Plant.growth.habit	bunch	set250	8
+Plant.growth.habit	bunch	set200	8
+Plant.growth.habit	erect	set300	15
+Plant.growth.habit	erect	set250	15
+Plant.growth.habit	erect	set200	15
+Plant.growth.habit	runner	set300	1
+Plant.growth.habit	runner	set250	1
+Plant.growth.habit	runner	set200	1
+Plant.growth.habit	semi erect	set300	4
+Plant.growth.habit	semi erect	set250	4
+Plant.growth.habit	semi erect	set200	4
+Plant.growth.habit	spreading	set300	2
+Plant.growth.habit	spreading	set250	2
+Plant.growth.habit	spreading	set200	2

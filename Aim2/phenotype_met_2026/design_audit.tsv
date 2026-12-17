@@ -1,0 +1,5 @@
+env	n_plots	n_treatments	n_reps	n_blocks_max	mean_acc_per_block
+S1_SC	574	192	3	48	12
+S1_LC	317	107	3	36	8.8
+S2_SC	546	188	3	48	11.4
+S2_LC	287	102	3	36	8

@@ -1,0 +1,37 @@
+Trait	Season	Trial	Entries	Mean	SD	Minimum	Maximum	Mean SE of entry BLUE
+Hundred-seed weight (g)	S2	LC	102	55.24	12.12	32.67	92.33	1.83
+Hundred-seed weight (g)	S2	SC	188	41.84	6.45	27.67	60.56	0.87
+Hundred-pod weight (g)	S2	LC	102	108.08	25.9	64.09	191.99	3.48
+Hundred-pod weight (g)	S2	SC	188	94.85	18.79	54.33	160.67	2.94
+Pod length (mm)	S1	LC	104	28.62	3.93	21.4	40.68	1.66
+Pod length (mm)	S1	SC	187	26.32	3.41	19.78	39.4	1.26
+Pod length (mm)	S2	LC	102	29.05	3.93	21.06	41.1	1.08
+Pod length (mm)	S2	SC	188	26.19	3.62	19.49	40.27	1.02
+Pod width (mm)	S1	LC	104	12.48	0.99	10.47	15.8	0.44
+Pod width (mm)	S1	SC	187	11.26	0.93	8.85	15.39	0.38
+Pod width (mm)	S2	LC	102	12.88	1.2	9.69	16.27	0.35
+Pod width (mm)	S2	SC	188	12.59	1.14	9.24	17.37	0.51
+Seed length (mm)	S1	LC	104	13.48	1.82	10.28	18.55	0.71
+Seed length (mm)	S1	SC	187	12.03	1.29	9.07	15.94	0.49
+Seed length (mm)	S2	LC	102	14.75	1.86	11.05	19.26	0.59
+Seed length (mm)	S2	SC	188	12.45	1.04	10.22	15.71	0.48
+Seed width (mm)	S1	LC	104	7.74	0.82	5.67	9.72	0.35
+Seed width (mm)	S1	SC	187	7.4	0.84	4.57	11.13	0.36
+Seed width (mm)	S2	LC	102	9.11	0.67	7.54	10.84	0.28
+Seed width (mm)	S2	SC	188	8.39	0.53	6.38	9.49	0.24
+Shelling (%)	S1	LC	104	48.41	6.26	24.55	61.25	4.8
+Shelling (%)	S1	SC	187	50.87	5.6	40.98	66.44	4.72
+Shelling (%)	S2	LC	102	51.76	6.72	36.77	71.28	2.39
+Shelling (%)	S2	SC	188	61.08	5.74	41.82	74.23	3.89
+Plant height (cm)	S1	LC	107	23.9	4.43	13.89	39.11	2.89
+Plant height (cm)	S1	SC	192	28.45	4.24	15	40.78	2.39
+Plant height (cm)	S2	LC	102	36.87	6.66	21.35	60.38	3.28
+Plant height (cm)	S2	SC	188	45.93	6.49	27.58	60.01	2.77
+Days to first flower	S1	LC	107	32.06	1.53	25.01	35.06	0.63
+Days to first flower	S1	SC	192	24.23	1.71	19.69	29.68	0.57
+Days to first flower	S2	LC	102	28.17	2.22	23.51	34.67	0.65
+Days to first flower	S2	SC	188	25.2	1.49	21.63	32.19	0.5
+Days to maturity	S1	LC	107	102.52	3.48	94.56	109.11	0.74
+Days to maturity	S1	SC	192	88.77	3.49	77.71	95.09	0.89
+Days to maturity	S2	LC	102	97.66	3.6	91.67	105.34	0.48
+Days to maturity	S2	SC	188	79.03	3.39	74.67	91.99	0.49

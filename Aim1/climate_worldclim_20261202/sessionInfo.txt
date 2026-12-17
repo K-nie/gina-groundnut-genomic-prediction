@@ -1,0 +1,30 @@
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-apple-darwin20
+Running under: macOS 26.6.1
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.4-x86_64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.4-x86_64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.0
+
+locale:
+[1] C
+
+time zone: America/Chicago
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] rnaturalearth_1.2.0 sf_1.1-0            terra_1.9-27       
+[4] vegan_2.7-3         permute_0.9-10      data.table_1.18.2.1
+
+loaded via a namespace (and not attached):
+ [1] codetools_0.2-20        rnaturalearthdata_1.0.0 mgcv_1.9-1             
+ [4] Matrix_1.7-1            lattice_0.22-6          magrittr_2.0.4         
+ [7] e1071_1.7-17            splines_4.4.2           KernSmooth_2.23-24     
+[10] parallel_4.4.2          classInt_0.4-11         DBI_1.3.0              
+[13] grid_4.4.2              proxy_0.4-29            class_7.3-22           
+[16] compiler_4.4.2          tools_4.4.2             cluster_2.1.8.2        
+[19] nlme_3.1-166            Rcpp_1.1.1              otel_0.2.0             
+[22] units_1.0-1             MASS_7.3-61            

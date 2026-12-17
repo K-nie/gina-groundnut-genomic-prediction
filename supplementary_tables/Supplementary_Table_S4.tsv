@@ -1,0 +1,53 @@
+Trait	Target	Training set	Within (full)	Arm accuracy	Arm - within	95% CI low	95% CI high	J	p	p (Holm)
+Hundred-seed weight	C1 hypogaea	pooled	0.391	0.449	0.057	-0.039	0.153	100	0.242	1
+Hundred-seed weight	C2 fastigiata	pooled	0.349	0.415	0.067	0.013	0.12	100	0.015	0.385
+Hundred-pod weight	C1 hypogaea	pooled	0.336	0.312	-0.024	-0.139	0.091	100	0.682	1
+Hundred-pod weight	C2 fastigiata	pooled	0.484	0.498	0.014	-0.027	0.056	100	0.496	1
+Days to first flower	C1 hypogaea	pooled	0.167	0.186	0.02	-0.097	0.136	100	0.741	1
+Days to first flower	C2 fastigiata	pooled	0.216	0.2	-0.016	-0.068	0.035	100	0.531	1
+Days to maturity	C1 hypogaea	pooled	0.079	0.018	-0.061	-0.201	0.079	100	0.389	1
+Days to maturity	C2 fastigiata	pooled	0.242	0.207	-0.035	-0.111	0.041	100	0.364	1
+Plant height	C1 hypogaea	pooled	0.058	0.045	-0.012	-0.207	0.182	100	0.899	1
+Plant height	C2 fastigiata	pooled	0.406	0.41	0.005	-0.061	0.07	100	0.882	1
+Pod length	C1 hypogaea	pooled	0.432	0.389	-0.043	-0.144	0.059	100	0.406	1
+Pod length	C2 fastigiata	pooled	0.495	0.503	0.008	-0.033	0.048	100	0.713	1
+Pod width	C1 hypogaea	pooled	0.116	0.178	0.061	-0.071	0.193	100	0.359	1
+Pod width	C2 fastigiata	pooled	0.367	0.398	0.03	-0.044	0.105	100	0.416	1
+Seed length	C1 hypogaea	pooled	0.376	0.414	0.038	-0.041	0.117	100	0.34	1
+Seed length	C2 fastigiata	pooled	0.181	0.232	0.051	-0.004	0.106	100	0.067	1
+Seed width	C1 hypogaea	pooled	0.327	0.278	-0.049	-0.196	0.098	100	0.512	1
+Seed width	C2 fastigiata	pooled	0.211	0.19	-0.021	-0.134	0.092	100	0.712	1
+Shelling percentage	C1 hypogaea	pooled	-0.107	-0.189	-0.082	-0.275	0.111	100	0.402	1
+Shelling percentage	C2 fastigiata	pooled	0.255	0.241	-0.013	-0.082	0.055	100	0.697	1
+Early leaf spot severity	C1 hypogaea	pooled	0.281	0.284	0.004	-0.129	0.137	100	0.958	1
+Early leaf spot severity	C2 fastigiata	pooled	0.34	0.357	0.017	-0.023	0.057	100	0.411	1
+Late leaf spot severity	C1 hypogaea	pooled	0.311	0.318	0.008	-0.111	0.127	100	0.896	1
+Late leaf spot severity	C2 fastigiata	pooled	0.337	0.316	-0.021	-0.078	0.036	100	0.459	1
+Rust severity	C1 hypogaea	pooled	0.444	0.449	0.005	-0.093	0.103	100	0.925	1
+Rust severity	C2 fastigiata	pooled	0.407	0.422	0.016	-0.027	0.058	100	0.468	1
+Hundred-seed weight	C1 hypogaea	pooled_sub	0.391	0.446	0.055	-0.029	0.138	100	0.199	1
+Hundred-seed weight	C2 fastigiata	pooled_sub	0.349	0.4	0.051	0.005	0.098	100	0.029	0.753
+Hundred-pod weight	C1 hypogaea	pooled_sub	0.336	0.325	-0.011	-0.117	0.094	100	0.833	1
+Hundred-pod weight	C2 fastigiata	pooled_sub	0.484	0.479	-0.004	-0.044	0.035	100	0.821	1
+Days to first flower	C1 hypogaea	pooled_sub	0.167	0.189	0.022	-0.086	0.13	100	0.686	1
+Days to first flower	C2 fastigiata	pooled_sub	0.216	0.208	-0.008	-0.054	0.038	100	0.733	1
+Days to maturity	C1 hypogaea	pooled_sub	0.079	0.008	-0.07	-0.199	0.058	100	0.28	1
+Days to maturity	C2 fastigiata	pooled_sub	0.242	0.204	-0.038	-0.112	0.036	100	0.312	1
+Plant height	C1 hypogaea	pooled_sub	0.058	0.101	0.043	-0.081	0.167	100	0.494	1
+Plant height	C2 fastigiata	pooled_sub	0.406	0.418	0.012	-0.044	0.069	100	0.661	1
+Pod length	C1 hypogaea	pooled_sub	0.432	0.392	-0.039	-0.137	0.058	100	0.426	1
+Pod length	C2 fastigiata	pooled_sub	0.495	0.505	0.009	-0.031	0.05	100	0.652	1
+Pod width	C1 hypogaea	pooled_sub	0.116	0.168	0.051	-0.082	0.184	100	0.447	1
+Pod width	C2 fastigiata	pooled_sub	0.367	0.394	0.027	-0.045	0.098	100	0.465	1
+Seed length	C1 hypogaea	pooled_sub	0.376	0.412	0.036	-0.041	0.113	100	0.358	1
+Seed length	C2 fastigiata	pooled_sub	0.181	0.227	0.046	-0.008	0.099	100	0.094	1
+Seed width	C1 hypogaea	pooled_sub	0.327	0.307	-0.02	-0.141	0.1	100	0.738	1
+Seed width	C2 fastigiata	pooled_sub	0.211	0.18	-0.031	-0.156	0.093	100	0.618	1
+Shelling percentage	C1 hypogaea	pooled_sub	-0.107	-0.193	-0.086	-0.272	0.101	100	0.365	1
+Shelling percentage	C2 fastigiata	pooled_sub	0.255	0.232	-0.023	-0.093	0.046	100	0.509	1
+Early leaf spot severity	C1 hypogaea	pooled_sub	0.281	0.304	0.023	-0.062	0.108	100	0.592	1
+Early leaf spot severity	C2 fastigiata	pooled_sub	0.34	0.363	0.023	-0.01	0.056	100	0.168	1
+Late leaf spot severity	C1 hypogaea	pooled_sub	0.311	0.311	0.001	-0.107	0.108	100	0.992	1
+Late leaf spot severity	C2 fastigiata	pooled_sub	0.337	0.342	0.005	-0.032	0.041	100	0.808	1
+Rust severity	C1 hypogaea	pooled_sub	0.444	0.442	-0.002	-0.099	0.096	100	0.975	1
+Rust severity	C2 fastigiata	pooled_sub	0.407	0.407	0.001	-0.046	0.047	100	0.982	1

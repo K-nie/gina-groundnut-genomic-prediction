@@ -1,0 +1,2068 @@
+file	season	cycle	plot	treatment	trait	old	new	rule
+agronomic	S1	SC	1009	T104	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1009	T104	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1009	T104	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1009	T104	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1009	T104	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1009	T104	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1009	T104	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	1014	T189	DFF	0		A1 zero not a measurement
+agronomic	S1	SC	1014	T189	DFPF	0		A1 zero not a measurement
+agronomic	S1	SC	1014	T189	DM	0		A1 zero not a measurement
+agronomic	S1	SC	1014	T189	PHM_cm	0		A1 zero not a measurement
+agronomic	S1	SC	1014	T189	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1014	T189	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1014	T189	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1014	T189	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1014	T189	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1014	T189	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1014	T189	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	1038	T140	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1038	T140	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1038	T140	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1038	T140	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1038	T140	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1038	T140	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1038	T140	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	1069	T115	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1069	T115	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1069	T115	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1069	T115	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1069	T115	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1069	T115	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1069	T115	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	1121	T116	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1121	T116	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1121	T116	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1121	T116	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1121	T116	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1121	T116	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1121	T116	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	1139	T107	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1139	T107	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1139	T107	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1139	T107	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1139	T107	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1139	T107	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1139	T107	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	1162	T190	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1162	T190	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1162	T190	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1162	T190	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1162	T190	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1162	T190	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1162	T190	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	1169	T21	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1169	T21	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1169	T21	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1169	T21	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1169	T21	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1169	T21	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1169	T21	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	1170	T41	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1170	T41	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1170	T41	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1170	T41	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1170	T41	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1170	T41	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1170	T41	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	1183	T52	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1183	T52	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1183	T52	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1183	T52	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1183	T52	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1183	T52	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1183	T52	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	1186	T184	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1186	T184	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1186	T184	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1186	T184	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	1186	T184	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1186	T184	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	1186	T184	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	2011	T21	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2011	T21	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2011	T21	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2011	T21	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2011	T21	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	2011	T21	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	2011	T21	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	2016	T41	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2016	T41	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2016	T41	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2016	T41	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2016	T41	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	2016	T41	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	2016	T41	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	2032	T104	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2032	T104	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2032	T104	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2032	T104	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2032	T104	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	2032	T104	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	2032	T104	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	2105	T115	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2105	T115	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2105	T115	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2105	T115	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2105	T115	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	2105	T115	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	2105	T115	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	2113	T140	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2113	T140	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2113	T140	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2113	T140	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2113	T140	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	2113	T140	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	2113	T140	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	2114	T184	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2114	T184	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2114	T184	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2114	T184	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2114	T184	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	2114	T184	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	2114	T184	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	2136	T52	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2136	T52	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2136	T52	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2136	T52	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2136	T52	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	2136	T52	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	2136	T52	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	2152	T190	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2152	T190	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2152	T190	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2152	T190	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	2152	T190	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	2152	T190	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	2152	T190	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	3010	T184	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3010	T184	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3010	T184	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3010	T184	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3010	T184	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	3010	T184	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	3010	T184	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	3022	T104	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3022	T104	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3022	T104	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3022	T104	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3022	T104	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	3022	T104	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	3022	T104	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	3031	T190	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3031	T190	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3031	T190	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3031	T190	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3031	T190	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	3031	T190	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	3031	T190	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	3038	T140	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3038	T140	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3038	T140	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3038	T140	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3038	T140	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	3038	T140	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	3038	T140	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	3115	T189	DFF	0		A1 zero not a measurement
+agronomic	S1	SC	3115	T189	DFPF	0		A1 zero not a measurement
+agronomic	S1	SC	3115	T189	DM	0		A1 zero not a measurement
+agronomic	S1	SC	3115	T189	PHM_cm	0		A1 zero not a measurement
+agronomic	S1	SC	3115	T189	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3115	T189	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3115	T189	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3115	T189	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3115	T189	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	3115	T189	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	3115	T189	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	3126	T115	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3126	T115	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3126	T115	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3126	T115	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3126	T115	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	3126	T115	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	3126	T115	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	3129	T152	PL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3129	T152	PW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3129	T152	SL_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3129	T152	SW_mm	0		A1 zero not a measurement
+agronomic	S1	SC	3129	T152	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	SC	3129	T152	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	SC	3129	T152	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	1002	T12	DFF	0		A1 zero not a measurement
+agronomic	S1	LC	1002	T12	DFPF	0		A1 zero not a measurement
+agronomic	S1	LC	1002	T12	DM	0		A1 zero not a measurement
+agronomic	S1	LC	1002	T12	PHM_cm	0		A1 zero not a measurement
+agronomic	S1	LC	1002	T12	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1002	T12	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1002	T12	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1002	T12	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1002	T12	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	1002	T12	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	1002	T12	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	1052	T38	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1052	T38	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1052	T38	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1052	T38	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1052	T38	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	1052	T38	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	1052	T38	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	1072	T8	DFF	0		A1 zero not a measurement
+agronomic	S1	LC	1072	T8	DFPF	0		A1 zero not a measurement
+agronomic	S1	LC	1072	T8	DM	0		A1 zero not a measurement
+agronomic	S1	LC	1072	T8	PHM_cm	0		A1 zero not a measurement
+agronomic	S1	LC	1072	T8	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1072	T8	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1072	T8	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1072	T8	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1072	T8	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	1072	T8	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	1072	T8	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	1081	T88	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1081	T88	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1081	T88	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1081	T88	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1081	T88	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	1081	T88	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	1081	T88	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	1082	T25	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1082	T25	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1082	T25	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1082	T25	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	1082	T25	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	1082	T25	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	1082	T25	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	2001	T41	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2001	T41	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2001	T41	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2001	T41	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2001	T41	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2001	T41	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2001	T41	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	2012	T25	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2012	T25	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2012	T25	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2012	T25	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2012	T25	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2012	T25	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2012	T25	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	2035	T23	PHM_cm	0		A1 zero not a measurement
+agronomic	S1	LC	2035	T23	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2035	T23	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2035	T23	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2035	T23	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2035	T23	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2035	T23	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2035	T23	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	2037	T12	DFF	0		A1 zero not a measurement
+agronomic	S1	LC	2037	T12	DFPF	0		A1 zero not a measurement
+agronomic	S1	LC	2037	T12	DM	0		A1 zero not a measurement
+agronomic	S1	LC	2037	T12	PHM_cm	0		A1 zero not a measurement
+agronomic	S1	LC	2037	T12	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2037	T12	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2037	T12	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2037	T12	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2037	T12	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2037	T12	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2037	T12	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	2045	T88	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2045	T88	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2045	T88	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2045	T88	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2045	T88	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2045	T88	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2045	T88	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	2050	T96	DFF	0		A1 zero not a measurement
+agronomic	S1	LC	2050	T96	DFPF	0		A1 zero not a measurement
+agronomic	S1	LC	2050	T96	DM	0		A1 zero not a measurement
+agronomic	S1	LC	2050	T96	PHM_cm	0		A1 zero not a measurement
+agronomic	S1	LC	2050	T96	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2050	T96	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2050	T96	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2050	T96	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2050	T96	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2050	T96	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2050	T96	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	2057	T3	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2057	T3	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2057	T3	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2057	T3	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2057	T3	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2057	T3	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2057	T3	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	2062	T55	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2062	T55	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2062	T55	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2062	T55	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2062	T55	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2062	T55	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2062	T55	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	2070	T102	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2070	T102	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2070	T102	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2070	T102	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2070	T102	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2070	T102	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2070	T102	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	2095	T38	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2095	T38	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2095	T38	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2095	T38	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	2095	T38	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2095	T38	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	2095	T38	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	3001	T20	DFF	0		A1 zero not a measurement
+agronomic	S1	LC	3001	T20	DFPF	0		A1 zero not a measurement
+agronomic	S1	LC	3001	T20	DM	0		A1 zero not a measurement
+agronomic	S1	LC	3001	T20	PHM_cm	0		A1 zero not a measurement
+agronomic	S1	LC	3001	T20	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3001	T20	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3001	T20	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3001	T20	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3001	T20	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3001	T20	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3001	T20	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	3003	T55	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3003	T55	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3003	T55	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3003	T55	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3003	T55	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3003	T55	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3003	T55	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	3012	T35	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3012	T35	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3012	T35	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3012	T35	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3012	T35	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3012	T35	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3012	T35	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	3018	T36	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3018	T36	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3018	T36	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3018	T36	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3018	T36	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3018	T36	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3018	T36	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	3022	T21	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3022	T21	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3022	T21	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3022	T21	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3022	T21	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3022	T21	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3022	T21	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	3023	T12	DFF	0		A1 zero not a measurement
+agronomic	S1	LC	3023	T12	DFPF	0		A1 zero not a measurement
+agronomic	S1	LC	3023	T12	DM	0		A1 zero not a measurement
+agronomic	S1	LC	3023	T12	PHM_cm	0		A1 zero not a measurement
+agronomic	S1	LC	3023	T12	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3023	T12	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3023	T12	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3023	T12	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3023	T12	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3023	T12	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3023	T12	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	3034	T88	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3034	T88	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3034	T88	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3034	T88	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3034	T88	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3034	T88	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3034	T88	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	3037	T25	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3037	T25	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3037	T25	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3037	T25	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3037	T25	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3037	T25	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3037	T25	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	3045	T92	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3045	T92	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3045	T92	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3045	T92	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3045	T92	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3045	T92	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3045	T92	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	3050	T38	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3050	T38	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3050	T38	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3050	T38	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3050	T38	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3050	T38	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3050	T38	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	3107	T75	DFF	0		A1 zero not a measurement
+agronomic	S1	LC	3107	T75	DFPF	0		A1 zero not a measurement
+agronomic	S1	LC	3107	T75	DM	0		A1 zero not a measurement
+agronomic	S1	LC	3107	T75	PHM_cm	0		A1 zero not a measurement
+agronomic	S1	LC	3107	T75	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3107	T75	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3107	T75	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3107	T75	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3107	T75	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3107	T75	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3107	T75	SHpct	0		A1 zero not a measurement
+agronomic	S1	LC	3108	T2	PL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3108	T2	PW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3108	T2	SL_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3108	T2	SW_mm	0		A1 zero not a measurement
+agronomic	S1	LC	3108	T2	PlantPodWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3108	T2	PlantSeedWgt	0		A1 zero not a measurement
+agronomic	S1	LC	3108	T2	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	1139	T107	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	1139	T107	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	1139	T107	DM	0		A1 zero not a measurement
+agronomic	S2	SC	1139	T107	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	1139	T107	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	1139	T107	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	1139	T107	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	1139	T107	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	1139	T107	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	1139	T107	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	1139	T107	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	1139	T107	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	1139	T107	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	1144	T152	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	1144	T152	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	1144	T152	DM	0		A1 zero not a measurement
+agronomic	S2	SC	1144	T152	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	1144	T152	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	1144	T152	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	1144	T152	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	1144	T152	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	1144	T152	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	1144	T152	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	1144	T152	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	1144	T152	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	1144	T152	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	1169	T21	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	1169	T21	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	1169	T21	DM	0		A1 zero not a measurement
+agronomic	S2	SC	1169	T21	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	1169	T21	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	1169	T21	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	1169	T21	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	1169	T21	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	1169	T21	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	1169	T21	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	1169	T21	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	1169	T21	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	1169	T21	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	1186	T184	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	1186	T184	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	1186	T184	DM	0		A1 zero not a measurement
+agronomic	S2	SC	1186	T184	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	1186	T184	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	1186	T184	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	1186	T184	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	1186	T184	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	1186	T184	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	1186	T184	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	1186	T184	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	1186	T184	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	1186	T184	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	2011	T21	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	2011	T21	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	2011	T21	DM	0		A1 zero not a measurement
+agronomic	S2	SC	2011	T21	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	2011	T21	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2011	T21	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2011	T21	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2011	T21	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2011	T21	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2011	T21	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2011	T21	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2011	T21	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2011	T21	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	2016	T41	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	2016	T41	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	2016	T41	DM	0		A1 zero not a measurement
+agronomic	S2	SC	2016	T41	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	2016	T41	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2016	T41	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2016	T41	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2016	T41	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2016	T41	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2016	T41	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2016	T41	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2016	T41	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2016	T41	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	2025	T152	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	2025	T152	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	2025	T152	DM	0		A1 zero not a measurement
+agronomic	S2	SC	2025	T152	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	2025	T152	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2025	T152	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2025	T152	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2025	T152	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2025	T152	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2025	T152	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2025	T152	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2025	T152	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2025	T152	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	2085	T189	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	2085	T189	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	2085	T189	DM	0		A1 zero not a measurement
+agronomic	S2	SC	2085	T189	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	2085	T189	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2085	T189	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2085	T189	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2085	T189	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2085	T189	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2085	T189	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2085	T189	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2085	T189	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2085	T189	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	2089	T107	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	2089	T107	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	2089	T107	DM	0		A1 zero not a measurement
+agronomic	S2	SC	2089	T107	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	2089	T107	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2089	T107	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2089	T107	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2089	T107	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2089	T107	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2089	T107	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2089	T107	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2089	T107	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2089	T107	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	2105	T115	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	2105	T115	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	2105	T115	DM	0		A1 zero not a measurement
+agronomic	S2	SC	2105	T115	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	2105	T115	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2105	T115	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2105	T115	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2105	T115	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2105	T115	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2105	T115	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2105	T115	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2105	T115	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2105	T115	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	2114	T184	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	2114	T184	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	2114	T184	DM	0		A1 zero not a measurement
+agronomic	S2	SC	2114	T184	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	2114	T184	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2114	T184	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2114	T184	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2114	T184	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2114	T184	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2114	T184	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2114	T184	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2114	T184	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2114	T184	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	2142	T130	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	2142	T130	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	2142	T130	DM	0		A1 zero not a measurement
+agronomic	S2	SC	2142	T130	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	2142	T130	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2142	T130	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2142	T130	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2142	T130	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2142	T130	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2142	T130	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2142	T130	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2142	T130	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2142	T130	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	2186	T54	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	2186	T54	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	2186	T54	DM	0		A1 zero not a measurement
+agronomic	S2	SC	2186	T54	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	2186	T54	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2186	T54	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2186	T54	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2186	T54	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2186	T54	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2186	T54	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2186	T54	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2186	T54	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2186	T54	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	2187	T84	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	2187	T84	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	2187	T84	DM	0		A1 zero not a measurement
+agronomic	S2	SC	2187	T84	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	2187	T84	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2187	T84	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2187	T84	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2187	T84	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2187	T84	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2187	T84	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2187	T84	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2187	T84	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2187	T84	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	2192	T85	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	2192	T85	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	2192	T85	DM	0		A1 zero not a measurement
+agronomic	S2	SC	2192	T85	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	2192	T85	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2192	T85	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2192	T85	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2192	T85	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	2192	T85	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2192	T85	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2192	T85	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2192	T85	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	2192	T85	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	3010	T184	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	3010	T184	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	3010	T184	DM	0		A1 zero not a measurement
+agronomic	S2	SC	3010	T184	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	3010	T184	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3010	T184	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3010	T184	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3010	T184	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3010	T184	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3010	T184	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3010	T184	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3010	T184	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3010	T184	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	3038	T140	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	3038	T140	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	3038	T140	DM	0		A1 zero not a measurement
+agronomic	S2	SC	3038	T140	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	3038	T140	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3038	T140	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3038	T140	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3038	T140	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3038	T140	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3038	T140	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3038	T140	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3038	T140	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3038	T140	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	3056	T97	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	3056	T97	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	3056	T97	DM	0		A1 zero not a measurement
+agronomic	S2	SC	3056	T97	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	3056	T97	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3056	T97	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3056	T97	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3056	T97	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3056	T97	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3056	T97	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3056	T97	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3056	T97	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3056	T97	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	3063	T134	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	3063	T134	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	3063	T134	DM	0		A1 zero not a measurement
+agronomic	S2	SC	3063	T134	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	3063	T134	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3063	T134	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3063	T134	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3063	T134	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3063	T134	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3063	T134	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3063	T134	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3063	T134	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3063	T134	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	3075	T41	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	3075	T41	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	3075	T41	DM	0		A1 zero not a measurement
+agronomic	S2	SC	3075	T41	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	3075	T41	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3075	T41	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3075	T41	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3075	T41	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3075	T41	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3075	T41	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3075	T41	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3075	T41	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3075	T41	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	3099	T63	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	3099	T63	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	3099	T63	DM	0		A1 zero not a measurement
+agronomic	S2	SC	3099	T63	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	3099	T63	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3099	T63	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3099	T63	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3099	T63	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3099	T63	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3099	T63	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3099	T63	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3099	T63	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3099	T63	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	3115	T189	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	3115	T189	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	3115	T189	DM	0		A1 zero not a measurement
+agronomic	S2	SC	3115	T189	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	3115	T189	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3115	T189	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3115	T189	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3115	T189	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3115	T189	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3115	T189	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3115	T189	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3115	T189	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3115	T189	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	3119	T64	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	3119	T64	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	3119	T64	DM	0		A1 zero not a measurement
+agronomic	S2	SC	3119	T64	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	3119	T64	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3119	T64	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3119	T64	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3119	T64	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3119	T64	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3119	T64	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3119	T64	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3119	T64	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3119	T64	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	3126	T115	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	3126	T115	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	3126	T115	DM	0		A1 zero not a measurement
+agronomic	S2	SC	3126	T115	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	3126	T115	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3126	T115	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3126	T115	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3126	T115	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3126	T115	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3126	T115	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3126	T115	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3126	T115	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3126	T115	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	3128	T44	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	3128	T44	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	3128	T44	DM	0		A1 zero not a measurement
+agronomic	S2	SC	3128	T44	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	3128	T44	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3128	T44	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3128	T44	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3128	T44	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3128	T44	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3128	T44	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3128	T44	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3128	T44	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3128	T44	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	3129	T152	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	3129	T152	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	3129	T152	DM	0		A1 zero not a measurement
+agronomic	S2	SC	3129	T152	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	3129	T152	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3129	T152	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3129	T152	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3129	T152	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3129	T152	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3129	T152	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3129	T152	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3129	T152	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3129	T152	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	3146	T21	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	3146	T21	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	3146	T21	DM	0		A1 zero not a measurement
+agronomic	S2	SC	3146	T21	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	3146	T21	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3146	T21	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3146	T21	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3146	T21	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3146	T21	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3146	T21	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3146	T21	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3146	T21	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3146	T21	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	3151	T130	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	3151	T130	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	3151	T130	DM	0		A1 zero not a measurement
+agronomic	S2	SC	3151	T130	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	3151	T130	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3151	T130	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3151	T130	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3151	T130	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3151	T130	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3151	T130	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3151	T130	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3151	T130	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3151	T130	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	3170	T107	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	3170	T107	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	3170	T107	DM	0		A1 zero not a measurement
+agronomic	S2	SC	3170	T107	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	3170	T107	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3170	T107	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3170	T107	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3170	T107	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3170	T107	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3170	T107	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3170	T107	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3170	T107	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3170	T107	SHpct	0		A1 zero not a measurement
+agronomic	S2	SC	3174	T59	DFF	0		A1 zero not a measurement
+agronomic	S2	SC	3174	T59	D50pcF	0		A1 zero not a measurement
+agronomic	S2	SC	3174	T59	DM	0		A1 zero not a measurement
+agronomic	S2	SC	3174	T59	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	SC	3174	T59	PL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3174	T59	PW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3174	T59	SL_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3174	T59	SW_mm	0		A1 zero not a measurement
+agronomic	S2	SC	3174	T59	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3174	T59	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3174	T59	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3174	T59	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	SC	3174	T59	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	1002	T12	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	1002	T12	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	1002	T12	DM	0		A1 zero not a measurement
+agronomic	S2	LC	1002	T12	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	1002	T12	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1002	T12	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1002	T12	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1002	T12	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1002	T12	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1002	T12	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1002	T12	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1002	T12	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1002	T12	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	1023	T20	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	1023	T20	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	1023	T20	DM	0		A1 zero not a measurement
+agronomic	S2	LC	1023	T20	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	1023	T20	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1023	T20	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1023	T20	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1023	T20	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1023	T20	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1023	T20	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1023	T20	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1023	T20	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1023	T20	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	1052	T38	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	1052	T38	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	1052	T38	DM	0		A1 zero not a measurement
+agronomic	S2	LC	1052	T38	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	1052	T38	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1052	T38	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1052	T38	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1052	T38	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1052	T38	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1052	T38	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1052	T38	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1052	T38	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1052	T38	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	1055	T96	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	1055	T96	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	1055	T96	DM	0		A1 zero not a measurement
+agronomic	S2	LC	1055	T96	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	1055	T96	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1055	T96	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1055	T96	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1055	T96	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1055	T96	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1055	T96	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1055	T96	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1055	T96	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1055	T96	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	1082	T25	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	1082	T25	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	1082	T25	DM	0		A1 zero not a measurement
+agronomic	S2	LC	1082	T25	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	1082	T25	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1082	T25	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1082	T25	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1082	T25	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1082	T25	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1082	T25	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1082	T25	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1082	T25	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1082	T25	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	1096	T65	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	1096	T65	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	1096	T65	DM	0		A1 zero not a measurement
+agronomic	S2	LC	1096	T65	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	1096	T65	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1096	T65	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1096	T65	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1096	T65	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1096	T65	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1096	T65	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1096	T65	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1096	T65	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1096	T65	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	1098	T92	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	1098	T92	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	1098	T92	DM	0		A1 zero not a measurement
+agronomic	S2	LC	1098	T92	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	1098	T92	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1098	T92	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1098	T92	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1098	T92	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	1098	T92	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1098	T92	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1098	T92	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1098	T92	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	1098	T92	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	2012	T25	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	2012	T25	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	2012	T25	DM	0		A1 zero not a measurement
+agronomic	S2	LC	2012	T25	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	2012	T25	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2012	T25	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2012	T25	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2012	T25	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2012	T25	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2012	T25	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2012	T25	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2012	T25	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2012	T25	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	2021	T39	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	2021	T39	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	2021	T39	DM	0		A1 zero not a measurement
+agronomic	S2	LC	2021	T39	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	2021	T39	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2021	T39	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2021	T39	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2021	T39	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2021	T39	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2021	T39	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2021	T39	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2021	T39	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2021	T39	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	2030	T21	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	2030	T21	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	2030	T21	DM	0		A1 zero not a measurement
+agronomic	S2	LC	2030	T21	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	2030	T21	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2030	T21	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2030	T21	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2030	T21	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2030	T21	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2030	T21	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2030	T21	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2030	T21	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2030	T21	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	2037	T12	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	2037	T12	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	2037	T12	DM	0		A1 zero not a measurement
+agronomic	S2	LC	2037	T12	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	2037	T12	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2037	T12	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2037	T12	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2037	T12	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2037	T12	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2037	T12	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2037	T12	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2037	T12	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2037	T12	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	2042	T92	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	2042	T92	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	2042	T92	DM	0		A1 zero not a measurement
+agronomic	S2	LC	2042	T92	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	2042	T92	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2042	T92	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2042	T92	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2042	T92	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2042	T92	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2042	T92	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2042	T92	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2042	T92	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2042	T92	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	2043	T82	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	2043	T82	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	2043	T82	DM	0		A1 zero not a measurement
+agronomic	S2	LC	2043	T82	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	2043	T82	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2043	T82	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2043	T82	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2043	T82	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2043	T82	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2043	T82	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2043	T82	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2043	T82	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2043	T82	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	2045	T88	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	2045	T88	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	2045	T88	DM	0		A1 zero not a measurement
+agronomic	S2	LC	2045	T88	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	2045	T88	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2045	T88	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2045	T88	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2045	T88	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2045	T88	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2045	T88	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2045	T88	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2045	T88	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2045	T88	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	2050	T96	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	2050	T96	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	2050	T96	DM	0		A1 zero not a measurement
+agronomic	S2	LC	2050	T96	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	2050	T96	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2050	T96	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2050	T96	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2050	T96	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2050	T96	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2050	T96	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2050	T96	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2050	T96	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2050	T96	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	2062	T55	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	2062	T55	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	2062	T55	DM	0		A1 zero not a measurement
+agronomic	S2	LC	2062	T55	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	2062	T55	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2062	T55	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2062	T55	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2062	T55	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2062	T55	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2062	T55	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2062	T55	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2062	T55	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2062	T55	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	2064	T20	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	2064	T20	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	2064	T20	DM	0		A1 zero not a measurement
+agronomic	S2	LC	2064	T20	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	2064	T20	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2064	T20	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2064	T20	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2064	T20	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2064	T20	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2064	T20	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2064	T20	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2064	T20	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2064	T20	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	2095	T38	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	2095	T38	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	2095	T38	DM	0		A1 zero not a measurement
+agronomic	S2	LC	2095	T38	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	2095	T38	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2095	T38	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2095	T38	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2095	T38	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	2095	T38	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2095	T38	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2095	T38	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2095	T38	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	2095	T38	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3001	T20	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3001	T20	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3001	T20	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3001	T20	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3001	T20	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3001	T20	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3001	T20	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3001	T20	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3001	T20	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3001	T20	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3001	T20	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3001	T20	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3001	T20	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3003	T55	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3003	T55	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3003	T55	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3003	T55	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3003	T55	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3003	T55	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3003	T55	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3003	T55	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3003	T55	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3003	T55	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3003	T55	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3003	T55	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3003	T55	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3004	T43	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3004	T43	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3004	T43	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3004	T43	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3004	T43	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3004	T43	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3004	T43	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3004	T43	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3004	T43	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3005	T32	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3005	T32	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3005	T32	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3005	T32	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3005	T32	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3005	T32	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3005	T32	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3005	T32	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3005	T32	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3005	T32	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3005	T32	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3005	T32	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3005	T32	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3022	T21	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3022	T21	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3022	T21	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3022	T21	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3022	T21	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3022	T21	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3022	T21	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3022	T21	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3022	T21	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3022	T21	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3022	T21	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3022	T21	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3022	T21	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3023	T12	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3023	T12	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3023	T12	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3023	T12	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3023	T12	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3023	T12	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3023	T12	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3023	T12	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3023	T12	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3023	T12	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3023	T12	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3023	T12	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3023	T12	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3034	T88	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3034	T88	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3034	T88	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3034	T88	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3034	T88	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3034	T88	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3034	T88	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3034	T88	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3034	T88	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3034	T88	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3034	T88	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3034	T88	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3034	T88	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3037	T25	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3037	T25	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3037	T25	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3037	T25	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3037	T25	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3037	T25	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3037	T25	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3037	T25	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3037	T25	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3037	T25	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3037	T25	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3037	T25	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3037	T25	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3041	T102	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3041	T102	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3041	T102	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3041	T102	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3041	T102	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3041	T102	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3041	T102	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3041	T102	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3041	T102	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3041	T102	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3041	T102	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3041	T102	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3041	T102	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3043	T14	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3043	T14	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3043	T14	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3043	T14	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3043	T14	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3043	T14	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3043	T14	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3043	T14	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3043	T14	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3043	T14	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3043	T14	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3043	T14	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3043	T14	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3045	T92	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3045	T92	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3045	T92	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3045	T92	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3045	T92	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3045	T92	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3045	T92	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3045	T92	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3045	T92	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3045	T92	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3045	T92	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3045	T92	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3045	T92	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3046	T96	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3046	T96	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3046	T96	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3046	T96	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3046	T96	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3046	T96	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3046	T96	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3046	T96	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3046	T96	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3046	T96	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3046	T96	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3046	T96	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3046	T96	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3050	T38	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3050	T38	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3050	T38	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3050	T38	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3050	T38	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3050	T38	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3050	T38	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3050	T38	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3050	T38	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3050	T38	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3050	T38	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3050	T38	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3050	T38	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3058	T44	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3058	T44	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3058	T44	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3058	T44	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3058	T44	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3058	T44	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3058	T44	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3058	T44	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3058	T44	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3058	T44	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3058	T44	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3058	T44	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3058	T44	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3065	T98	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3065	T98	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3065	T98	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3065	T98	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3065	T98	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3065	T98	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3065	T98	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3065	T98	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3065	T98	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3065	T98	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3065	T98	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3065	T98	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3065	T98	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3072	T65	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3072	T65	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3072	T65	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3072	T65	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3072	T65	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3072	T65	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3072	T65	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3072	T65	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3072	T65	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3072	T65	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3072	T65	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3072	T65	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3072	T65	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3077	T39	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3077	T39	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3077	T39	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3077	T39	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3077	T39	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3077	T39	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3077	T39	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3077	T39	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3077	T39	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3077	T39	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3077	T39	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3077	T39	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3077	T39	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3084	T41	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3084	T41	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3084	T41	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3084	T41	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3084	T41	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3084	T41	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3084	T41	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3084	T41	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3084	T41	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3084	T41	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3084	T41	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3084	T41	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3084	T41	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3099	T90	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3099	T90	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3099	T90	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3099	T90	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3099	T90	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3099	T90	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3099	T90	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3099	T90	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3099	T90	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3099	T90	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3099	T90	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3099	T90	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3099	T90	SHpct	0		A1 zero not a measurement
+agronomic	S2	LC	3104	T82	DFF	0		A1 zero not a measurement
+agronomic	S2	LC	3104	T82	D50pcF	0		A1 zero not a measurement
+agronomic	S2	LC	3104	T82	DM	0		A1 zero not a measurement
+agronomic	S2	LC	3104	T82	PHM_cm	0		A1 zero not a measurement
+agronomic	S2	LC	3104	T82	PL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3104	T82	PW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3104	T82	SL_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3104	T82	SW_mm	0		A1 zero not a measurement
+agronomic	S2	LC	3104	T82	PlotPodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3104	T82	PlotSeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3104	T82	Hundred_PodWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3104	T82	Hundred_SeedWgt_g	0		A1 zero not a measurement
+agronomic	S2	LC	3104	T82	SHpct	0		A1 zero not a measurement
+agronomic	S1	SC	1100	T147	SHpct	117.24137931034481		A2 shelling > 100
+agronomic	S2	SC	2055	T156	SHpct	251.72413793103448		A2 shelling > 100
+agronomic	S2	LC	1017	T66	PL_mm	13.626	26.906	A3 pod length/width swapped
+agronomic	S2	LC	1017	T66	PW_mm	26.906	13.626	A3 pod length/width swapped
+agronomic	S2	LC	1029	T3	PL_mm	13.068000000000001	27.94	A3 pod length/width swapped
+agronomic	S2	LC	1029	T3	PW_mm	27.939999999999998	13.068	A3 pod length/width swapped
+agronomic	S2	LC	1030	T71	PL_mm	11.362	32.45	A3 pod length/width swapped
+agronomic	S2	LC	1030	T71	PW_mm	32.45	11.362	A3 pod length/width swapped
+agronomic	S2	LC	1044	T67	PL_mm	12.678	33.69	A3 pod length/width swapped
+agronomic	S2	LC	1044	T67	PW_mm	33.690000000000005	12.678	A3 pod length/width swapped
+agronomic	S2	LC	1048	T4	PL_mm	15.894	32.882	A3 pod length/width swapped
+agronomic	S2	LC	1048	T4	PW_mm	32.882	15.894	A3 pod length/width swapped
+agronomic	S2	LC	1066	T57	PL_mm	13.190000000000001	25.174	A3 pod length/width swapped
+agronomic	S2	LC	1066	T57	PW_mm	25.174	13.19	A3 pod length/width swapped
+agronomic	S2	LC	1076	T64	PL_mm	14.306000000000001	35.222	A3 pod length/width swapped
+agronomic	S2	LC	1076	T64	PW_mm	35.222	14.306	A3 pod length/width swapped
+agronomic	S2	LC	1080	T100	PL_mm	11.636000000000001	28.878	A3 pod length/width swapped
+agronomic	S2	LC	1080	T100	PW_mm	28.877999999999997	11.636	A3 pod length/width swapped
+agronomic	S2	LC	1086	T24	PL_mm	12.734	26.324	A3 pod length/width swapped
+agronomic	S2	LC	1086	T24	PW_mm	26.324	12.734	A3 pod length/width swapped
+agronomic	S2	LC	1102	T94	PL_mm	13.35	30.592	A3 pod length/width swapped
+agronomic	S2	LC	1102	T94	PW_mm	30.592000000000002	13.35	A3 pod length/width swapped
+agronomic	S2	LC	1104	T45	PL_mm	13.226000000000003	31.768	A3 pod length/width swapped
+agronomic	S2	LC	1104	T45	PW_mm	31.768	13.226	A3 pod length/width swapped
+agronomic	S2	LC	1107	T82	PL_mm	13.608	29.148	A3 pod length/width swapped
+agronomic	S2	LC	1107	T82	PW_mm	29.148000000000003	13.608	A3 pod length/width swapped
+disease	S1	SC	1014	T189	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	1014	T189	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	1014	T189	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	1014	T189	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	1014	T189	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	1014	T189	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	1014	T189	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	1014	T189	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	1014	T189	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	1046	T99	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	1046	T99	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	1046	T99	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	1092	T109	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	1092	T109	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	1092	T109	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2016	T41	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2016	T41	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2016	T41	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2016	T41	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2016	T41	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2016	T41	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2105	T115	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2105	T115	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2105	T115	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2105	T115	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2105	T115	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2105	T115	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2105	T115	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2105	T115	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2105	T115	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2106	T63	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2106	T63	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2106	T63	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2130	T191	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2130	T191	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2130	T191	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2144	T111	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2144	T111	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	2144	T111	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3124	T75	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3124	T75	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3124	T75	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3124	T75	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3124	T75	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3124	T75	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3124	T75	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3124	T75	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3124	T75	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3126	T115	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3126	T115	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3126	T115	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3126	T115	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3126	T115	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3126	T115	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3126	T115	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3126	T115	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3126	T115	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3129	T152	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3129	T152	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3129	T152	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3129	T152	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3129	T152	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3129	T152	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3129	T152	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3129	T152	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	SC	3129	T152	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2001	T41	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2001	T41	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2001	T41	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2012	T25	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2012	T25	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2012	T25	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2035	T23	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2035	T23	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2035	T23	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2035	T23	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2035	T23	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2035	T23	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2035	T23	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2035	T23	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2035	T23	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2037	T12	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2037	T12	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2037	T12	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2045	T88	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2045	T88	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2045	T88	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2050	T96	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2050	T96	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2050	T96	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2056	T101	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2056	T101	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2056	T101	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2057	T3	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2057	T3	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2057	T3	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2057	T3	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2057	T3	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2057	T3	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2070	T102	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2070	T102	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2070	T102	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2092	T30	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2092	T30	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2092	T30	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2092	T30	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2092	T30	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2092	T30	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2092	T30	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2092	T30	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	2092	T30	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3001	T20	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3001	T20	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3001	T20	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3001	T20	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3001	T20	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3001	T20	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3001	T20	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3001	T20	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3001	T20	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3012	T35	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3012	T35	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3012	T35	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3012	T35	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3012	T35	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3012	T35	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3012	T35	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3012	T35	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3012	T35	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3018	T36	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3018	T36	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3018	T36	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3034	T88	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3034	T88	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3034	T88	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3084	T41	ELSE_SV	30		D1 severity > 9
+disease	S1	LC	3084	T41	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3107	T75	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3107	T75	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3107	T75	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3107	T75	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3107	T75	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3107	T75	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3107	T75	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3107	T75	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3107	T75	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3108	T2	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3108	T2	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S1	LC	3108	T2	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1139	T107	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1139	T107	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1139	T107	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1139	T107	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1139	T107	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1139	T107	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1139	T107	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1139	T107	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1139	T107	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1144	T152	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1144	T152	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1144	T152	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1144	T152	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1144	T152	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1144	T152	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1144	T152	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1144	T152	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1144	T152	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1169	T21	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1169	T21	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1169	T21	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1169	T21	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1169	T21	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1169	T21	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1169	T21	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1169	T21	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1169	T21	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1186	T184	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1186	T184	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1186	T184	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1186	T184	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1186	T184	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1186	T184	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1186	T184	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1186	T184	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	1186	T184	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2011	T21	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2011	T21	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2011	T21	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2011	T21	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2011	T21	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2011	T21	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2011	T21	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2011	T21	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2011	T21	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2016	T41	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2016	T41	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2016	T41	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2016	T41	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2016	T41	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2016	T41	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2016	T41	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2016	T41	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2016	T41	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2022	T108	LLSE_SV	70		D1 severity > 9
+disease	S2	SC	2025	T152	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2025	T152	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2025	T152	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2025	T152	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2025	T152	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2025	T152	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2025	T152	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2025	T152	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2025	T152	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2085	T189	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2085	T189	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2085	T189	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2085	T189	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2085	T189	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2085	T189	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2085	T189	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2085	T189	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2085	T189	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2089	T107	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2089	T107	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2089	T107	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2089	T107	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2089	T107	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2089	T107	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2089	T107	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2089	T107	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2089	T107	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2105	T115	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2105	T115	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2105	T115	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2105	T115	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2105	T115	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2105	T115	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2105	T115	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2105	T115	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2105	T115	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2114	T184	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2114	T184	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2114	T184	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2114	T184	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2114	T184	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2114	T184	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2114	T184	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2114	T184	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2114	T184	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2142	T130	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2142	T130	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2142	T130	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2142	T130	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2142	T130	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2142	T130	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2142	T130	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2142	T130	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2142	T130	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2186	T54	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2186	T54	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2186	T54	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2186	T54	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2186	T54	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2186	T54	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2186	T54	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2186	T54	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2186	T54	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2187	T84	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2187	T84	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2187	T84	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2187	T84	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2187	T84	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2187	T84	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2187	T84	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2187	T84	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2187	T84	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2192	T85	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2192	T85	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2192	T85	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2192	T85	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2192	T85	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2192	T85	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2192	T85	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2192	T85	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	2192	T85	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3008	T36	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3008	T36	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3008	T36	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3008	T36	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3008	T36	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3008	T36	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3008	T36	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3008	T36	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3008	T36	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3010	T184	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3010	T184	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3010	T184	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3010	T184	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3010	T184	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3010	T184	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3010	T184	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3010	T184	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3010	T184	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3038	T140	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3038	T140	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3038	T140	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3038	T140	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3038	T140	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3038	T140	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3038	T140	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3038	T140	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3038	T140	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3056	T97	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3056	T97	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3056	T97	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3056	T97	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3056	T97	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3056	T97	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3056	T97	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3056	T97	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3056	T97	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3063	T134	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3063	T134	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3063	T134	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3063	T134	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3063	T134	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3063	T134	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3063	T134	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3063	T134	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3063	T134	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3075	T41	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3075	T41	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3075	T41	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3075	T41	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3075	T41	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3075	T41	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3075	T41	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3075	T41	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3075	T41	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3099	T63	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3099	T63	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3099	T63	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3099	T63	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3099	T63	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3099	T63	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3099	T63	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3099	T63	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3099	T63	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3115	T189	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3115	T189	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3115	T189	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3115	T189	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3115	T189	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3115	T189	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3115	T189	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3115	T189	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3115	T189	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3119	T64	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3119	T64	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3119	T64	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3119	T64	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3119	T64	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3119	T64	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3119	T64	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3119	T64	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3119	T64	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3126	T115	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3126	T115	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3126	T115	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3126	T115	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3126	T115	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3126	T115	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3126	T115	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3126	T115	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3126	T115	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3128	T44	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3128	T44	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3128	T44	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3128	T44	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3128	T44	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3128	T44	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3128	T44	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3128	T44	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3128	T44	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3129	T152	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3129	T152	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3129	T152	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3129	T152	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3129	T152	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3129	T152	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3129	T152	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3129	T152	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3129	T152	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3146	T21	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3146	T21	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3146	T21	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3146	T21	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3146	T21	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3146	T21	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3146	T21	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3146	T21	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3146	T21	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3151	T130	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3151	T130	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3151	T130	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3151	T130	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3151	T130	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3151	T130	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3151	T130	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3151	T130	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3151	T130	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3170	T107	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3170	T107	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3170	T107	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3170	T107	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3170	T107	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3170	T107	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3170	T107	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3170	T107	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3170	T107	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3174	T59	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3174	T59	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3174	T59	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3174	T59	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3174	T59	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3174	T59	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3174	T59	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3174	T59	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	SC	3174	T59	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1002	T12	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1002	T12	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1002	T12	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1002	T12	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1002	T12	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1002	T12	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1002	T12	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1002	T12	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1002	T12	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1023	T20	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1023	T20	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1023	T20	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1023	T20	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1023	T20	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1023	T20	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1023	T20	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1023	T20	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1023	T20	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1052	T38	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1052	T38	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1052	T38	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1052	T38	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1052	T38	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1052	T38	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1052	T38	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1052	T38	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1052	T38	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1055	T96	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1055	T96	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1055	T96	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1055	T96	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1055	T96	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1055	T96	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1055	T96	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1055	T96	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1055	T96	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1082	T25	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1082	T25	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1082	T25	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1082	T25	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1082	T25	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1082	T25	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1082	T25	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1082	T25	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1082	T25	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1096	T65	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1096	T65	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1096	T65	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1096	T65	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1096	T65	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1096	T65	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1096	T65	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1096	T65	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1096	T65	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1098	T92	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1098	T92	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1098	T92	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1098	T92	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1098	T92	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1098	T92	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1098	T92	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1098	T92	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	1098	T92	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2012	T25	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2012	T25	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2012	T25	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2012	T25	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2012	T25	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2012	T25	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2012	T25	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2012	T25	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2012	T25	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2021	T39	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2021	T39	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2021	T39	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2021	T39	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2021	T39	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2021	T39	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2021	T39	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2021	T39	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2021	T39	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2030	T21	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2030	T21	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2030	T21	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2030	T21	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2030	T21	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2030	T21	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2030	T21	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2030	T21	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2030	T21	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2037	T12	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2037	T12	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2037	T12	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2037	T12	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2037	T12	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2037	T12	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2037	T12	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2037	T12	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2037	T12	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2042	T92	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2042	T92	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2042	T92	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2042	T92	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2042	T92	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2042	T92	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2042	T92	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2042	T92	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2042	T92	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2043	T82	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2043	T82	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2043	T82	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2043	T82	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2043	T82	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2043	T82	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2043	T82	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2043	T82	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2043	T82	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2045	T88	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2045	T88	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2045	T88	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2045	T88	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2045	T88	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2045	T88	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2045	T88	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2045	T88	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2045	T88	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2050	T96	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2050	T96	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2050	T96	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2050	T96	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2050	T96	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2050	T96	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2050	T96	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2050	T96	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2050	T96	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2062	T55	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2062	T55	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2062	T55	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2062	T55	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2062	T55	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2062	T55	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2062	T55	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2062	T55	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2062	T55	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2064	T20	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2064	T20	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2064	T20	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2064	T20	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2064	T20	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2064	T20	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2064	T20	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2064	T20	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2064	T20	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2077	T8	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2077	T8	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2077	T8	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2077	T8	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2077	T8	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2077	T8	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2077	T8	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2077	T8	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2077	T8	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2095	T38	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2095	T38	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2095	T38	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2095	T38	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2095	T38	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2095	T38	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2095	T38	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2095	T38	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	2095	T38	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3001	T20	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3001	T20	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3001	T20	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3001	T20	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3001	T20	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3001	T20	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3001	T20	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3001	T20	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3001	T20	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3003	T55	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3003	T55	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3003	T55	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3003	T55	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3003	T55	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3003	T55	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3003	T55	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3003	T55	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3003	T55	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3005	T32	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3005	T32	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3005	T32	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3005	T32	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3005	T32	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3005	T32	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3005	T32	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3005	T32	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3005	T32	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3022	T21	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3022	T21	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3022	T21	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3022	T21	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3022	T21	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3022	T21	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3022	T21	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3022	T21	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3022	T21	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3023	T12	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3023	T12	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3023	T12	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3023	T12	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3023	T12	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3023	T12	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3023	T12	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3023	T12	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3023	T12	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3034	T88	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3034	T88	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3034	T88	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3034	T88	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3034	T88	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3034	T88	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3034	T88	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3034	T88	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3034	T88	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3037	T25	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3037	T25	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3037	T25	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3037	T25	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3037	T25	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3037	T25	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3037	T25	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3037	T25	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3037	T25	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3041	T102	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3041	T102	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3041	T102	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3041	T102	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3041	T102	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3041	T102	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3041	T102	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3041	T102	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3041	T102	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3043	T14	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3043	T14	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3043	T14	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3043	T14	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3043	T14	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3043	T14	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3043	T14	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3043	T14	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3043	T14	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3045	T92	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3045	T92	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3045	T92	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3045	T92	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3045	T92	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3045	T92	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3045	T92	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3045	T92	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3045	T92	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3046	T96	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3046	T96	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3046	T96	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3046	T96	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3046	T96	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3046	T96	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3046	T96	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3046	T96	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3046	T96	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3050	T38	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3050	T38	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3050	T38	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3050	T38	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3050	T38	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3050	T38	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3050	T38	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3050	T38	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3050	T38	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3058	T44	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3058	T44	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3058	T44	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3058	T44	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3058	T44	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3058	T44	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3058	T44	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3058	T44	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3058	T44	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3065	T98	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3065	T98	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3065	T98	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3065	T98	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3065	T98	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3065	T98	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3065	T98	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3065	T98	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3065	T98	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3072	T65	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3072	T65	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3072	T65	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3072	T65	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3072	T65	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3072	T65	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3072	T65	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3072	T65	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3072	T65	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3077	T39	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3077	T39	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3077	T39	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3077	T39	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3077	T39	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3077	T39	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3077	T39	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3077	T39	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3077	T39	RSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3104	T82	ELSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3104	T82	ELSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3104	T82	ELSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3104	T82	LLSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3104	T82	LLSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3104	T82	LLSE_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3104	T82	RSF_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3104	T82	RSS_SV	0		D1 severity 0 (scale minimum 1)
+disease	S2	LC	3104	T82	RSE_SV	0		D1 severity 0 (scale minimum 1)
