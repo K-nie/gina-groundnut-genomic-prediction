@@ -46,8 +46,7 @@ reproduced without running the whole project.
 ## Software
 
 R 4.4.2 on macOS, with data.table 1.18.2.1, ggplot2 4.0.3 and patchwork 1.3.2 for the
-figure and table builds. Python 3 with openpyxl 3.1.5 and python-docx 1.2.0 for the
-workbook and document builds. Per-analysis package versions, including the mixed-model,
+figure and table builds. Per-analysis package versions, including the mixed-model,
 genomic-prediction and population-genetic packages, are pinned in each analysis folder's
 README and in `environment/`. External tools are named with their versions where they
 were used, including IQ-TREE 3.0.1 for the maximum-likelihood tree and GAPIT 4.1.0 for
