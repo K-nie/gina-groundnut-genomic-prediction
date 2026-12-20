@@ -5,8 +5,8 @@
   "access_right": "open",
   "creators": [
     {
-      "name": "Danso Aboagye, Benjamin",
-      "affiliation": "Department of Crop and Soil Sciences Education, University of Skills Training and Entrepreneurial Development, Kumasi, Ghana",
+      "name": "Danso, Benjamin Aboagye",
+      "affiliation": "Department of Crop and Soil Sciences Education, University of Skills Training and Entrepreneurial Development, Mampong, Ghana",
       "orcid": "0000-0002-0171-4676"
     },
     {
@@ -32,6 +32,11 @@
     {
       "name": "Kyere, Wilson",
       "affiliation": "CSIR-Crops Research Institute, Kumasi, Ghana"
+    },
+    {
+      "name": "Nelimor, Charles",
+      "affiliation": "CSIR-Savanna Agricultural Research Institute, Nyankpala, Ghana",
+      "orcid": "0000-0001-5112-4917"
     },
     {
       "name": "Oteng-Frimpong, Richard",
